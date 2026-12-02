@@ -41,7 +41,9 @@ public class SummaryView {
         int roundedPct = (int) Math.round(percentage);
 
         Label playerInfo = new Label(I18nManager.format(
-                "summary.player", quizService.getCurrentUsername(), quizService.getCurrentCategory()
+                "summary.player",
+                quizService.getCurrentUsername(),
+                I18nManager.getCategoryName(quizService.getCurrentCategory())
         ));
         playerInfo.getStyleClass().add("subtitle-label");
 

@@ -28,4 +28,12 @@ public class I18nManager {
     public static String format(String key, Object... args) {
         return MessageFormat.format(bundle.getString(key), args);
     }
+
+    public static String getCategoryName(String categoryCode) {
+        if (categoryCode == null || categoryCode.isBlank()) {
+            return "-";
+        }
+        String key = "cat." + categoryCode.toLowerCase();
+        return bundle.containsKey(key) ? bundle.getString(key) : categoryCode;
+    }
 }
