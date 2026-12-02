@@ -69,11 +69,11 @@ public class QuizView {
         HBox.setHgrow(progressBar, Priority.ALWAYS);
 
         Label counterLabel = new Label(I18nManager.format("quiz.question.counter", currentNum, total));
-        counterLabel.setStyle("-fx-font-size: 12.5px; -fx-text-fill: #6E5D4F; -fx-font-weight: bold;");
+        counterLabel.setStyle("-fx-font-size: 12.5px; -fx-text-fill: #25211E; -fx-font-weight: bold;");
 
         Label scoreBadge = new Label(I18nManager.format("quiz.score.live", quizService.getCorrectCount()));
         scoreBadge.setStyle(
-                "-fx-background-color: #EFEAE1; -fx-border-color: #C9BFB2; -fx-border-radius: 999px; " +
+                "-fx-background-color: #EFEAE1; -fx-border-color: #6E5D4F; -fx-border-radius: 999px; " +
                         "-fx-background-radius: 999px; -fx-padding: 3px 10px; -fx-font-size: 12px; -fx-font-weight: bold; -fx-text-fill: #25211E;"
         );
 
@@ -86,7 +86,7 @@ public class QuizView {
         questionCard.setAlignment(Pos.CENTER);
 
         String categoryName = I18nManager.getCategoryName(quizService.getCurrentCategory()).toUpperCase();
-        Label kickerLabel = new Label(categoryName + "  •  A LITTLE THING WORTH KNOWING");
+        Label kickerLabel = new Label(categoryName + "  •  " + I18nManager.get("quiz.kicker"));
         kickerLabel.getStyleClass().add("quiz-category-kicker");
 
         Label statementLabel = new Label(q.getStatement());
@@ -177,7 +177,7 @@ public class QuizView {
         // --- BOTTOM ACTION BAR (Centered Next CTA + Subtle Quit Button) ---
         Button quitBtn = new Button(I18nManager.get("quiz.quit"));
         quitBtn.setStyle(
-                "-fx-background-color: transparent; -fx-text-fill: #6E5D4F; -fx-font-size: 13px; " +
+                "-fx-background-color: transparent; -fx-text-fill: #25211E; -fx-font-size: 13px; " +
                         "-fx-font-weight: bold; -fx-cursor: hand; -fx-underline: true;"
         );
         quitBtn.setOnAction(e -> confirmQuit());
@@ -194,12 +194,6 @@ public class QuizView {
         centralColumn.setMaxHeight(Region.USE_PREF_SIZE);
         centralColumn.setAlignment(Pos.CENTER);
 
-        ScrollPane centerScroll = new ScrollPane(centralColumn);
-        centerScroll.setFitToWidth(true);
-        centerScroll.setHbarPolicy(ScrollPane.ScrollBarPolicy.NEVER);
-        centerScroll.setVbarPolicy(ScrollPane.ScrollBarPolicy.AS_NEEDED);
-        centerScroll.setStyle("-fx-background-color: transparent; -fx-background: transparent; -fx-padding: 0;");
-
         VBox centerWrapper = new VBox(centralColumn);
         centerWrapper.setAlignment(Pos.CENTER);
         root.setCenter(centerWrapper);
@@ -215,10 +209,10 @@ public class QuizView {
         pawIcon.setStyle("-fx-font-size: 20px; -fx-text-fill: #8A9A86;");
 
         Label brandTitle = new Label("Nous Colls");
-        brandTitle.setStyle("-fx-font-family: 'Patrick Hand', 'Lato', sans-serif; -fx-font-size: 20px; -fx-font-weight: bold; -fx-text-fill: #6E5D4F;");
+        brandTitle.setStyle("-fx-font-family: 'Patrick Hand', 'Lato', sans-serif; -fx-font-size: 20px; -fx-font-weight: bold; -fx-text-fill: #25211E;");
 
-        Label brandSub = new Label("PROTECTORA D'ANIMALS");
-        brandSub.setStyle("-fx-font-size: 8.5px; -fx-font-weight: bold; -fx-text-fill: #8C827A;");
+        Label brandSub = new Label(I18nManager.get("brand.shelter"));
+        brandSub.setStyle("-fx-font-size: 8.5px; -fx-font-weight: bold; -fx-text-fill: #25211E;");
 
         VBox brandTexts = new VBox(0, brandTitle, brandSub);
         HBox brandBox = new HBox(8, pawIcon, brandTexts);
@@ -227,8 +221,8 @@ public class QuizView {
         Region spacer = new Region();
         HBox.setHgrow(spacer, Priority.ALWAYS);
 
-        Label mottoLabel = new Label("A little learning. A lot of love.");
-        mottoLabel.setStyle("-fx-font-family: 'Patrick Hand', 'Lato', sans-serif; -fx-font-size: 14px; -fx-text-fill: #8C827A;");
+        Label mottoLabel = new Label(I18nManager.get("brand.motto"));
+        mottoLabel.setStyle("-fx-font-family: 'Patrick Hand', 'Lato', sans-serif; -fx-font-size: 14px; -fx-text-fill: #25211E;");
 
         LanguageBar languageBar = new LanguageBar(() -> {
             quizService.switchSessionLanguage(I18nManager.getCurrentLanguageCode());
@@ -245,14 +239,14 @@ public class QuizView {
     }
 
     private HBox buildFooterBar() {
-        Label leftFooter = new Label("Protectora d'Animals Nous Colls");
-        leftFooter.setStyle("-fx-font-size: 11px; -fx-text-fill: #9C9288;");
+        Label leftFooter = new Label(I18nManager.get("brand.footer.left"));
+        leftFooter.setStyle("-fx-font-size: 11px; -fx-text-fill: #25211E;");
 
         Region spacer = new Region();
         HBox.setHgrow(spacer, Priority.ALWAYS);
 
-        Label rightFooter = new Label("Learning to care, one question at a time.");
-        rightFooter.setStyle("-fx-font-size: 11px; -fx-text-fill: #9C9288;");
+        Label rightFooter = new Label(I18nManager.get("brand.footer.right"));
+        rightFooter.setStyle("-fx-font-size: 11px; -fx-text-fill: #25211E;");
 
         HBox footer = new HBox(leftFooter, spacer, rightFooter);
         footer.setPadding(new Insets(12, 0, 0, 0));

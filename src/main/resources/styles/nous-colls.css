@@ -55,9 +55,9 @@
     -fx-padding: 8px 12px;
 }
 
-/* --- FORM CONTROLS --- */
+/* --- FORM CONTROLS (Sorra #F7F4EF) --- */
 .text-field {
-    -fx-background-color: #FFFFFF;
+    -fx-background-color: #F7F4EF;
     -fx-border-color: #6E5D4F;
     -fx-border-width: 1.5px;
     -fx-border-radius: 10px;
@@ -74,7 +74,7 @@
 }
 
 .spinner {
-    -fx-background-color: #FFFFFF;
+    -fx-background-color: #F7F4EF;
     -fx-border-color: #6E5D4F;
     -fx-border-width: 1.5px;
     -fx-border-radius: 10px;
@@ -89,7 +89,7 @@
 
 .spinner .increment-arrow-button,
 .spinner .decrement-arrow-button {
-    -fx-background-color: #F7F4EF;
+    -fx-background-color: #EFEAE1;
     -fx-border-color: #6E5D4F;
     -fx-border-width: 0 0 0 1px;
     -fx-cursor: hand;
@@ -179,7 +179,7 @@
 }
 
 .category-accordion > .title {
-    -fx-background-color: #FFFFFF;
+    -fx-background-color: #F7F4EF;
     -fx-border-color: #6E5D4F;
     -fx-border-width: 1.5px;
     -fx-border-radius: 10px;
@@ -230,7 +230,7 @@
 }
 
 .cat-card-label {
-    -fx-text-fill: #FFFFFF;
+    -fx-text-fill: #F7F4EF;
     -fx-font-family: "Lato", sans-serif;
     -fx-font-size: 12px;
     -fx-font-weight: bold;
@@ -238,10 +238,9 @@
 }
 
 /* ==========================================================================
-   QUIZ VIEW — FIGMA "CALIDESA NATURAL" LAYOUT
+   QUIZ VIEW — PALETA CORPORATIVA "CALIDESA NATURAL" (60/30/10)
    ========================================================================== */
 
-/* Progress Bar */
 .quiz-progress {
     -fx-pref-height: 7px;
     -fx-min-height: 7px;
@@ -260,34 +259,36 @@
     -fx-background-insets: 0;
 }
 
-/* Sage Green Question Card */
 .quiz-question-card {
     -fx-background-color: #8A9A86;
-    -fx-background-radius: 22px;
+    -fx-border-color: #6E5D4F;
+    -fx-border-width: 1.5px;
+    -fx-border-radius: 18px;
+    -fx-background-radius: 18px;
     -fx-padding: 36px 40px;
-    -fx-effect: dropshadow(three-pass-box, rgba(37, 33, 30, 0.10), 16, 0, 0, 4);
+    -fx-effect: dropshadow(three-pass-box, rgba(37, 33, 30, 0.16), 18, 0, 0, 6);
 }
 
 .quiz-category-kicker {
     -fx-font-family: "Lato", sans-serif;
     -fx-font-size: 11px;
     -fx-font-weight: bold;
-    -fx-text-fill: rgba(255, 255, 255, 0.88);
+    -fx-text-fill: #F7F4EF;
 }
 
 .quiz-statement-label {
     -fx-font-family: "Lato", sans-serif;
     -fx-font-size: 21px;
     -fx-font-weight: bold;
-    -fx-text-fill: #FFFFFF;
+    -fx-text-fill: #F7F4EF;
     -fx-text-alignment: center;
 }
 
 /* Pill-Shaped Option Buttons */
 .quiz-option-pill {
     -fx-background-color: #F7F4EF;
-    -fx-border-color: #B9AD9E;
-    -fx-border-width: 1.2px;
+    -fx-border-color: #6E5D4F;
+    -fx-border-width: 1.3px;
     -fx-border-radius: 28px;
     -fx-background-radius: 28px;
     -fx-padding: 11px 22px 11px 14px;
@@ -298,7 +299,7 @@
 .quiz-option-pill:hover {
     -fx-background-color: #EFEAE1;
     -fx-border-color: #F4A261;
-    -fx-border-width: 1.5px;
+    -fx-border-width: 1.6px;
 }
 
 .quiz-option-pill:disabled {
@@ -307,7 +308,7 @@
 
 .quiz-option-badge {
     -fx-background-color: transparent;
-    -fx-border-color: #B9AD9E;
+    -fx-border-color: #6E5D4F;
     -fx-border-width: 1.2px;
     -fx-border-radius: 999px;
     -fx-background-radius: 999px;
@@ -332,7 +333,7 @@
 .quiz-option-correct {
     -fx-background-color: #DCE8D9;
     -fx-border-color: #5A7D56;
-    -fx-border-width: 1.5px;
+    -fx-border-width: 1.6px;
     -fx-border-radius: 28px;
     -fx-background-radius: 28px;
 }
@@ -340,13 +341,13 @@
 .quiz-option-correct .quiz-option-badge {
     -fx-background-color: #5A7D56;
     -fx-border-color: #5A7D56;
-    -fx-text-fill: #FFFFFF;
+    -fx-text-fill: #F7F4EF;
 }
 
 .quiz-option-wrong {
     -fx-background-color: #FBE9E9;
     -fx-border-color: #D96B6B;
-    -fx-border-width: 1.5px;
+    -fx-border-width: 1.6px;
     -fx-border-radius: 28px;
     -fx-background-radius: 28px;
 }
@@ -354,14 +355,14 @@
 .quiz-option-wrong .quiz-option-badge {
     -fx-background-color: #D96B6B;
     -fx-border-color: #D96B6B;
-    -fx-text-fill: #FFFFFF;
+    -fx-text-fill: #F7F4EF;
 }
 
 /* Educational Tip & Feedback Card */
 .quiz-tip-card {
     -fx-background-color: #EFECE6;
-    -fx-border-color: #C9BFB2;
-    -fx-border-width: 1px;
+    -fx-border-color: #6E5D4F;
+    -fx-border-width: 1.2px;
     -fx-border-radius: 14px;
     -fx-background-radius: 14px;
     -fx-padding: 12px 16px;
@@ -369,17 +370,18 @@
     -fx-text-fill: #25211E;
 }
 
-/* Next Question CTA (Peach Orange, soft disabled state like Figma) */
+/* Next Question CTA (10% Peach Orange + Terra Marró border) */
 .quiz-next-btn {
     -fx-background-color: #F4A261;
-    -fx-border-color: transparent;
-    -fx-border-radius: 12px;
-    -fx-background-radius: 12px;
+    -fx-border-color: #6E5D4F;
+    -fx-border-width: 1.5px;
+    -fx-border-radius: 10px;
+    -fx-background-radius: 10px;
     -fx-text-fill: #25211E;
     -fx-font-family: "Lato", sans-serif;
     -fx-font-size: 14px;
     -fx-font-weight: bold;
-    -fx-padding: 12px 34px;
+    -fx-padding: 11px 30px;
     -fx-cursor: hand;
 }
 
@@ -389,8 +391,132 @@
 
 .quiz-next-btn:disabled {
     -fx-background-color: #F6D5B8;
-    -fx-text-fill: rgba(110, 93, 79, 0.55);
+    -fx-border-color: rgba(110, 93, 79, 0.45);
+    -fx-text-fill: rgba(37, 33, 30, 0.50);
     -fx-opacity: 1.0;
+}
+
+/* ==========================================================================
+   SUMMARY VIEW — PALETA CORPORATIVA "CALIDESA NATURAL" (60/30/10)
+   ========================================================================== */
+
+.summary-card {
+    -fx-background-color: #8A9A86;
+    -fx-border-color: #6E5D4F;
+    -fx-border-width: 1.5px;
+    -fx-border-radius: 18px;
+    -fx-background-radius: 18px;
+    -fx-padding: 32px 42px 26px 42px;
+    -fx-effect: dropshadow(three-pass-box, rgba(37, 33, 30, 0.16), 18, 0, 0, 6);
+}
+
+.summary-kicker {
+    -fx-font-family: "Lato", sans-serif;
+    -fx-font-size: 11px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #F7F4EF;
+}
+
+.summary-tier-title {
+    -fx-font-family: "Patrick Hand", "Lato", sans-serif;
+    -fx-font-size: 31px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #F7F4EF;
+    -fx-text-alignment: center;
+}
+
+.summary-player-sub {
+    -fx-font-family: "Lato", sans-serif;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #F7F4EF;
+    -fx-text-alignment: center;
+}
+
+.summary-score-pct {
+    -fx-font-family: "Patrick Hand", "Lato", sans-serif;
+    -fx-font-size: 36px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #25211E;
+}
+
+.summary-score-caption {
+    -fx-font-family: "Lato", sans-serif;
+    -fx-font-size: 9.5px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #6E5D4F;
+}
+
+.summary-pill-correct {
+    -fx-background-color: #DCE8D9;
+    -fx-border-color: #5A7D56;
+    -fx-border-width: 1.5px;
+    -fx-border-radius: 999px;
+    -fx-background-radius: 999px;
+    -fx-padding: 7px 18px;
+    -fx-text-fill: #1B5E20;
+    -fx-font-family: "Lato", sans-serif;
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+}
+
+.summary-pill-incorrect {
+    -fx-background-color: #FDF0ED;
+    -fx-border-color: #C0392B;
+    -fx-border-width: 1.5px;
+    -fx-border-radius: 999px;
+    -fx-background-radius: 999px;
+    -fx-padding: 7px 18px;
+    -fx-text-fill: #922B21;
+    -fx-font-family: "Lato", sans-serif;
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+}
+
+.summary-primary-btn {
+    -fx-background-color: #F4A261;
+    -fx-border-color: #6E5D4F;
+    -fx-border-width: 1.5px;
+    -fx-border-radius: 10px;
+    -fx-background-radius: 10px;
+    -fx-text-fill: #25211E;
+    -fx-font-family: "Lato", sans-serif;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-padding: 11px 24px;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(three-pass-box, rgba(37, 33, 30, 0.14), 8, 0, 0, 3);
+}
+
+.summary-primary-btn:hover {
+    -fx-background-color: #F6B178;
+}
+
+.summary-secondary-btn {
+    -fx-background-color: #F7F4EF;
+    -fx-border-color: #6E5D4F;
+    -fx-border-width: 1.5px;
+    -fx-border-radius: 10px;
+    -fx-background-radius: 10px;
+    -fx-text-fill: #25211E;
+    -fx-font-family: "Lato", sans-serif;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-padding: 11px 22px;
+    -fx-cursor: hand;
+}
+
+.summary-secondary-btn:hover {
+    -fx-background-color: #EFEAE1;
+}
+
+.summary-missed-item {
+    -fx-background-color: #F7F4EF;
+    -fx-border-color: #6E5D4F;
+    -fx-border-width: 1.2px;
+    -fx-border-radius: 12px;
+    -fx-background-radius: 12px;
+    -fx-padding: 10px 14px;
 }
 
 /* --- SCROLLPANE CLEANUP --- */
@@ -445,4 +571,12 @@
 
 .compact .quiz-statement-label {
     -fx-font-size: 18px;
+}
+
+.compact .summary-card {
+    -fx-padding: 22px 26px 20px 26px;
+}
+
+.compact .summary-tier-title {
+    -fx-font-size: 26px;
 }
