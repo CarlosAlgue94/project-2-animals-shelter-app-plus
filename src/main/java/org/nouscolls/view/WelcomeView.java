@@ -2,6 +2,8 @@ package org.nouscolls.view;
 
 import javafx.beans.binding.Bindings;
 import javafx.beans.binding.DoubleBinding;
+import javafx.beans.property.ObjectProperty;
+import javafx.beans.property.SimpleObjectProperty;
 import javafx.geometry.Insets;
 import javafx.geometry.Pos;
 import javafx.geometry.Rectangle2D;
@@ -17,12 +19,15 @@ import org.nouscolls.service.QuizService;
 
 import java.io.InputStream;
 import java.util.LinkedHashMap;
+import java.util.List;
 import java.util.Map;
 
 public class WelcomeView {
     private final MainApp app;
     private final QuizService quizService;
     private final BorderPane root;
+
+    private record CategoryItem(String code, String label, String imagePath) {}
 
     public WelcomeView(MainApp app, QuizService quizService) {
         this.app = app;
@@ -32,13 +37,12 @@ public class WelcomeView {
     }
 
     private void buildUI() {
-        // Top language switcher with bottom breathing room
         LanguageBar languageBar = new LanguageBar(app::showWelcomeView);
         BorderPane.setMargin(languageBar, new Insets(0, 0, 16, 0));
         root.setTop(languageBar);
         root.setPadding(new Insets(18, 36, 24, 36));
 
-        // --- RESPONSIVE BREAKPOINTS (Simulating CSS Media Queries) ---
+        // --- RESPONSIVE BREAKPOINTS ---
         DoubleBinding containerWidth = Bindings.createDoubleBinding(
                 () -> Math.min(Math.max(root.getWidth() - 72, 680), 1240),
                 root.widthProperty()
@@ -51,22 +55,25 @@ public class WelcomeView {
         DoubleBinding heroWidthBinding = containerWidth.multiply(0.45);
         DoubleBinding formWidthBinding = containerWidth.multiply(0.51);
 
-        // Toggle .compact CSS class below 1024px width or 660px height
         root.widthProperty().addListener((obs, oldV, newV) -> updateBreakpointClass());
         root.heightProperty().addListener((obs, oldV, newV) -> updateBreakpointClass());
 
         // --- LEFT COLUMN: Responsive Hero Image Card ---
         StackPane heroPane = buildHeroImagePane(heroWidthBinding, cardHeightBinding);
 
-        // --- RIGHT COLUMN: Responsive Configuration Card ---
-        VBox card = new VBox(12);
-        card.getStyleClass().add("card");
-        card.prefWidthProperty().bind(formWidthBinding);
-        card.maxWidthProperty().bind(formWidthBinding);
-        card.prefHeightProperty().bind(cardHeightBinding);
-        card.minHeightProperty().bind(cardHeightBinding);
-        card.maxHeightProperty().bind(cardHeightBinding);
-        card.setAlignment(Pos.CENTER_LEFT);
+        // --- RIGHT COLUMN: Outer .card container keeps rounded corners & shadow intact ---
+        VBox outerCard = new VBox();
+        outerCard.getStyleClass().add("card");
+        outerCard.prefWidthProperty().bind(formWidthBinding);
+        outerCard.maxWidthProperty().bind(formWidthBinding);
+        outerCard.prefHeightProperty().bind(cardHeightBinding);
+        outerCard.minHeightProperty().bind(cardHeightBinding);
+        outerCard.maxHeightProperty().bind(cardHeightBinding);
+        outerCard.setAlignment(Pos.CENTER);
+
+        VBox formContent = new VBox(12);
+        formContent.setAlignment(Pos.CENTER_LEFT);
+        formContent.setPadding(new Insets(2, 6, 2, 2));
 
         Label title = new Label(I18nManager.get("app.title"));
         title.getStyleClass().add("title-label");
@@ -88,35 +95,12 @@ public class WelcomeView {
             nameField.setText(quizService.getCurrentUsername());
         }
 
-        // Category radio buttons
+        // Accordion Category Selector with Visual Cards
         Label categoryLabel = new Label(I18nManager.get("welcome.category.label"));
         categoryLabel.getStyleClass().add("section-label");
 
-        ToggleGroup categoryGroup = new ToggleGroup();
-        Map<String, String> categories = new LinkedHashMap<>();
-        categories.put("DOGS", I18nManager.getCategoryName("DOGS"));
-        categories.put("CATS", I18nManager.getCategoryName("CATS"));
-        categories.put("BIRDS", I18nManager.getCategoryName("BIRDS"));
-        categories.put("SMALL_MAMMALS", I18nManager.getCategoryName("SMALL_MAMMALS"));
-        categories.put("REPTILES_AMPHIBIANS", I18nManager.getCategoryName("REPTILES_AMPHIBIANS"));
-
-        FlowPane categoryPane = new FlowPane(14, 8);
-        String previousCat = quizService.getCurrentCategory();
-        boolean firstSelected = false;
-
-        for (Map.Entry<String, String> entry : categories.entrySet()) {
-            RadioButton rb = new RadioButton(entry.getValue());
-            rb.setUserData(entry.getKey());
-            rb.setToggleGroup(categoryGroup);
-            if (previousCat != null && previousCat.equals(entry.getKey())) {
-                rb.setSelected(true);
-                firstSelected = true;
-            }
-            categoryPane.getChildren().add(rb);
-        }
-        if (!firstSelected && !categoryGroup.getToggles().isEmpty()) {
-            categoryGroup.getToggles().get(0).setSelected(true);
-        }
+        ObjectProperty<CategoryItem> selectedCategory = new SimpleObjectProperty<>();
+        TitledPane categoryAccordion = buildCategoryAccordion(selectedCategory);
 
         // Number of questions spinner
         Label countLabel = new Label(I18nManager.get("welcome.amount.label"));
@@ -148,36 +132,202 @@ public class WelcomeView {
                 return;
             }
 
-            Toggle selectedToggle = categoryGroup.getSelectedToggle();
-            if (selectedToggle == null) {
+            CategoryItem chosen = selectedCategory.get();
+            if (chosen == null) {
                 return;
             }
 
-            String categoryCode = (String) selectedToggle.getUserData();
             int questionCount = countSpinner.getValue();
 
             try {
-                quizService.startNewSession(rawName, categoryCode, I18nManager.getCurrentLanguageCode(), questionCount);
+                quizService.startNewSession(rawName, chosen.code(), I18nManager.getCurrentLanguageCode(), questionCount);
                 app.showQuizView();
             } catch (Exception ex) {
                 showError(errorLabel, ex.getMessage());
             }
         });
 
-        card.getChildren().addAll(
+        formContent.getChildren().addAll(
                 title, subtitle, new Separator(),
                 nameLabel, nameField,
-                categoryLabel, categoryPane,
+                categoryLabel, categoryAccordion,
                 countLabel, countSpinner,
                 errorLabel, startBtn, historyBtn
         );
 
-        HBox splitLayout = new HBox(24, heroPane, card);
+        // Inner ScrollPane stays inside outerCard padding so rounded corners never break
+        ScrollPane innerScroll = new ScrollPane(formContent);
+        innerScroll.setFitToWidth(true);
+        innerScroll.setHbarPolicy(ScrollPane.ScrollBarPolicy.NEVER);
+        innerScroll.setVbarPolicy(ScrollPane.ScrollBarPolicy.AS_NEEDED);
+        innerScroll.setStyle("-fx-background-color: transparent; -fx-background: transparent; -fx-padding: 0;");
+        VBox.setVgrow(innerScroll, Priority.ALWAYS);
+
+        outerCard.getChildren().add(innerScroll);
+
+        HBox splitLayout = new HBox(24, heroPane, outerCard);
         splitLayout.setAlignment(Pos.CENTER);
 
         VBox centerWrapper = new VBox(splitLayout);
         centerWrapper.setAlignment(Pos.CENTER);
         root.setCenter(centerWrapper);
+    }
+
+    private TitledPane buildCategoryAccordion(ObjectProperty<CategoryItem> selectedCategory) {
+        List<CategoryItem> items = List.of(
+                new CategoryItem("DOGS", I18nManager.getCategoryName("DOGS"), "/images/cat-dogs.png"),
+                new CategoryItem("CATS", I18nManager.getCategoryName("CATS"), "/images/cat-cats.png"),
+                new CategoryItem("BIRDS", I18nManager.getCategoryName("BIRDS"), "/images/cat-birds.png"),
+                new CategoryItem("SMALL_MAMMALS", I18nManager.getCategoryName("SMALL_MAMMALS"), "/images/cat-small-mammals.png"),
+                new CategoryItem("REPTILES_AMPHIBIANS", I18nManager.getCategoryName("REPTILES_AMPHIBIANS"), "/images/cat-reptiles-amphibians.png")
+        );
+
+        String previousCat = quizService.getCurrentCategory();
+        CategoryItem initial = items.stream()
+                .filter(i -> i.code().equals(previousCat))
+                .findFirst()
+                .orElse(items.get(0));
+        selectedCategory.set(initial);
+
+        TitledPane accordion = new TitledPane();
+        accordion.getStyleClass().add("category-accordion");
+        accordion.setExpanded(false);
+        accordion.setMaxWidth(Double.MAX_VALUE);
+        accordion.setContentDisplay(ContentDisplay.GRAPHIC_ONLY);
+
+        Runnable refreshHeader = () -> {
+            CategoryItem current = selectedCategory.get();
+            HBox headerBox = new HBox(12);
+            headerBox.setAlignment(Pos.CENTER_LEFT);
+            StackPane miniThumb = createCroppedImageBox(current, 32, 32, 7);
+            Label headerLabel = new Label(current.label());
+            headerLabel.setStyle("-fx-text-fill: #25211E; -fx-font-family: 'Lato'; -fx-font-size: 14px; -fx-font-weight: bold;");
+            headerBox.getChildren().addAll(miniThumb, headerLabel);
+            accordion.setGraphic(headerBox);
+        };
+        refreshHeader.run();
+
+        FlowPane grid = new FlowPane(10, 10);
+        grid.setAlignment(Pos.CENTER);
+
+        Map<String, VBox> cardNodes = new LinkedHashMap<>();
+
+        for (CategoryItem item : items) {
+            VBox itemCard = new VBox(0);
+            itemCard.getStyleClass().add("cat-card");
+            if (item.code().equals(initial.code())) {
+                itemCard.getStyleClass().add("cat-card-selected");
+            }
+            itemCard.setPrefWidth(144);
+            itemCard.setMinWidth(144);
+            itemCard.setMaxWidth(144);
+            itemCard.setAlignment(Pos.TOP_CENTER);
+
+            StackPane photoPane = createTopRoundedPhoto(item, 141, 86);
+
+            Label nameLbl = new Label(item.label());
+            nameLbl.getStyleClass().add("cat-card-label");
+            nameLbl.setWrapText(true);
+            nameLbl.setTextOverrun(OverrunStyle.CLIP);
+            nameLbl.setPrefWidth(134);
+            nameLbl.setMaxWidth(134);
+            nameLbl.setMinHeight(42);
+            nameLbl.setPrefHeight(Region.USE_PREF_SIZE);
+            nameLbl.setAlignment(Pos.CENTER);
+            nameLbl.setPadding(new Insets(5, 6, 6, 6));
+            nameLbl.setStyle("-fx-text-alignment: center;");
+
+            itemCard.getChildren().addAll(photoPane, nameLbl);
+            cardNodes.put(item.code(), itemCard);
+
+            itemCard.setOnMouseClicked(e -> {
+                selectedCategory.set(item);
+                cardNodes.values().forEach(node -> node.getStyleClass().remove("cat-card-selected"));
+                itemCard.getStyleClass().add("cat-card-selected");
+                refreshHeader.run();
+                accordion.setExpanded(false);
+            });
+
+            grid.getChildren().add(itemCard);
+        }
+
+        accordion.setContent(grid);
+        return accordion;
+    }
+
+    private StackPane createTopRoundedPhoto(CategoryItem item, double w, double h) {
+        StackPane box = new StackPane();
+        box.setPrefSize(w, h);
+        box.setMinSize(w, h);
+        box.setMaxSize(w, h);
+
+        InputStream stream = getClass().getResourceAsStream(item.imagePath());
+        if (stream != null) {
+            Image img = new Image(stream);
+            ImageView iv = new ImageView(img);
+            double imgRatio = img.getWidth() / img.getHeight();
+            double boxRatio = w / h;
+
+            if (imgRatio > boxRatio) {
+                double cropW = img.getHeight() * boxRatio;
+                iv.setViewport(new Rectangle2D((img.getWidth() - cropW) / 2.0, 0, cropW, img.getHeight()));
+            } else {
+                double cropH = img.getWidth() / boxRatio;
+                iv.setViewport(new Rectangle2D(0, (img.getHeight() - cropH) / 2.0, img.getWidth(), cropH));
+            }
+
+            iv.setFitWidth(w);
+            iv.setFitHeight(h);
+            iv.setPreserveRatio(false);
+            iv.setSmooth(true);
+
+            Rectangle clip = new Rectangle(w, h);
+            clip.setArcWidth(18);
+            clip.setArcHeight(18);
+            iv.setClip(clip);
+
+            box.getChildren().add(iv);
+        } else {
+            Label fallback = new Label(item.label().substring(0, 1).toUpperCase());
+            fallback.setStyle("-fx-text-fill: #FFFFFF; -fx-font-weight: bold; -fx-font-size: 18px;");
+            box.getChildren().add(fallback);
+        }
+        return box;
+    }
+
+    private StackPane createCroppedImageBox(CategoryItem item, double w, double h, double radius) {
+        StackPane container = new StackPane();
+        container.setPrefSize(w, h);
+        container.setMinSize(w, h);
+        container.setMaxSize(w, h);
+        container.setStyle(
+                "-fx-background-color: #8A9A86;" +
+                        "-fx-background-radius: " + radius + "px;" +
+                        "-fx-border-color: #6E5D4F;" +
+                        "-fx-border-radius: " + radius + "px;" +
+                        "-fx-border-width: 1px;"
+        );
+
+        InputStream stream = getClass().getResourceAsStream(item.imagePath());
+        if (stream != null) {
+            Image img = new Image(stream);
+            ImageView iv = new ImageView(img);
+            double innerW = w - 2;
+            double innerH = h - 2;
+            double minSide = Math.min(img.getWidth(), img.getHeight());
+            iv.setViewport(new Rectangle2D((img.getWidth() - minSide) / 2.0, (img.getHeight() - minSide) / 2.0, minSide, minSide));
+            iv.setFitWidth(innerW);
+            iv.setFitHeight(innerH);
+            iv.setPreserveRatio(false);
+            iv.setSmooth(true);
+
+            Rectangle clip = new Rectangle(innerW, innerH);
+            clip.setArcWidth(radius * 1.8);
+            clip.setArcHeight(radius * 1.8);
+            iv.setClip(clip);
+            container.getChildren().add(iv);
+        }
+        return container;
     }
 
     private void updateBreakpointClass() {

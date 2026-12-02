@@ -1,6 +1,8 @@
 package org.nouscolls.view;
 
 import javafx.application.Platform;
+import javafx.beans.binding.Bindings;
+import javafx.beans.binding.DoubleBinding;
 import javafx.geometry.Insets;
 import javafx.geometry.Pos;
 import javafx.scene.Parent;
@@ -32,46 +34,70 @@ public class QuizView {
     }
 
     private void renderCurrentQuestion() {
-        root.setPadding(new Insets(24));
+        root.setPadding(new Insets(20, 40, 18, 40));
 
-        // Top language switcher
-        root.setTop(new LanguageBar(() -> {
-            quizService.switchSessionLanguage(I18nManager.getCurrentLanguageCode());
-            renderCurrentQuestion();
-        }));
+        // Responsive column width matching Figma proportions
+        DoubleBinding contentWidthBinding = Bindings.createDoubleBinding(
+                () -> Math.min(Math.max(root.getWidth() - 120, 480), 760),
+                root.widthProperty()
+        );
+
+        root.widthProperty().addListener((obs, oldV, newV) -> {
+            boolean isCompact = newV.doubleValue() < 900 || root.getHeight() < 650;
+            if (isCompact) {
+                if (!root.getStyleClass().contains("compact")) root.getStyleClass().add("compact");
+            } else {
+                root.getStyleClass().remove("compact");
+            }
+        });
+
+        // --- TOP BRAND HEADER (Nous Colls + Slogan + LanguageBar) ---
+        root.setTop(buildTopBrandBar());
 
         Question q = quizService.getCurrentQuestion();
         int currentNum = quizService.getCurrentQuestionNumber();
         int total = quizService.getTotalQuestions();
 
-        // Header with counter, score & progress bar
-        Label counterLabel = new Label(I18nManager.format("quiz.question.counter", currentNum, total));
-        counterLabel.getStyleClass().add("section-label");
+        // --- PROGRESS BAR + COUNTER ROW ---
+        double progressValue = selectedOptionInCurrent != null
+                ? (double) currentNum / total
+                : (double) (currentNum - 1) / total;
 
-        Label scoreLabel = new Label(I18nManager.format("quiz.score.live", quizService.getCorrectCount()));
-        scoreLabel.getStyleClass().add("section-label");
-
-        Region spacer = new Region();
-        HBox.setHgrow(spacer, Priority.ALWAYS);
-        HBox topInfo = new HBox(counterLabel, spacer, scoreLabel);
-
-        ProgressBar progressBar = new ProgressBar((double) (currentNum - 1) / total);
+        ProgressBar progressBar = new ProgressBar(progressValue);
+        progressBar.getStyleClass().add("quiz-progress");
         progressBar.setMaxWidth(Double.MAX_VALUE);
+        HBox.setHgrow(progressBar, Priority.ALWAYS);
 
-        VBox headerBox = new VBox(8, topInfo, progressBar);
-        headerBox.setMaxWidth(640);
-        headerBox.setAlignment(Pos.CENTER);
+        Label counterLabel = new Label(I18nManager.format("quiz.question.counter", currentNum, total));
+        counterLabel.setStyle("-fx-font-size: 12.5px; -fx-text-fill: #6E5D4F; -fx-font-weight: bold;");
 
-        // Question card
-        VBox card = new VBox(16);
-        card.getStyleClass().add("card");
-        card.setMaxWidth(640);
+        Label scoreBadge = new Label(I18nManager.format("quiz.score.live", quizService.getCorrectCount()));
+        scoreBadge.setStyle(
+                "-fx-background-color: #EFEAE1; -fx-border-color: #C9BFB2; -fx-border-radius: 999px; " +
+                        "-fx-background-radius: 999px; -fx-padding: 3px 10px; -fx-font-size: 12px; -fx-font-weight: bold; -fx-text-fill: #25211E;"
+        );
+
+        HBox progressRow = new HBox(14, progressBar, counterLabel, scoreBadge);
+        progressRow.setAlignment(Pos.CENTER);
+
+        // --- SAGE GREEN QUESTION CARD ---
+        VBox questionCard = new VBox(12);
+        questionCard.getStyleClass().add("quiz-question-card");
+        questionCard.setAlignment(Pos.CENTER);
+
+        String categoryName = I18nManager.getCategoryName(quizService.getCurrentCategory()).toUpperCase();
+        Label kickerLabel = new Label(categoryName + "  •  A LITTLE THING WORTH KNOWING");
+        kickerLabel.getStyleClass().add("quiz-category-kicker");
 
         Label statementLabel = new Label(q.getStatement());
-        statementLabel.setStyle("-fx-font-size: 18px; -fx-font-weight: bold; -fx-text-fill: #25211E;");
+        statementLabel.getStyleClass().add("quiz-statement-label");
         statementLabel.setWrapText(true);
+        statementLabel.setMinHeight(Region.USE_PREF_SIZE);
 
-        VBox optionsBox = new VBox(10);
+        questionCard.getChildren().addAll(kickerLabel, statementLabel);
+
+        // --- PILL-SHAPED OPTION BUTTONS (A, B, C) ---
+        VBox optionsBox = new VBox(12);
         List<Button> optionButtons = new ArrayList<>();
         char[] prefixes = {'A', 'B', 'C'};
 
@@ -82,35 +108,29 @@ public class QuizView {
         feedbackLabel.setManaged(false);
 
         Label tipLabel = new Label("💡 " + q.getEducationalTip());
-        tipLabel.getStyleClass().add("tip-box");
+        tipLabel.getStyleClass().add("quiz-tip-card");
         tipLabel.setWrapText(true);
         tipLabel.setMaxWidth(Double.MAX_VALUE);
         tipLabel.setVisible(false);
         tipLabel.setManaged(false);
 
         boolean isLast = (currentNum == total);
-        Button nextBtn = new Button(I18nManager.get(isLast ? "quiz.finish" : "quiz.next"));
-        nextBtn.getStyleClass().add("btn-primary");
+        Button nextBtn = new Button(I18nManager.get(isLast ? "quiz.finish" : "quiz.next") + "   →");
+        nextBtn.getStyleClass().add("quiz-next-btn");
         nextBtn.setDisable(true);
-
-        Button quitBtn = new Button(I18nManager.get("quiz.quit"));
-        quitBtn.getStyleClass().add("btn-secondary");
-        quitBtn.setOnAction(e -> confirmQuit());
 
         for (int i = 0; i < q.getOptions().size(); i++) {
             final int chosenIndex = i;
-            Button optBtn = new Button(prefixes[i] + ")  " + q.getOptions().get(i));
-            optBtn.getStyleClass().add("option-button");
-            optBtn.setMaxWidth(Double.MAX_VALUE);
-            optBtn.setWrapText(true);
+            Button optBtn = createPillOptionButton(String.valueOf(prefixes[i]), q.getOptions().get(i), contentWidthBinding);
 
             optBtn.setOnAction(e -> {
                 if (selectedOptionInCurrent != null) return;
                 selectedOptionInCurrent = chosenIndex;
 
                 boolean isCorrect = quizService.submitAnswer(chosenIndex);
+                progressBar.setProgress((double) currentNum / total);
                 applyAnsweredVisualState(q, chosenIndex, isCorrect, optionButtons, feedbackLabel, tipLabel, nextBtn);
-                scoreLabel.setText(I18nManager.format("quiz.score.live", quizService.getCorrectCount()));
+                scoreBadge.setText(I18nManager.format("quiz.score.live", quizService.getCorrectCount()));
                 root.requestFocus();
             });
 
@@ -118,7 +138,7 @@ public class QuizView {
             optionsBox.getChildren().add(optBtn);
         }
 
-        // Restore visual state if user switched language after answering this question
+        // Restore state if user switched language mid-question
         if (selectedOptionInCurrent != null) {
             boolean wasCorrect = (selectedOptionInCurrent == q.getCorrectIndex());
             applyAnsweredVisualState(q, selectedOptionInCurrent, wasCorrect, optionButtons, feedbackLabel, tipLabel, nextBtn);
@@ -134,7 +154,7 @@ public class QuizView {
             }
         });
 
-        // Keyboard shortcuts: A/B/C (case-insensitive) to answer, Enter/Space to advance
+        // Keyboard shortcuts: A/B/C to answer, Enter/Space to continue
         root.setOnKeyPressed((KeyEvent event) -> {
             KeyCode code = event.getCode();
             String text = event.getText() != null ? event.getText().toUpperCase() : "";
@@ -154,18 +174,117 @@ public class QuizView {
             }
         });
 
-        Region bottomSpacer = new Region();
-        HBox.setHgrow(bottomSpacer, Priority.ALWAYS);
-        HBox bottomBar = new HBox(12, quitBtn, bottomSpacer, nextBtn);
-        bottomBar.setAlignment(Pos.CENTER);
+        // --- BOTTOM ACTION BAR (Centered Next CTA + Subtle Quit Button) ---
+        Button quitBtn = new Button(I18nManager.get("quiz.quit"));
+        quitBtn.setStyle(
+                "-fx-background-color: transparent; -fx-text-fill: #6E5D4F; -fx-font-size: 13px; " +
+                        "-fx-font-weight: bold; -fx-cursor: hand; -fx-underline: true;"
+        );
+        quitBtn.setOnAction(e -> confirmQuit());
 
-        card.getChildren().addAll(statementLabel, optionsBox, feedbackLabel, tipLabel, bottomBar);
+        StackPane bottomActionPane = new StackPane();
+        bottomActionPane.setPadding(new Insets(8, 0, 0, 0));
+        StackPane.setAlignment(nextBtn, Pos.CENTER);
+        StackPane.setAlignment(quitBtn, Pos.CENTER_LEFT);
+        bottomActionPane.getChildren().addAll(quitBtn, nextBtn);
 
-        VBox centerLayout = new VBox(16, headerBox, card);
-        centerLayout.setAlignment(Pos.CENTER);
-        root.setCenter(centerLayout);
+        VBox centralColumn = new VBox(20, progressRow, questionCard, optionsBox, feedbackLabel, tipLabel, bottomActionPane);
+        centralColumn.prefWidthProperty().bind(contentWidthBinding);
+        centralColumn.maxWidthProperty().bind(contentWidthBinding);
+        centralColumn.setMaxHeight(Region.USE_PREF_SIZE);
+        centralColumn.setAlignment(Pos.CENTER);
+
+        ScrollPane centerScroll = new ScrollPane(centralColumn);
+        centerScroll.setFitToWidth(true);
+        centerScroll.setHbarPolicy(ScrollPane.ScrollBarPolicy.NEVER);
+        centerScroll.setVbarPolicy(ScrollPane.ScrollBarPolicy.AS_NEEDED);
+        centerScroll.setStyle("-fx-background-color: transparent; -fx-background: transparent; -fx-padding: 0;");
+
+        VBox centerWrapper = new VBox(centralColumn);
+        centerWrapper.setAlignment(Pos.CENTER);
+        root.setCenter(centerWrapper);
+
+        // --- SUBTLE FOOTER ---
+        root.setBottom(buildFooterBar());
 
         Platform.runLater(root::requestFocus);
+    }
+
+    private HBox buildTopBrandBar() {
+        Label pawIcon = new Label("🐾");
+        pawIcon.setStyle("-fx-font-size: 20px; -fx-text-fill: #8A9A86;");
+
+        Label brandTitle = new Label("Nous Colls");
+        brandTitle.setStyle("-fx-font-family: 'Patrick Hand', 'Lato', sans-serif; -fx-font-size: 20px; -fx-font-weight: bold; -fx-text-fill: #6E5D4F;");
+
+        Label brandSub = new Label("PROTECTORA D'ANIMALS");
+        brandSub.setStyle("-fx-font-size: 8.5px; -fx-font-weight: bold; -fx-text-fill: #8C827A;");
+
+        VBox brandTexts = new VBox(0, brandTitle, brandSub);
+        HBox brandBox = new HBox(8, pawIcon, brandTexts);
+        brandBox.setAlignment(Pos.CENTER_LEFT);
+
+        Region spacer = new Region();
+        HBox.setHgrow(spacer, Priority.ALWAYS);
+
+        Label mottoLabel = new Label("A little learning. A lot of love.");
+        mottoLabel.setStyle("-fx-font-family: 'Patrick Hand', 'Lato', sans-serif; -fx-font-size: 14px; -fx-text-fill: #8C827A;");
+
+        LanguageBar languageBar = new LanguageBar(() -> {
+            quizService.switchSessionLanguage(I18nManager.getCurrentLanguageCode());
+            renderCurrentQuestion();
+        });
+
+        HBox rightHeader = new HBox(18, mottoLabel, languageBar);
+        rightHeader.setAlignment(Pos.CENTER_RIGHT);
+
+        HBox header = new HBox(brandBox, spacer, rightHeader);
+        header.setAlignment(Pos.CENTER);
+        header.setPadding(new Insets(0, 0, 14, 0));
+        return header;
+    }
+
+    private HBox buildFooterBar() {
+        Label leftFooter = new Label("Protectora d'Animals Nous Colls");
+        leftFooter.setStyle("-fx-font-size: 11px; -fx-text-fill: #9C9288;");
+
+        Region spacer = new Region();
+        HBox.setHgrow(spacer, Priority.ALWAYS);
+
+        Label rightFooter = new Label("Learning to care, one question at a time.");
+        rightFooter.setStyle("-fx-font-size: 11px; -fx-text-fill: #9C9288;");
+
+        HBox footer = new HBox(leftFooter, spacer, rightFooter);
+        footer.setPadding(new Insets(12, 0, 0, 0));
+        return footer;
+    }
+
+    private Button createPillOptionButton(String letter, String optionText, DoubleBinding containerWidthBinding) {
+        Label badge = new Label(letter);
+        badge.getStyleClass().add("quiz-option-badge");
+
+        Label text = new Label(optionText);
+        text.getStyleClass().add("quiz-option-text");
+        text.setWrapText(true);
+        text.setTextOverrun(OverrunStyle.CLIP);
+        text.setMinHeight(Region.USE_PREF_SIZE);
+        text.maxWidthProperty().bind(containerWidthBinding.subtract(95));
+        text.prefWidthProperty().bind(containerWidthBinding.subtract(95));
+
+        HBox content = new HBox(16, badge, text);
+        content.setAlignment(Pos.CENTER_LEFT);
+        content.prefWidthProperty().bind(containerWidthBinding.subtract(36));
+        content.maxWidthProperty().bind(containerWidthBinding.subtract(36));
+
+        Button btn = new Button();
+        btn.getStyleClass().add("quiz-option-pill");
+        btn.setGraphic(content);
+        btn.setContentDisplay(ContentDisplay.GRAPHIC_ONLY);
+        btn.setMaxWidth(Double.MAX_VALUE);
+        btn.setMinHeight(56);
+        btn.setPrefHeight(Region.USE_PREF_SIZE);
+        btn.setMaxHeight(Region.USE_PREF_SIZE);
+        return btn;
     }
 
     private void applyAnsweredVisualState(Question q, int chosenIndex, boolean isCorrect,
@@ -174,17 +293,19 @@ public class QuizView {
         for (Button b : optionButtons) {
             b.setDisable(true);
         }
-        optionButtons.get(q.getCorrectIndex()).getStyleClass().add("option-correct");
+        optionButtons.get(q.getCorrectIndex()).getStyleClass().add("quiz-option-correct");
+
         if (isCorrect) {
             feedbackLabel.setText(I18nManager.get("quiz.feedback.correct"));
-            feedbackLabel.setStyle("-fx-font-size: 14.5px; -fx-font-weight: bold; -fx-text-fill: #25211E; " +
-                    "-fx-background-color: #DCE8D9; -fx-border-color: #6E5D4F; -fx-border-radius: 8; -fx-background-radius: 8; -fx-padding: 8 12;");
+            feedbackLabel.setStyle("-fx-font-size: 13.5px; -fx-font-weight: bold; -fx-text-fill: #1B5E20; " +
+                    "-fx-background-color: #DCE8D9; -fx-border-color: #5A7D56; -fx-border-radius: 12px; -fx-background-radius: 12px; -fx-padding: 10px 14px;");
         } else {
-            optionButtons.get(chosenIndex).getStyleClass().add("option-wrong");
+            optionButtons.get(chosenIndex).getStyleClass().add("quiz-option-wrong");
             feedbackLabel.setText(I18nManager.format("quiz.feedback.incorrect", q.getCorrectAnswerText()));
-            feedbackLabel.setStyle("-fx-font-size: 14.5px; -fx-font-weight: bold; -fx-text-fill: #25211E; " +
-                    "-fx-background-color: #FBE9E9; -fx-border-color: #D96B6B; -fx-border-radius: 8; -fx-background-radius: 8; -fx-padding: 8 12;");
+            feedbackLabel.setStyle("-fx-font-size: 13.5px; -fx-font-weight: bold; -fx-text-fill: #922B21; " +
+                    "-fx-background-color: #FBE9E9; -fx-border-color: #D96B6B; -fx-border-radius: 12px; -fx-background-radius: 12px; -fx-padding: 10px 14px;");
         }
+
         feedbackLabel.setVisible(true);
         feedbackLabel.setManaged(true);
         tipLabel.setVisible(true);
