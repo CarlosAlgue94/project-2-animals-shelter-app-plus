@@ -1,11 +1,12 @@
 package org.nouscolls.view;
 
+import javafx.application.Platform;
 import javafx.geometry.Insets;
 import javafx.geometry.Pos;
 import javafx.scene.Parent;
-import javafx.scene.control.Button;
-import javafx.scene.control.Label;
-import javafx.scene.control.ProgressBar;
+import javafx.scene.control.*;
+import javafx.scene.input.KeyCode;
+import javafx.scene.input.KeyEvent;
 import javafx.scene.layout.*;
 import org.nouscolls.MainApp;
 import org.nouscolls.model.Question;
@@ -14,20 +15,24 @@ import org.nouscolls.service.QuizService;
 
 import java.util.ArrayList;
 import java.util.List;
+import java.util.Optional;
 
 public class QuizView {
     private final MainApp app;
     private final QuizService quizService;
     private final BorderPane root;
+    private boolean answeredCurrent = false;
 
     public QuizView(MainApp app, QuizService quizService) {
         this.app = app;
         this.quizService = quizService;
         this.root = new BorderPane();
+        this.root.setFocusTraversable(true);
         renderCurrentQuestion();
     }
 
     private void renderCurrentQuestion() {
+        answeredCurrent = false;
         root.setPadding(new Insets(24));
         Question q = quizService.getCurrentQuestion();
         int currentNum = quizService.getCurrentQuestionNumber();
@@ -81,6 +86,10 @@ public class QuizView {
         nextBtn.getStyleClass().add("btn-primary");
         nextBtn.setDisable(true);
 
+        Button quitBtn = new Button(I18nManager.get("quiz.quit"));
+        quitBtn.getStyleClass().add("btn-secondary");
+        quitBtn.setOnAction(e -> confirmQuit());
+
         for (int i = 0; i < q.getOptions().size(); i++) {
             final int chosenIndex = i;
             Button optBtn = new Button(prefixes[i] + ")  " + q.getOptions().get(i));
@@ -89,6 +98,9 @@ public class QuizView {
             optBtn.setWrapText(true);
 
             optBtn.setOnAction(e -> {
+                if (answeredCurrent) return;
+                answeredCurrent = true;
+
                 boolean isCorrect = quizService.submitAnswer(chosenIndex);
                 for (Button b : optionButtons) {
                     b.setDisable(true);
@@ -109,6 +121,7 @@ public class QuizView {
                 tipLabel.setManaged(true);
                 nextBtn.setDisable(false);
                 scoreLabel.setText(I18nManager.format("quiz.score.live", quizService.getCorrectCount()));
+                root.requestFocus();
             });
 
             optionButtons.add(optBtn);
@@ -124,14 +137,53 @@ public class QuizView {
             }
         });
 
-        HBox bottomBar = new HBox(nextBtn);
-        bottomBar.setAlignment(Pos.CENTER_RIGHT);
+        // Keyboard shortcuts: A/B/C to answer, Enter/Space to advance
+        root.setOnKeyPressed((KeyEvent event) -> {
+            KeyCode code = event.getCode();
+            if (!answeredCurrent) {
+                int idx = switch (code) {
+                    case A -> 0;
+                    case B -> 1;
+                    case C -> 2;
+                    default -> -1;
+                };
+                if (idx >= 0 && idx < optionButtons.size()) {
+                    optionButtons.get(idx).fire();
+                    event.consume();
+                }
+            } else if ((code == KeyCode.ENTER || code == KeyCode.SPACE) && !nextBtn.isDisabled()) {
+                nextBtn.fire();
+                event.consume();
+            }
+        });
+
+        Region bottomSpacer = new Region();
+        HBox.setHgrow(bottomSpacer, Priority.ALWAYS);
+        HBox bottomBar = new HBox(12, quitBtn, bottomSpacer, nextBtn);
+        bottomBar.setAlignment(Pos.CENTER);
 
         card.getChildren().addAll(statementLabel, optionsBox, feedbackLabel, tipLabel, bottomBar);
 
         VBox centerLayout = new VBox(16, headerBox, card);
         centerLayout.setAlignment(Pos.CENTER);
         root.setCenter(centerLayout);
+
+        Platform.runLater(root::requestFocus);
+    }
+
+    private void confirmQuit() {
+        Alert alert = new Alert(Alert.AlertType.CONFIRMATION);
+        alert.initOwner(root.getScene().getWindow());
+        alert.setTitle(I18nManager.get("quiz.quit.title"));
+        alert.setHeaderText(I18nManager.get("quiz.quit.header"));
+        alert.setContentText(I18nManager.get("quiz.quit.content"));
+
+        Optional<ButtonType> result = alert.showAndWait();
+        if (result.isPresent() && result.get() == ButtonType.OK) {
+            app.showWelcomeView();
+        } else {
+            root.requestFocus();
+        }
     }
 
     public Parent getView() {
