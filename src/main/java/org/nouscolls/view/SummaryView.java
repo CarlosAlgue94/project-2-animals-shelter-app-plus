@@ -30,6 +30,12 @@ public class SummaryView {
     private void buildUI() {
         root.setPadding(new Insets(24));
 
+        // Top language switcher
+        root.setTop(new LanguageBar(() -> {
+            quizService.switchSessionLanguage(I18nManager.getCurrentLanguageCode());
+            app.showSummaryView();
+        }));
+
         VBox card = new VBox(14);
         card.getStyleClass().add("card");
         card.setMaxWidth(660);

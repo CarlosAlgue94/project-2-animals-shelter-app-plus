@@ -13,6 +13,10 @@ public class FailedQuestionAttempt {
         return question;
     }
 
+    public int getSelectedOptionIndex() {
+        return selectedOptionIndex;
+    }
+
     public String getUserAnswerText() {
         if (selectedOptionIndex >= 0 && selectedOptionIndex < question.getOptions().size()) {
             return question.getOptions().get(selectedOptionIndex);

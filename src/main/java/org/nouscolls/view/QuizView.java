@@ -21,7 +21,7 @@ public class QuizView {
     private final MainApp app;
     private final QuizService quizService;
     private final BorderPane root;
-    private boolean answeredCurrent = false;
+    private Integer selectedOptionInCurrent = null;
 
     public QuizView(MainApp app, QuizService quizService) {
         this.app = app;
@@ -32,8 +32,14 @@ public class QuizView {
     }
 
     private void renderCurrentQuestion() {
-        answeredCurrent = false;
         root.setPadding(new Insets(24));
+
+        // Top language switcher
+        root.setTop(new LanguageBar(() -> {
+            quizService.switchSessionLanguage(I18nManager.getCurrentLanguageCode());
+            renderCurrentQuestion();
+        }));
+
         Question q = quizService.getCurrentQuestion();
         int currentNum = quizService.getCurrentQuestionNumber();
         int total = quizService.getTotalQuestions();
@@ -98,28 +104,11 @@ public class QuizView {
             optBtn.setWrapText(true);
 
             optBtn.setOnAction(e -> {
-                if (answeredCurrent) return;
-                answeredCurrent = true;
+                if (selectedOptionInCurrent != null) return;
+                selectedOptionInCurrent = chosenIndex;
 
                 boolean isCorrect = quizService.submitAnswer(chosenIndex);
-                for (Button b : optionButtons) {
-                    b.setDisable(true);
-                }
-
-                optionButtons.get(q.getCorrectIndex()).getStyleClass().add("option-correct");
-                if (isCorrect) {
-                    feedbackLabel.setText(I18nManager.get("quiz.feedback.correct"));
-                    feedbackLabel.setStyle("-fx-font-size: 15px; -fx-font-weight: bold; -fx-text-fill: #2E7D52;");
-                } else {
-                    optBtn.getStyleClass().add("option-wrong");
-                    feedbackLabel.setText(I18nManager.format("quiz.feedback.incorrect", q.getCorrectAnswerText()));
-                    feedbackLabel.setStyle("-fx-font-size: 15px; -fx-font-weight: bold; -fx-text-fill: #C0392B;");
-                }
-
-                feedbackLabel.setVisible(true);
-                tipLabel.setVisible(true);
-                tipLabel.setManaged(true);
-                nextBtn.setDisable(false);
+                applyAnsweredVisualState(q, chosenIndex, isCorrect, optionButtons, feedbackLabel, tipLabel, nextBtn);
                 scoreLabel.setText(I18nManager.format("quiz.score.live", quizService.getCorrectCount()));
                 root.requestFocus();
             });
@@ -128,7 +117,14 @@ public class QuizView {
             optionsBox.getChildren().add(optBtn);
         }
 
+        // Restore visual state if user switched language after answering this question
+        if (selectedOptionInCurrent != null) {
+            boolean wasCorrect = (selectedOptionInCurrent == q.getCorrectIndex());
+            applyAnsweredVisualState(q, selectedOptionInCurrent, wasCorrect, optionButtons, feedbackLabel, tipLabel, nextBtn);
+        }
+
         nextBtn.setOnAction(e -> {
+            selectedOptionInCurrent = null;
             if (quizService.advanceToNextQuestion()) {
                 renderCurrentQuestion();
             } else {
@@ -137,16 +133,16 @@ public class QuizView {
             }
         });
 
-        // Keyboard shortcuts: A/B/C to answer, Enter/Space to advance
+        // Keyboard shortcuts: A/B/C (case-insensitive) to answer, Enter/Space to advance
         root.setOnKeyPressed((KeyEvent event) -> {
             KeyCode code = event.getCode();
-            if (!answeredCurrent) {
-                int idx = switch (code) {
-                    case A -> 0;
-                    case B -> 1;
-                    case C -> 2;
-                    default -> -1;
-                };
+            String text = event.getText() != null ? event.getText().toUpperCase() : "";
+            if (selectedOptionInCurrent == null) {
+                int idx = -1;
+                if (code == KeyCode.A || "A".equals(text)) idx = 0;
+                else if (code == KeyCode.B || "B".equals(text)) idx = 1;
+                else if (code == KeyCode.C || "C".equals(text)) idx = 2;
+
                 if (idx >= 0 && idx < optionButtons.size()) {
                     optionButtons.get(idx).fire();
                     event.consume();
@@ -169,6 +165,27 @@ public class QuizView {
         root.setCenter(centerLayout);
 
         Platform.runLater(root::requestFocus);
+    }
+
+    private void applyAnsweredVisualState(Question q, int chosenIndex, boolean isCorrect,
+                                          List<Button> optionButtons, Label feedbackLabel,
+                                          Label tipLabel, Button nextBtn) {
+        for (Button b : optionButtons) {
+            b.setDisable(true);
+        }
+        optionButtons.get(q.getCorrectIndex()).getStyleClass().add("option-correct");
+        if (isCorrect) {
+            feedbackLabel.setText(I18nManager.get("quiz.feedback.correct"));
+            feedbackLabel.setStyle("-fx-font-size: 15px; -fx-font-weight: bold; -fx-text-fill: #2E7D52;");
+        } else {
+            optionButtons.get(chosenIndex).getStyleClass().add("option-wrong");
+            feedbackLabel.setText(I18nManager.format("quiz.feedback.incorrect", q.getCorrectAnswerText()));
+            feedbackLabel.setStyle("-fx-font-size: 15px; -fx-font-weight: bold; -fx-text-fill: #C0392B;");
+        }
+        feedbackLabel.setVisible(true);
+        tipLabel.setVisible(true);
+        tipLabel.setManaged(true);
+        nextBtn.setDisable(false);
     }
 
     private void confirmQuit() {

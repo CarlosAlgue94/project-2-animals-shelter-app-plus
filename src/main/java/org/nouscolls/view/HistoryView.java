@@ -36,6 +36,9 @@ public class HistoryView {
     private void buildUI() {
         root.setPadding(new Insets(24));
 
+        // Top language switcher
+        root.setTop(new LanguageBar(app::showHistoryView));
+
         VBox card = new VBox(16);
         card.getStyleClass().add("card");
         card.setMaxWidth(760);

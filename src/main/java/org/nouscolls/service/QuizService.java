@@ -24,8 +24,10 @@ public class QuizService {
     private String currentCategory = "DOGS";
     private String currentLanguage = "EN";
 
+    private List<Integer> sessionPoolIndices = new ArrayList<>();
     private List<Question> sessionQuestions = new ArrayList<>();
     private List<FailedQuestionAttempt> failedAttempts = new ArrayList<>();
+    private List<Integer> failedQuestionSessionIndices = new ArrayList<>();
     private int currentQuestionIndex = 0;
     private int correctCount = 0;
 
@@ -51,18 +53,55 @@ public class QuizService {
         this.currentCategory = category.toUpperCase();
         this.currentLanguage = language.toUpperCase();
 
-        List<Question> pool = new ArrayList<>(
-                repository.findQuestionsByCategoryAndLanguage(this.currentCategory, this.currentLanguage)
-        );
+        List<Question> pool = repository.findQuestionsByCategoryAndLanguage(this.currentCategory, this.currentLanguage);
         if (pool.size() < amount) {
             throw new IllegalStateException("Not enough questions in database for category " + this.currentCategory);
         }
 
-        Collections.shuffle(pool);
-        this.sessionQuestions = new ArrayList<>(pool.subList(0, amount));
+        List<Integer> indices = new ArrayList<>();
+        for (int i = 0; i < pool.size(); i++) {
+            indices.add(i);
+        }
+        Collections.shuffle(indices);
+
+        this.sessionPoolIndices = new ArrayList<>(indices.subList(0, amount));
+        this.sessionQuestions = new ArrayList<>();
+        for (int idx : this.sessionPoolIndices) {
+            this.sessionQuestions.add(pool.get(idx));
+        }
+
         this.failedAttempts = new ArrayList<>();
+        this.failedQuestionSessionIndices = new ArrayList<>();
         this.currentQuestionIndex = 0;
         this.correctCount = 0;
+    }
+
+    public void switchSessionLanguage(String newLanguage) {
+        String targetLang = newLanguage.toUpperCase();
+        if (this.currentLanguage.equals(targetLang) || sessionPoolIndices.isEmpty()) {
+            this.currentLanguage = targetLang;
+            return;
+        }
+
+        List<Question> translatedPool = repository.findQuestionsByCategoryAndLanguage(this.currentCategory, targetLang);
+        if (translatedPool.size() <= Collections.max(sessionPoolIndices)) {
+            return;
+        }
+
+        List<Question> translatedSession = new ArrayList<>();
+        for (int poolIdx : sessionPoolIndices) {
+            translatedSession.add(translatedPool.get(poolIdx));
+        }
+        this.sessionQuestions = translatedSession;
+        this.currentLanguage = targetLang;
+
+        List<FailedQuestionAttempt> updatedFailed = new ArrayList<>();
+        for (int i = 0; i < failedAttempts.size(); i++) {
+            int sessionIdx = failedQuestionSessionIndices.get(i);
+            int chosenOpt = failedAttempts.get(i).getSelectedOptionIndex();
+            updatedFailed.add(new FailedQuestionAttempt(sessionQuestions.get(sessionIdx), chosenOpt));
+        }
+        this.failedAttempts = updatedFailed;
     }
 
     public Question getCurrentQuestion() {
@@ -83,6 +122,7 @@ public class QuizService {
             correctCount++;
         } else {
             failedAttempts.add(new FailedQuestionAttempt(current, selectedOptionIndex));
+            failedQuestionSessionIndices.add(currentQuestionIndex);
         }
         return isCorrect;
     }
