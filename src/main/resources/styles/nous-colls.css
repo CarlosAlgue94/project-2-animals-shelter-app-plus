@@ -1,105 +1,354 @@
 .root {
-    -fx-font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
-    -fx-background-color: #F6F4EE;
-    -fx-text-fill: #2B332A;
+    -fx-font-family: "Lato", "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+    -fx-background-color: #F7F4EF;
+    -fx-text-fill: #25211E;
 }
 
+/* Main container card — 30% Verd Sàlvia Orgànic (#8A9A86) */
 .card {
-    -fx-background-color: #FFFFFF;
-    -fx-background-radius: 14px;
-    -fx-border-color: #E2DDD2;
-    -fx-border-radius: 14px;
-    -fx-border-width: 1px;
-    -fx-effect: dropshadow(three-pass-box, rgba(43, 51, 42, 0.08), 12, 0, 0, 4);
-    -fx-padding: 24px;
+    -fx-background-color: #8A9A86;
+    -fx-background-radius: 16px;
+    -fx-border-color: #6E5D4F;
+    -fx-border-radius: 16px;
+    -fx-border-width: 1.5px;
+    -fx-effect: dropshadow(three-pass-box, rgba(37, 33, 30, 0.16), 18, 0, 0, 6);
+    -fx-padding: 26px 28px;
 }
 
+/* Typography (Patrick Hand for titles, Lato for body & UI) */
 .title-label {
-    -fx-font-size: 24px;
-    -fx-font-weight: bold;
-    -fx-text-fill: #2E5A44;
+    -fx-font-family: "Patrick Hand";
+    -fx-font-size: 31px;
+    -fx-text-fill: #25211E;
 }
 
 .subtitle-label {
+    -fx-font-family: "Lato", "Segoe UI", sans-serif;
     -fx-font-size: 14px;
-    -fx-text-fill: #6B756A;
+    -fx-font-weight: bold;
+    -fx-text-fill: #25211E;
+    -fx-opacity: 0.85;
 }
 
 .section-label {
-    -fx-font-size: 14px;
+    -fx-font-family: "Lato", "Segoe UI", sans-serif;
+    -fx-font-size: 13.5px;
     -fx-font-weight: bold;
-    -fx-text-fill: #2B332A;
+    -fx-text-fill: #25211E;
 }
 
-.btn-primary {
-    -fx-background-color: #2E5A44;
-    -fx-text-fill: #FFFFFF;
-    -fx-font-size: 15px;
-    -fx-font-weight: bold;
+.error-label {
+    -fx-background-color: #FBE9E9;
+    -fx-border-color: #D96B6B;
+    -fx-border-radius: 8px;
     -fx-background-radius: 8px;
+    -fx-padding: 6px 10px;
+    -fx-text-fill: #8E2C2C;
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+}
+
+/* Subtle divider lines (#6E5D4F — Marró terra fosc) */
+.separator *.line {
+    -fx-border-color: #6E5D4F;
+    -fx-border-width: 1px 0 0 0;
+    -fx-opacity: 0.55;
+}
+
+/* Buttons: 10% Call to Action (#F4A261) & Secondary (#F7F4EF / #6E5D4F) */
+.btn-primary {
+    -fx-background-color: #F4A261;
+    -fx-text-fill: #25211E;
+    -fx-font-size: 14.5px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 10px;
+    -fx-border-color: #6E5D4F;
+    -fx-border-radius: 10px;
+    -fx-border-width: 1.2px;
     -fx-padding: 10px 22px;
     -fx-cursor: hand;
 }
 .btn-primary:hover {
-    -fx-background-color: #234635;
+    -fx-background-color: #EE934B;
+}
+.btn-primary:pressed {
+    -fx-background-color: #E08238;
+}
+.btn-primary:disabled {
+    -fx-opacity: 0.50;
+    -fx-cursor: default;
 }
 
 .btn-secondary {
-    -fx-background-color: #EAE4D7;
-    -fx-text-fill: #2B332A;
-    -fx-font-size: 14px;
+    -fx-background-color: #F7F4EF;
+    -fx-text-fill: #25211E;
+    -fx-font-size: 13.5px;
     -fx-font-weight: bold;
-    -fx-background-radius: 8px;
+    -fx-background-radius: 10px;
+    -fx-border-color: #6E5D4F;
+    -fx-border-radius: 10px;
+    -fx-border-width: 1.2px;
     -fx-padding: 9px 18px;
     -fx-cursor: hand;
 }
 .btn-secondary:hover {
-    -fx-background-color: #DDD4C2;
+    -fx-background-color: #EDE7DC;
+}
+.btn-secondary:pressed {
+    -fx-background-color: #E2D9C9;
 }
 
+/* TextField, Spinner & ComboBox (Sorra #F7F4EF inside Sage card for crisp contrast) */
+.text-field {
+    -fx-background-color: #F7F4EF;
+    -fx-border-color: #6E5D4F;
+    -fx-border-radius: 9px;
+    -fx-background-radius: 9px;
+    -fx-padding: 9px 12px;
+    -fx-font-size: 14px;
+    -fx-text-fill: #25211E;
+    -fx-prompt-text-fill: #6E5D4F;
+}
+.text-field:focused {
+    -fx-background-color: #FFFFFF;
+    -fx-border-color: #25211E;
+    -fx-border-width: 1.5px;
+}
+
+.spinner {
+    -fx-background-color: #F7F4EF;
+    -fx-border-color: #6E5D4F;
+    -fx-border-radius: 9px;
+    -fx-background-radius: 9px;
+}
+.spinner:hover, .spinner:focused {
+    -fx-border-color: #25211E;
+    -fx-border-width: 1.5px;
+}
+.spinner .text-field {
+    -fx-border-width: 0;
+    -fx-background-color: transparent;
+    -fx-padding: 7px 10px;
+    -fx-text-fill: #25211E;
+}
+.spinner .increment-arrow-button,
+.spinner .decrement-arrow-button {
+    -fx-background-color: #EAE3D5;
+    -fx-cursor: hand;
+}
+.spinner .increment-arrow-button:hover,
+.spinner .decrement-arrow-button:hover {
+    -fx-background-color: #DFD5C5;
+}
+.spinner .increment-arrow,
+.spinner .decrement-arrow {
+    -fx-background-color: #6E5D4F;
+}
+
+.combo-box {
+    -fx-background-color: #F7F4EF;
+    -fx-border-color: #6E5D4F;
+    -fx-border-radius: 9px;
+    -fx-background-radius: 9px;
+    -fx-padding: 3px 6px;
+    -fx-font-size: 13.5px;
+    -fx-cursor: hand;
+}
+.combo-box:hover, .combo-box:focused {
+    -fx-border-color: #25211E;
+}
+.combo-box .arrow {
+    -fx-background-color: #6E5D4F;
+}
+.combo-box .list-cell {
+    -fx-text-fill: #25211E;
+    -fx-background-color: transparent;
+}
+.combo-box-popup .list-view {
+    -fx-background-color: #F7F4EF;
+    -fx-border-color: #6E5D4F;
+    -fx-border-radius: 9px;
+    -fx-background-radius: 9px;
+    -fx-effect: dropshadow(three-pass-box, rgba(37, 33, 30, 0.16), 10, 0, 0, 3);
+}
+.combo-box-popup .list-view .list-cell {
+    -fx-text-fill: #25211E;
+}
+.combo-box-popup .list-view .list-cell:hover,
+.combo-box-popup .list-view .list-cell:selected {
+    -fx-background-color: #8A9A86;
+    -fx-text-fill: #25211E;
+    -fx-font-weight: bold;
+}
+
+/* RadioButtons (Sorra circles with #6E5D4F borders & markers) */
+.radio-button {
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #25211E;
+    -fx-cursor: hand;
+}
+.radio-button .radio {
+    -fx-background-color: #F7F4EF;
+    -fx-border-color: #6E5D4F;
+    -fx-border-radius: 100%;
+    -fx-border-width: 1.5px;
+    -fx-padding: 3px;
+}
+.radio-button:hover .radio {
+    -fx-background-color: #FFFFFF;
+}
+.radio-button:selected .radio {
+    -fx-border-color: #25211E;
+    -fx-background-color: #F7F4EF;
+}
+.radio-button:selected .radio .dot {
+    -fx-background-color: #6E5D4F;
+}
+
+/* Quiz ProgressBar (Sorra track + Sage Green bar) */
+.progress-bar {
+    -fx-pref-height: 11px;
+}
+.progress-bar > .track {
+    -fx-background-color: #E6DFD2;
+    -fx-border-color: #6E5D4F;
+    -fx-border-radius: 999px;
+    -fx-background-radius: 999px;
+}
+.progress-bar > .bar {
+    -fx-background-color: #8A9A86;
+    -fx-background-radius: 999px;
+    -fx-background-insets: 1;
+}
+
+/* Quiz Option Buttons (Sorra #F7F4EF cards inside Sage card) */
 .option-button {
-    -fx-background-color: #FAF9F5;
-    -fx-border-color: #CFC8B8;
+    -fx-background-color: #F7F4EF;
+    -fx-border-color: #6E5D4F;
     -fx-border-radius: 10px;
     -fx-background-radius: 10px;
-    -fx-padding: 14px 18px;
-    -fx-font-size: 15px;
-    -fx-text-fill: #2B332A;
+    -fx-padding: 13px 18px;
+    -fx-font-size: 14.5px;
+    -fx-text-fill: #25211E;
     -fx-alignment: CENTER_LEFT;
     -fx-cursor: hand;
 }
 .option-button:hover {
-    -fx-background-color: #EEF3EF;
-    -fx-border-color: #2E5A44;
+    -fx-background-color: #FFFFFF;
+    -fx-border-color: #25211E;
+}
+.option-button:disabled {
+    -fx-opacity: 1.0;
+    -fx-cursor: default;
 }
 
+/* Correct state */
 .option-correct {
-    -fx-background-color: #D9EFE2;
-    -fx-border-color: #2E7D52;
+    -fx-background-color: #DCE8D9;
+    -fx-border-color: #25211E;
     -fx-border-width: 2px;
-    -fx-text-fill: #1A4D31;
+    -fx-text-fill: #25211E;
     -fx-font-weight: bold;
 }
 
+/* Wrong / Alert state (Terracotta Red #D96B6B) */
 .option-wrong {
-    -fx-background-color: #F9DFDD;
-    -fx-border-color: #C0392B;
+    -fx-background-color: #FBE9E9;
+    -fx-border-color: #D96B6B;
     -fx-border-width: 2px;
-    -fx-text-fill: #782118;
+    -fx-text-fill: #25211E;
 }
 
+/* Educational Tip & Feedback Callout */
 .tip-box {
-    -fx-background-color: #FDF8E8;
-    -fx-border-color: #E6C875;
-    -fx-border-radius: 8px;
-    -fx-background-radius: 8px;
+    -fx-background-color: #F7F4EF;
+    -fx-border-color: #6E5D4F;
+    -fx-border-radius: 10px;
+    -fx-background-radius: 10px;
     -fx-padding: 12px 16px;
-    -fx-font-size: 13px;
-    -fx-text-fill: #5C4914;
+    -fx-font-size: 13.5px;
+    -fx-text-fill: #25211E;
 }
 
-.error-label {
-    -fx-text-fill: #C0392B;
+/* History TableView (Sorra rows inside Sage card) */
+.table-view {
+    -fx-background-color: #F7F4EF;
+    -fx-border-color: #6E5D4F;
+    -fx-border-radius: 10px;
+    -fx-background-radius: 10px;
+    -fx-padding: 0;
+}
+.table-view .column-header-background {
+    -fx-background-color: #EAE3D5;
+    -fx-background-radius: 9px 9px 0 0;
+}
+.table-view .column-header,
+.table-view .filler {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent transparent #6E5D4F transparent;
+    -fx-padding: 9px 8px;
+}
+.table-view .column-header .label {
     -fx-font-size: 13px;
     -fx-font-weight: bold;
+    -fx-text-fill: #25211E;
+}
+.table-view .table-row-cell {
+    -fx-background-color: #F7F4EF;
+    -fx-border-color: transparent transparent rgba(110, 93, 79, 0.25) transparent;
+    -fx-cell-size: 36px;
+}
+.table-view .table-row-cell:odd {
+    -fx-background-color: #FFFFFF;
+}
+.table-view .table-row-cell:selected {
+    -fx-background-color: #F4A261;
+}
+.table-view .table-row-cell:selected .table-cell {
+    -fx-text-fill: #25211E;
+    -fx-font-weight: bold;
+}
+.table-view .table-cell {
+    -fx-text-fill: #25211E;
+    -fx-font-size: 13.5px;
+    -fx-alignment: CENTER_LEFT;
+    -fx-padding: 0 10px;
+}
+
+/* ScrollPane & ScrollBars (#6E5D4F thumb) */
+.scroll-pane {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent;
+}
+.scroll-pane > .viewport {
+    -fx-background-color: transparent;
+}
+.scroll-bar:vertical,
+.scroll-bar:horizontal {
+    -fx-background-color: transparent;
+}
+.scroll-bar .thumb {
+    -fx-background-color: #6E5D4F;
+    -fx-background-radius: 999px;
+}
+.scroll-bar .thumb:hover {
+    -fx-background-color: #25211E;
+}
+.scroll-bar .increment-button,
+.scroll-bar .decrement-button {
+    -fx-padding: 0;
+    -fx-opacity: 0;
+}
+
+.compact .card {
+    -fx-padding: 18px 22px;
+}
+
+.compact .title-label {
+    -fx-font-size: 23px;
+}
+
+.compact .subtitle-label {
+    -fx-font-size: 13px;
 }

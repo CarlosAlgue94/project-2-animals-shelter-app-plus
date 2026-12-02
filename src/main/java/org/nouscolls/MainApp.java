@@ -1,6 +1,7 @@
 package org.nouscolls;
 
 import javafx.application.Application;
+import javafx.scene.text.Font;
 import javafx.scene.Scene;
 import javafx.stage.Stage;
 import org.nouscolls.repository.DataRepository;
@@ -30,6 +31,9 @@ public class MainApp extends Application {
         this.quizService = new QuizService(repository);
 
         WelcomeView welcomeView = new WelcomeView(this, quizService);
+        Font.loadFont(getClass().getResourceAsStream("/fonts/PatrickHand-Regular.ttf"), 16);
+        Font.loadFont(getClass().getResourceAsStream("/fonts/Lato-Regular.ttf"), 14);
+        Font.loadFont(getClass().getResourceAsStream("/fonts/Lato-Bold.ttf"), 14);
         this.mainScene = new Scene(welcomeView.getView(), 820, 640);
         this.mainScene.getStylesheets().add(
                 Objects.requireNonNull(getClass().getResource("/styles/nous-colls.css")).toExternalForm()

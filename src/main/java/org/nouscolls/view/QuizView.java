@@ -68,7 +68,7 @@ public class QuizView {
         card.setMaxWidth(640);
 
         Label statementLabel = new Label(q.getStatement());
-        statementLabel.setStyle("-fx-font-size: 18px; -fx-font-weight: bold;");
+        statementLabel.setStyle("-fx-font-size: 18px; -fx-font-weight: bold; -fx-text-fill: #25211E;");
         statementLabel.setWrapText(true);
 
         VBox optionsBox = new VBox(10);
@@ -77,8 +77,9 @@ public class QuizView {
 
         Label feedbackLabel = new Label();
         feedbackLabel.setWrapText(true);
-        feedbackLabel.setStyle("-fx-font-size: 14px; -fx-font-weight: bold;");
+        feedbackLabel.setMaxWidth(Double.MAX_VALUE);
         feedbackLabel.setVisible(false);
+        feedbackLabel.setManaged(false);
 
         Label tipLabel = new Label("💡 " + q.getEducationalTip());
         tipLabel.getStyleClass().add("tip-box");
@@ -176,13 +177,16 @@ public class QuizView {
         optionButtons.get(q.getCorrectIndex()).getStyleClass().add("option-correct");
         if (isCorrect) {
             feedbackLabel.setText(I18nManager.get("quiz.feedback.correct"));
-            feedbackLabel.setStyle("-fx-font-size: 15px; -fx-font-weight: bold; -fx-text-fill: #2E7D52;");
+            feedbackLabel.setStyle("-fx-font-size: 14.5px; -fx-font-weight: bold; -fx-text-fill: #25211E; " +
+                    "-fx-background-color: #DCE8D9; -fx-border-color: #6E5D4F; -fx-border-radius: 8; -fx-background-radius: 8; -fx-padding: 8 12;");
         } else {
             optionButtons.get(chosenIndex).getStyleClass().add("option-wrong");
             feedbackLabel.setText(I18nManager.format("quiz.feedback.incorrect", q.getCorrectAnswerText()));
-            feedbackLabel.setStyle("-fx-font-size: 15px; -fx-font-weight: bold; -fx-text-fill: #C0392B;");
+            feedbackLabel.setStyle("-fx-font-size: 14.5px; -fx-font-weight: bold; -fx-text-fill: #25211E; " +
+                    "-fx-background-color: #FBE9E9; -fx-border-color: #D96B6B; -fx-border-radius: 8; -fx-background-radius: 8; -fx-padding: 8 12;");
         }
         feedbackLabel.setVisible(true);
+        feedbackLabel.setManaged(true);
         tipLabel.setVisible(true);
         tipLabel.setManaged(true);
         nextBtn.setDisable(false);
@@ -194,6 +198,8 @@ public class QuizView {
         alert.setTitle(I18nManager.get("quiz.quit.title"));
         alert.setHeaderText(I18nManager.get("quiz.quit.header"));
         alert.setContentText(I18nManager.get("quiz.quit.content"));
+        alert.getDialogPane().getStylesheets().addAll(root.getScene().getStylesheets());
+        alert.getDialogPane().setStyle("-fx-background-color: #F7F4EF;");
 
         Optional<ButtonType> result = alert.showAndWait();
         if (result.isPresent() && result.get() == ButtonType.OK) {
