@@ -1,0 +1,105 @@
+.root {
+    -fx-font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+    -fx-background-color: #F6F4EE;
+    -fx-text-fill: #2B332A;
+}
+
+.card {
+    -fx-background-color: #FFFFFF;
+    -fx-background-radius: 14px;
+    -fx-border-color: #E2DDD2;
+    -fx-border-radius: 14px;
+    -fx-border-width: 1px;
+    -fx-effect: dropshadow(three-pass-box, rgba(43, 51, 42, 0.08), 12, 0, 0, 4);
+    -fx-padding: 24px;
+}
+
+.title-label {
+    -fx-font-size: 24px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #2E5A44;
+}
+
+.subtitle-label {
+    -fx-font-size: 14px;
+    -fx-text-fill: #6B756A;
+}
+
+.section-label {
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #2B332A;
+}
+
+.btn-primary {
+    -fx-background-color: #2E5A44;
+    -fx-text-fill: #FFFFFF;
+    -fx-font-size: 15px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 8px;
+    -fx-padding: 10px 22px;
+    -fx-cursor: hand;
+}
+.btn-primary:hover {
+    -fx-background-color: #234635;
+}
+
+.btn-secondary {
+    -fx-background-color: #EAE4D7;
+    -fx-text-fill: #2B332A;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 8px;
+    -fx-padding: 9px 18px;
+    -fx-cursor: hand;
+}
+.btn-secondary:hover {
+    -fx-background-color: #DDD4C2;
+}
+
+.option-button {
+    -fx-background-color: #FAF9F5;
+    -fx-border-color: #CFC8B8;
+    -fx-border-radius: 10px;
+    -fx-background-radius: 10px;
+    -fx-padding: 14px 18px;
+    -fx-font-size: 15px;
+    -fx-text-fill: #2B332A;
+    -fx-alignment: CENTER_LEFT;
+    -fx-cursor: hand;
+}
+.option-button:hover {
+    -fx-background-color: #EEF3EF;
+    -fx-border-color: #2E5A44;
+}
+
+.option-correct {
+    -fx-background-color: #D9EFE2;
+    -fx-border-color: #2E7D52;
+    -fx-border-width: 2px;
+    -fx-text-fill: #1A4D31;
+    -fx-font-weight: bold;
+}
+
+.option-wrong {
+    -fx-background-color: #F9DFDD;
+    -fx-border-color: #C0392B;
+    -fx-border-width: 2px;
+    -fx-text-fill: #782118;
+}
+
+.tip-box {
+    -fx-background-color: #FDF8E8;
+    -fx-border-color: #E6C875;
+    -fx-border-radius: 8px;
+    -fx-background-radius: 8px;
+    -fx-padding: 12px 16px;
+    -fx-font-size: 13px;
+    -fx-text-fill: #5C4914;
+}
+
+.error-label {
+    -fx-text-fill: #C0392B;
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+}
