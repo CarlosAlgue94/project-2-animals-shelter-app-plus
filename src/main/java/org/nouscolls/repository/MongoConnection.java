@@ -41,7 +41,7 @@ public class MongoConnection {
                     "required": ["category", "language", "statement", "options", "correctIndex", "educationalTip"],
                     "properties": {
                       "category": {
-                        "enum": ["DOGS", "CATS", "BIRDS"],
+                        "enum": ["DOGS", "CATS", "BIRDS", "SMALL_MAMMALS", "REPTILES_AMPHIBIANS"],
                         "description": "Valid pet category"
                       },
                       "language": {
@@ -93,7 +93,7 @@ public class MongoConnection {
                         "maxLength": 20
                       },
                       "category": {
-                        "enum": ["DOGS", "CATS", "BIRDS"]
+                        "enum": ["DOGS", "CATS", "BIRDS", "SMALL_MAMMALS", "REPTILES_AMPHIBIANS"]
                       },
                       "correctCount": {
                         "bsonType": "int",

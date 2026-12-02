@@ -1,0 +1,804 @@
+{
+  "questions": [
+    {
+      "category": "CATS",
+      "language": "ES",
+      "statement": "¿Qué sabor son incapaces de detectar los gatos debido a una mutación genética en sus receptores gustativos?",
+      "options": ["Amargo", "Dulce", "Salado"],
+      "correctIndex": 1,
+      "educationalTip": "Los gatos son carnívoros estrictos y no tienen ninguna necesidad nutricional de alimentos azucarados."
+    },
+    {
+      "category": "CATS",
+      "language": "ES",
+      "statement": "¿Cuántos dedos tiene en total un gato doméstico habitual entre sus cuatro patas?",
+      "options": ["16 dedos", "18 dedos", "20 dedos"],
+      "correctIndex": 1,
+      "educationalTip": "Tienen 5 dedos en cada pata delantera y 4 en cada trasera; recortar las puntas de las uñas evita uñas encarnadas."
+    },
+    {
+      "category": "CATS",
+      "language": "ES",
+      "statement": "¿Cuál es el término científico utilizado en etología para referirse a un grupo de gatos?",
+      "options": ["Jauría", "Parlamento", "Colonia (o clowder)"],
+      "correctIndex": 2,
+      "educationalTip": "Al introducir un gato nuevo en un hogar con más gatos, hazlo de forma gradual usando habitaciones separadas."
+    },
+    {
+      "category": "CATS",
+      "language": "ES",
+      "statement": "¿Qué característica anatómica permite a los gatos pasar por cualquier abertura por la que quepa su cabeza?",
+      "options": ["Sus clavículas flotantes no unidas rígidamente al esqueleto", "Sus huesos huecos en las patas", "Su falta de esternón"],
+      "correctIndex": 0,
+      "educationalTip": "Protege siempre ventanas y balcones con redes protectoras para evitar caídas accidentales."
+    },
+    {
+      "category": "CATS",
+      "language": "ES",
+      "statement": "¿Cuántos dientes permanentes tiene un gato doméstico adulto?",
+      "options": ["26 dientes", "30 dientes", "36 dientes"],
+      "correctIndex": 1,
+      "educationalTip": "Las revisiones dentales anuales ayudan a detectar enfermedades bucales a tiempo, ya que los gatos ocultan el dolor."
+    },
+    {
+      "category": "CATS",
+      "language": "ES",
+      "statement": "¿Qué raza de gato carece de cola de forma natural debido a una mutación originada en una isla del mar de Irlanda?",
+      "options": ["Scottish Fold", "Abisinio", "Manx"],
+      "correctIndex": 2,
+      "educationalTip": "La cola del gato es vital para su equilibrio y lenguaje corporal; nunca tires de un gato por la cola."
+    },
+    {
+      "category": "CATS",
+      "language": "ES",
+      "statement": "¿Cuál es el propósito principal del parpadeo lento de un gato dirigido a un humano o a otro gato?",
+      "options": ["Limpiar el polvo de la córnea", "Comunicar confianza, afecto y ausencia de agresión", "Ajustar la dilatación de la pupila a la luz"],
+      "correctIndex": 1,
+      "educationalTip": "Devuelve el parpadeo lento a tu gato: es una de las mejores formas de transmitirle seguridad y cariño."
+    },
+    {
+      "category": "CATS",
+      "language": "ES",
+      "statement": "¿Qué porcentaje aproximado de su vida pasan durmiendo los gatos domésticos?",
+      "options": ["Alrededor del 40%", "Alrededor del 50%", "Alrededor del 70%"],
+      "correctIndex": 2,
+      "educationalTip": "Los gatos duermen entre 12 y 16 horas al día; proporciónales lugares elevados y cómodos junto con juego diario."
+    },
+    {
+      "category": "CATS",
+      "language": "ES",
+      "statement": "¿Cómo se llamaba la primera gata lanzada al espacio por Francia en 1963?",
+      "options": ["Félicette", "Belka", "Minette"],
+      "correctIndex": 0,
+      "educationalTip": "Félicette era una gata callejera parisina; los gatos de refugio están llenos de personalidad y resiliencia."
+    },
+    {
+      "category": "CATS",
+      "language": "ES",
+      "statement": "¿Cómo se llaman las pequeñas espinas orientadas hacia atrás en la lengua del gato que ayudan en su acicalamiento?",
+      "options": ["Vellosidades", "Papilas filiformes", "Cilios"],
+      "correctIndex": 1,
+      "educationalTip": "Cepillar a tu gato con regularidad reduce las bolas de pelo causadas por el pelo ingerido al acicalarse."
+    },
+    {
+      "category": "CATS",
+      "language": "ES",
+      "statement": "¿Qué flor doméstica común es mortalmente tóxica para los gatos, incluso en cantidades mínimas de polen o agua del florero?",
+      "options": ["Rosas", "Orquídeas", "Lirios (Lilium)"],
+      "correctIndex": 2,
+      "educationalTip": "Mantén todos los lirios fuera de hogares con gatos: incluso acicalarse una pizca de polen puede causar fallo renal agudo."
+    },
+    {
+      "category": "CATS",
+      "language": "ES",
+      "statement": "¿Cuál es la frecuencia cardíaca normal en reposo de un gato en latidos por minuto?",
+      "options": ["De 60 a 90 lpm", "De 140 a 220 lpm", "De 250 a 300 lpm"],
+      "correctIndex": 1,
+      "educationalTip": "El estrés en la clínica puede elevar aún más su pulso; acostumbrarlo al transportín en casa hace las visitas más tranquilas."
+    },
+    {
+      "category": "CATS",
+      "language": "ES",
+      "statement": "¿Por qué los gatos domésticos adultos suelen maullar a los humanos mientras que rara vez maúllan a otros gatos adultos?",
+      "options": ["Han aprendido que es una forma eficaz de obtener atención y recursos humanos", "Sus cuerdas vocales solo se desarrollan junto a humanos", "Otros gatos no oyen la frecuencia del maullido"],
+      "correctIndex": 0,
+      "educationalTip": "Responder de forma coherente a las señales vocales de tu gato construye una comunicación muy enriquecedora."
+    },
+    {
+      "category": "CATS",
+      "language": "ES",
+      "statement": "¿Qué especie de felino silvestre es el antepasado directo del gato doméstico moderno?",
+      "options": ["El lince euroasiático", "El ocelote", "El gato montés africano (Felis lybica)"],
+      "correctIndex": 2,
+      "educationalTip": "Los gatos de interior conservan fuertes instintos de caza; usa juguetes tipo caña para estimularlos."
+    },
+    {
+      "category": "CATS",
+      "language": "ES",
+      "statement": "¿Cómo se llama el reflejo que permite a un gato que cae girar su cuerpo en el aire y aterrizar de pie?",
+      "options": ["Reflejo de enderezamiento", "Reflejo de Moro", "Reflejo vestíbulo-ocular"],
+      "correctIndex": 0,
+      "educationalTip": "A pesar de este reflejo, las caídas desde ventanas altas provocan lesiones graves; protege siempre tus ventanas."
+    },
+    {
+      "category": "CATS",
+      "language": "ES",
+      "statement": "¿Qué civilización antigua veneraba a los gatos como animales sagrados y los asociaba con la diosa Bastet?",
+      "options": ["Antigua Roma", "Antiguo Egipto", "Mesopotamia"],
+      "correctIndex": 1,
+      "educationalTip": "Tratar a los gatos con paciencia y respeto en sus propios términos te hará ganar su lealtad de por vida."
+    },
+    {
+      "category": "CATS",
+      "language": "ES",
+      "statement": "¿Cuál es el rango de frecuencia (en Hercios) del ronroneo de un gato doméstico, que se cree favorece la curación de tejidos?",
+      "options": ["De 5 a 15 Hz", "De 200 a 400 Hz", "De 25 a 150 Hz"],
+      "correctIndex": 2,
+      "educationalTip": "Los gatos ronronean sobre todo cuando están contentos, aunque también lo hacen para calmarse si sienten dolor o estrés."
+    },
+    {
+      "category": "CATS",
+      "language": "ES",
+      "statement": "¿Qué raza de gato es conocida por tener orejas plegadas hacia delante debido a un gen dominante que afecta al cartílago?",
+      "options": ["Scottish Fold", "Maine Coon", "Ragdoll"],
+      "correctIndex": 0,
+      "educationalTip": "Prioriza siempre la salud animal y la adopción ética por encima de rasgos físicos extremos."
+    },
+    {
+      "category": "CATS",
+      "language": "ES",
+      "statement": "¿Cómo se llama el tercer párpado que se desplaza diagonalmente sobre el ojo del gato para protegerlo y lubricarlo?",
+      "options": ["Membrana nictitante", "Esclerótica", "Conjuntiva"],
+      "correctIndex": 0,
+      "educationalTip": "Si el tercer párpado permanece visible cuando el gato está despierto, acude al veterinario."
+    },
+    {
+      "category": "CATS",
+      "language": "ES",
+      "statement": "¿Qué raza de gato ostenta el récord Guinness como la raza de gato doméstico más larga?",
+      "options": ["Siamés", "Sphynx", "Maine Coon"],
+      "correctIndex": 2,
+      "educationalTip": "Los gatos grandes necesitan rascadores altos y robustos para poder estirar completamente su columna."
+    },
+    {
+      "category": "CATS",
+      "language": "ES",
+      "statement": "¿Qué aminoácido esencial deben obtener los gatos directamente de la proteína animal para evitar cardiopatías y ceguera?",
+      "options": ["Taurina", "Glicina", "Alanina"],
+      "correctIndex": 0,
+      "educationalTip": "Nunca des pienso de perro a un gato, ya que carece de suficiente taurina y vitamina A para la salud felina."
+    },
+    {
+      "category": "CATS",
+      "language": "ES",
+      "statement": "¿Por qué los gatos 'amasan' mantas blandas o el regazo de su humano con las patas delanteras?",
+      "options": ["Para afilar sus garras traseras", "Es un instinto reconfortante conservado de cuando eran cachorros y estimulaban el flujo de leche", "Para comprobar la temperatura de la superficie"],
+      "correctIndex": 1,
+      "educationalTip": "Amasar también deposita feromonas de las glándulas de sus almohadillas, marcándote como familia segura."
+    },
+    {
+      "category": "CATS",
+      "language": "ES",
+      "statement": "¿Qué es un gato polidáctilo?",
+      "options": ["Un gato que nace con dedos adicionales en una o más patas", "Un gato con un ojo de cada color", "Un gato con pelaje rizado"],
+      "correctIndex": 0,
+      "educationalTip": "Revisa los dedos extra al recortar las uñas, ya que esas uñas pueden curvarse más rápido."
+    },
+    {
+      "category": "CATS",
+      "language": "ES",
+      "statement": "¿Qué es la respuesta de Flehmen en los gatos (cuando abren ligeramente la boca con una mueca tras olfatear algo)?",
+      "options": ["Un signo de náuseas", "Dirigir las partículas olorosas hacia el órgano vomeronasal del paladar para analizar feromonas", "Prepararse para bufar"],
+      "correctIndex": 1,
+      "educationalTip": "La mueca de Flehmen es totalmente normal y ayuda a los gatos a procesar señales químicas sociales."
+    },
+    {
+      "category": "CATS",
+      "language": "ES",
+      "statement": "¿Por qué muchos gatos adultos sufren molestias digestivas si toman leche de vaca?",
+      "options": ["Porque la leche de vaca está muy fría", "La mayoría son intolerantes a la lactosa porque pierden la enzima lactasa tras el destete", "Porque provoca bolas de pelo"],
+      "correctIndex": 1,
+      "educationalTip": "Ofrece siempre agua fresca —preferiblemente en un cuenco ancho o fuente— en lugar de leche de vaca."
+    },
+    {
+      "category": "CATS",
+      "language": "ES",
+      "statement": "¿Cuál es la regla general recomendada respecto al número de areneros en un hogar con varios gatos?",
+      "options": ["Un solo arenero para toda la casa", "Un arenero por gato, más un arenero adicional", "Dos areneros solo para cachorros"],
+      "correctIndex": 1,
+      "educationalTip": "Coloca los areneros en lugares tranquilos, accesibles, lejos de la comida y límpialos a diario."
+    },
+    {
+      "category": "CATS",
+      "language": "ES",
+      "statement": "¿Qué patrón de actividad describe mejor a los gatos domésticos?",
+      "options": ["Estrictamente diurnos", "Crepusculares (más activos al amanecer y al anochecer)", "Hibernantes en invierno"],
+      "correctIndex": 1,
+      "educationalTip": "Juega activamente con tu gato antes de acostarte y dale la cena después para imitar su ciclo cazar-comer-dormir."
+    },
+    {
+      "category": "CATS",
+      "language": "ES",
+      "statement": "¿Qué comunica la cola erizada e inflada de un gato (como una escobilla)?",
+      "options": ["Relajación profunda", "Miedo, susto o agitación defensiva para parecer más grande ante una amenaza", "Hambre"],
+      "correctIndex": 1,
+      "educationalTip": "Da espacio a un gato asustado para que se calme tranquilamente en lugar de intentar cogerlo de golpe."
+    },
+    {
+      "category": "CATS",
+      "language": "ES",
+      "statement": "¿Qué raza de gato sin pelo se originó en Canadá en los años 60 por una mutación recesiva natural?",
+      "options": ["Sphynx", "Chartreux", "Azul ruso"],
+      "correctIndex": 0,
+      "educationalTip": "Los gatos sin pelo necesitan baños suaves o toallitas semanales para retirar el sebo natural de la piel."
+    },
+    {
+      "category": "CATS",
+      "language": "ES",
+      "statement": "¿Por qué los gatos frotan sus mejillas y frente contra los muebles y las piernas de las personas?",
+      "options": ["Porque les pica la cara", "Para depositar feromonas faciales que marcan el territorio y a las personas como familiares y seguros", "Para limpiarse los bigotes"],
+      "correctIndex": 1,
+      "educationalTip": "El marcaje facial es una señal de afecto y cohesión social."
+    },
+    {
+      "category": "CATS",
+      "language": "ES",
+      "statement": "¿Qué función cumplen los bigotes (vibrisas) de un gato?",
+      "options": ["Solo decorativa", "Son órganos táctiles muy sensibles que miden la anchura de los espacios y detectan corrientes de aire", "Regular el calor corporal"],
+      "correctIndex": 1,
+      "educationalTip": "Usa platos anchos y poco profundos para evitar la 'fatiga de bigotes' cuando el gato come."
+    },
+    {
+      "category": "CATS",
+      "language": "ES",
+      "statement": "¿Qué analgésico humano común es mortalmente tóxico para los gatos incluso en una sola dosis?",
+      "options": ["Paracetamol e ibuprofeno", "Suero fisiológico ocular", "Agua destilada"],
+      "correctIndex": 0,
+      "educationalTip": "No administres nunca medicamentos humanos a un gato sin prescripción veterinaria expresa."
+    },
+    {
+      "category": "CATS",
+      "language": "ES",
+      "statement": "¿Qué significa que un gato enseñe la barriga tumbado boca arriba?",
+      "options": ["Que siempre quiere que le rasques la barriga con fuerza", "Que se siente relajado y confiado, aunque tocarle la barriga puede activar un reflejo defensivo", "Que tiene dolor de estómago"],
+      "correctIndex": 1,
+      "educationalTip": "La mayoría de los gatos prefieren caricias suaves en la barbilla, mejillas o detrás de las orejas antes que en la barriga."
+    },
+    {
+      "category": "CATS",
+      "language": "ES",
+      "statement": "¿Por qué los gatos arañan superficies verticales como rascadores o cortezas de árboles?",
+      "options": ["Para molestar a los humanos", "Para renovar la funda externa de las uñas, estirar la espalda y dejar marcas visuales y olfativas", "Para dejar las uñas totalmente romas"],
+      "correctIndex": 1,
+      "educationalTip": "Coloca rascadores de sisal altos y estables cerca de las zonas de descanso y de los muebles favoritos."
+    },
+    {
+      "category": "CATS",
+      "language": "ES",
+      "statement": "¿Qué es el 'parloteo' o castañeteo (chattering) que hacen algunos gatos cuando miran pájaros por la ventana?",
+      "options": ["Un síntoma de enfermedad respiratoria", "Una vocalización instintiva vinculada a la excitación de caza y frustración por no alcanzar la presa", "Una llamada para invitar al pájaro a entrar"],
+      "correctIndex": 1,
+      "educationalTip": "Tras mirar aves por la ventana, juega con una caña para que pueda completar la secuencia de caza."
+    },
+    {
+      "category": "CATS",
+      "language": "ES",
+      "statement": "¿Qué raza de gato grande y semilargo es famosa por relajarse por completo cuando la cogen en brazos?",
+      "options": ["Ragdoll", "Bengalí", "Oriental de pelo corto"],
+      "correctIndex": 0,
+      "educationalTip": "Sujeta siempre tanto el pecho como los cuartos traseros al levantar a un gato para que se sienta seguro."
+    },
+    {
+      "category": "CATS",
+      "language": "ES",
+      "statement": "¿Por qué la comida húmeda (latas o sobres) es especialmente beneficiosa para los gatos domésticos?",
+      "options": ["Porque contiene azúcar para dar energía", "Los gatos tienen poco impulso de sed y la comida húmeda aporta agua vital para los riñones y vías urinarias", "Limpia los dientes mejor que el cepillo"],
+      "correctIndex": 1,
+      "educationalTip": "Incluir alimento húmedo a diario ayuda a prevenir cristales urinarios y deshidratación."
+    },
+    {
+      "category": "CATS",
+      "language": "ES",
+      "statement": "¿Qué rasgo genético caracteriza a casi todos los gatos machos carey o tricolor (calico)?",
+      "options": ["Tienen dos colas", "Poseen un cromosoma X adicional (XXY) y son casi siempre estériles", "No pueden ronronear"],
+      "correctIndex": 1,
+      "educationalTip": "Los genes del color naranja y negro van ligados al cromosoma X, haciendo que el 99,9% de los gatos tricolores sean hembras."
+    },
+    {
+      "category": "CATS",
+      "language": "ES",
+      "statement": "¿Qué indica la cola de un gato erguida verticalmente con una ligera curva en la punta (forma de interrogación)?",
+      "options": ["Agresividad", "Un saludo feliz, confiado y amistoso", "Miedo extremo"],
+      "correctIndex": 1,
+      "educationalTip": "La cola vertical es el equivalente felino de un '¡hola!' cálido y contento."
+    },
+    {
+      "category": "CATS",
+      "language": "ES",
+      "statement": "¿Qué planta aromática provoca una respuesta eufórica inofensiva en un 50–70% de los gatos adultos gracias a la nepetalactona?",
+      "options": ["Hierba gatera (Catnip / Nepeta cataria)", "Lavanda", "Eucalipto"],
+      "correctIndex": 0,
+      "educationalTip": "El matatabi (silvervine) y la raíz de valeriana son excelentes alternativas naturales para gatos que no reaccionan al catnip."
+    },
+    {
+      "category": "CATS",
+      "language": "ES",
+      "statement": "¿Por qué los gatos de interior viven de media muchos más años que los gatos que salen libremente a la calle?",
+      "options": ["Porque duermen menos", "Están protegidos del tráfico, depredadores, enfermedades infecciosas y tóxicos", "Porque comen más"],
+      "correctIndex": 1,
+      "educationalTip": "Ofrece árboles rascadores, miradores en la ventana y juego diario para que los gatos de interior estén activos y felices."
+    },
+    {
+      "category": "CATS",
+      "language": "ES",
+      "statement": "¿Qué indica que un gato golpee o mueva rápidamente la cola de un lado a otro?",
+      "options": ["Felicidad absoluta", "Irritación, sobreestimulación o agitación: un aviso para detener las caricias", "Sueño"],
+      "correctIndex": 1,
+      "educationalTip": "Detén las caricias en cuanto la cola empiece a moverse bruscamente para respetar su límite."
+    },
+    {
+      "category": "CATS",
+      "language": "ES",
+      "statement": "¿Qué permite a los gatos girar cada oreja de forma independiente hasta 180 grados?",
+      "options": ["32 músculos individuales en cada oreja", "Cartílago hueco", "Un hueso magnético"],
+      "correctIndex": 0,
+      "educationalTip": "Las orejas aplanadas hacia los lados ('orejas de avión') indican miedo, estrés o actitud defensiva."
+    },
+    {
+      "category": "CATS",
+      "language": "ES",
+      "statement": "¿Qué es la 'bolsa primordial' de un gato (el pliegue de piel suelta en la parte baja de la barriga)?",
+      "options": ["Solo un signo de obesidad", "Un rasgo anatómico normal que protege los órganos internos y permite estirar el cuerpo al saltar o correr", "Una hernia que requiere cirugía"],
+      "correctIndex": 1,
+      "educationalTip": "Incluso los gatos esbeltos y atléticos tienen bolsa primordial; palpa las costillas y la cintura para valorar el peso."
+    },
+    {
+      "category": "CATS",
+      "language": "ES",
+      "statement": "¿Por qué NO deben dejarse nunca hilos, lana, cintas ni gomas del pelo al alcance de los gatos sin supervisión?",
+      "options": ["Porque a los gatos no les gusta la textura", "Si se los tragan, los objetos lineales pueden plegar el intestino y causar una obstrucción mortal", "Porque manchan el pelo"],
+      "correctIndex": 1,
+      "educationalTip": "Guarda las cañas de juego y cintas dentro de un cajón cerrado al terminar la sesión de juego supervisada."
+    },
+    {
+      "category": "CATS",
+      "language": "ES",
+      "statement": "¿Qué raza de gato se desarrolló cruzando un gato leopardo asiático con un gato doméstico, obteniendo un manto moteado salvaje?",
+      "options": ["Bengalí", "Birmano", "Persa"],
+      "correctIndex": 0,
+      "educationalTip": "Los gatos muy activos como el Bengalí disfrutan con ruedas de ejercicio, comederos inteligentes y juego interactivo."
+    },
+    {
+      "category": "CATS",
+      "language": "ES",
+      "statement": "¿Qué huella única del cuerpo de cada gato es tan irrepetible como la huella dactilar humana?",
+      "options": ["El relieve de surcos y protuberancias de su trufa (nariz)", "La forma de las uñas", "Las rayas de la barriga"],
+      "correctIndex": 0,
+      "educationalTip": "El microchip y un collar de seguridad con cierre de apertura rápida son esenciales para identificarlo."
+    },
+    {
+      "category": "CATS",
+      "language": "ES",
+      "statement": "¿Por qué se recomienda un collar 'breakaway' (de apertura fácil) en lugar de un collar de hebilla fija para los gatos?",
+      "options": ["Porque brilla en la oscuridad", "El cierre se abre solo bajo presión si se engancha en una rama o mueble, evitando la asfixia", "Porque dura más"],
+      "correctIndex": 1,
+      "educationalTip": "Comprueba que quepan dos dedos cómodamente entre el collar y el cuello del gato."
+    },
+    {
+      "category": "CATS",
+      "language": "ES",
+      "statement": "¿Qué significa el 'cabezazo afectuoso' (head bunting) cuando un gato presiona su frente suavemente contra ti?",
+      "options": ["Que intenta apartarte", "Un gesto afectuoso de vinculación para compartir olor y marcarte como parte de su grupo familiar", "Un signo de dolor de cabeza"],
+      "correctIndex": 1,
+      "educationalTip": "Los gatos solo hacen este gesto con personas y animales en quienes confían plenamente."
+    },
+    {
+      "category": "CATS",
+      "language": "ES",
+      "statement": "¿Qué altura puede saltar un gato adulto sano de un solo impulso en relación con su propia altura?",
+      "options": ["Hasta 2 veces su altura", "Hasta 5 o 6 veces su altura", "Solo 30 centímetros"],
+      "correctIndex": 1,
+      "educationalTip": "Las estanterías para gatos y rascadores altos satisfacen su necesidad natural de vigilar desde las alturas."
+    },
+    {
+      "category": "CATS",
+      "language": "ES",
+      "statement": "¿Qué efecto pueden tener los aceites esenciales concentrados (como árbol del té, eucalipto o menta) en los gatos?",
+      "options": ["Ninguno, todos son seguros", "Pueden causar toxicidad hepática y neurológica porque los gatos carecen de ciertas enzimas hepáticas para metabolizarlos", "Solo el aceite de oliva es peligroso"],
+      "correctIndex": 1,
+      "educationalTip": "Evita difusores de aceites esenciales o aplicar aceites sobre el pelaje en hogares con gatos."
+    },
+    {
+      "category": "CATS",
+      "language": "ES",
+      "statement": "¿Cuál es la temperatura corporal normal de un gato adulto sano?",
+      "options": ["De 36,5 °C a 37,0 °C", "De 38,1 °C a 39,2 °C", "De 40,5 °C a 41,5 °C"],
+      "correctIndex": 1,
+      "educationalTip": "Como los gatos ocultan el malestar por instinto, cambios sutiles en el apetito o uso del arenero justifican una visita al veterinario."
+    },
+    {
+      "category": "CATS",
+      "language": "ES",
+      "statement": "¿Por qué muchos gatos prefieren el agua corriente de un grifo o fuente frente a un cuenco de agua quieta?",
+      "options": ["Porque el agua corriente está más caliente", "En la naturaleza el agua en movimiento es más fresca y segura, y así los bigotes no rozan los bordes del cuenco", "Porque no ven el agua quieta"],
+      "correctIndex": 1,
+      "educationalTip": "Coloca el agua separada de la comida y del arenero, ya que por instinto evitan beber cerca de donde comen o hacen sus necesidades."
+    },
+    {
+      "category": "CATS",
+      "language": "ES",
+      "statement": "¿Qué raza es famosa por su patrón 'pointed' (orejas, cara, patas y cola más oscuras) causado por una enzima sensible a la temperatura?",
+      "options": ["Siamés", "Bombay", "Korat"],
+      "correctIndex": 0,
+      "educationalTip": "Los gatitos siameses nacen completamente blancos y desarrollan las zonas oscuras en las partes más frías del cuerpo."
+    },
+    {
+      "category": "CATS",
+      "language": "ES",
+      "statement": "¿Qué significa la 'sobreestimulación' durante las caricias en un gato?",
+      "options": ["Que el gato odia a todas las personas", "Las caricias repetidas generan sobrecarga sensorial hasta que el gato da un leve mordisco o manotazo para pedir que pares", "Que quiere más comida"],
+      "correctIndex": 1,
+      "educationalTip": "Haz sesiones de caricias cortas y observa señales previas como ondulaciones en la piel del lomo o movimiento de cola."
+    },
+    {
+      "category": "CATS",
+      "language": "ES",
+      "statement": "¿Qué es un 'catio'?",
+      "options": ["Un tipo de comida para gatos", "Un patio o balcón protegido con cerramiento seguro para que los gatos disfruten del aire libre sin peligros", "Un juego de mesa felino"],
+      "correctIndex": 1,
+      "educationalTip": "Los catios aportan estímulos sensoriales de aire fresco, sol y aves sin riesgo de caídas ni extravíos."
+    },
+    {
+      "category": "CATS",
+      "language": "ES",
+      "statement": "¿Por qué los gatos dedican entre un 30% y un 50% del tiempo que están despiertos a acicalarse?",
+      "options": ["Por vanidad", "Para regular la temperatura, retirar pelo muerto y parásitos, estimular la circulación y eliminar olores", "Porque no les gusta su olor"],
+      "correctIndex": 1,
+      "educationalTip": "Si un gato deja de limpiarse de repente o hace nudos en el pelo, puede tener dolor articular o bucal."
+    },
+    {
+      "category": "CATS",
+      "language": "ES",
+      "statement": "¿Qué color de gato suele ser injustamente menos adoptado en los refugios por antiguas supersticiones, pese a ser igual de cariñoso?",
+      "options": ["Los gatos negros", "Los gatos atigrados naranjas", "Los gatos blancos"],
+      "correctIndex": 0,
+      "educationalTip": "¡En muchas culturas los gatos negros son símbolo de buena suerte y prosperidad!"
+    },
+    {
+      "category": "CATS",
+      "language": "ES",
+      "statement": "¿Cuál es el beneficio principal de esterilizar a los gatos domésticos?",
+      "options": ["Los vuelve nocturnos", "Evita camadas no deseadas, previene tumores mamarios o testiculares y reduce el marcaje con orina y las fugas", "Cambia el color de los ojos"],
+      "correctIndex": 1,
+      "educationalTip": "La esterilización mejora la salud y la esperanza de vida del gato y evita el abandono."
+    },
+    {
+      "category": "CATS",
+      "language": "ES",
+      "statement": "¿Cómo logran los gatos aterrizar tan silenciosamente cuando saltan desde un mueble?",
+      "options": ["Sus huesos son de goma", "Sus almohadillas blandas, columna flexible y musculatura absorben el impacto sin ruido", "Planean con la piel"],
+      "correctIndex": 1,
+      "educationalTip": "Coloca pequeñas escaleras o rampas para gatos sénior para que no fuercen las articulaciones al bajar."
+    },
+    {
+      "category": "CATS",
+      "language": "ES",
+      "statement": "¿Qué vocalización felina es un sonido suave con la boca cerrada que hacen las madres para llamar a sus crías o los gatos al saludar?",
+      "options": ["Un gorjeo o 'brrrp' (trill)", "Un aullido", "Un gruñido"],
+      "correctIndex": 0,
+      "educationalTip": "Un alegre 'brrrp' cuando entras en la habitación es uno de los saludos más afectuosos de un gato."
+    },
+    {
+      "category": "CATS",
+      "language": "ES",
+      "statement": "¿Por qué los gatos no pueden bajar de los árboles cabeza abajo con facilidad?",
+      "options": ["Porque se marean", "Sus uñas están curvadas hacia atrás, así que deben bajar reculando o saltando", "Sus patas delanteras son más largas"],
+      "correctIndex": 1,
+      "educationalTip": "Las uñas curvas son ideales para trepar hacia arriba agarrándose a la corteza, pero no frenan bajando de cabeza."
+    },
+    {
+      "category": "CATS",
+      "language": "ES",
+      "statement": "¿Qué puede significar que un gato deje de usar su arenero de repente?",
+      "options": ["Que lo hace por venganza", "Que puede tener una infección urinaria dolorosa, estrés o rechazo por la limpieza o ubicación del arenero", "Que prefiere las alfombras"],
+      "correctIndex": 1,
+      "educationalTip": "Nunca castigues a un gato por orinar fuera del arenero: descarta primero una cistitis en el veterinario."
+    },
+    {
+      "category": "CATS",
+      "language": "ES",
+      "statement": "¿Qué antigua raza originaria de Tailandia tiene pelaje azul plateado y ojos verdes, regalada tradicionalmente como símbolo de buena suerte?",
+      "options": ["Korat", "Devon Rex", "Van Turco"],
+      "correctIndex": 0,
+      "educationalTip": "Las razas de una sola capa de pelo mudan menos y disfrutan de un cepillado suave con cepillo de goma."
+    },
+    {
+      "category": "CATS",
+      "language": "ES",
+      "statement": "¿Cómo se compara la visión nocturna de un gato con la humana?",
+      "options": ["Los gatos necesitan solo una sexta parte de la luz que necesitamos los humanos para ver bien", "Ven en oscuridad absoluta sin ningún fotón de luz", "Ven peor de noche que los humanos"],
+      "correctIndex": 0,
+      "educationalTip": "Una córnea grande, pupilas verticales y el tapetum lucidum maximizan su visión en penumbra."
+    },
+    {
+      "category": "CATS",
+      "language": "ES",
+      "statement": "¿Qué es el 'aloacicalamiento' (allogrooming) entre dos gatos que conviven juntos?",
+      "options": ["Pelearse por el territorio", "Lamerse mutuamente la cabeza y el cuello para crear un olor de grupo compartido y reforzar la amistad", "Competir por la comida"],
+      "correctIndex": 1,
+      "educationalTip": "Dos gatos que se limpian mutuamente y duermen juntos comparten un auténtico vínculo social."
+    },
+    {
+      "category": "CATS",
+      "language": "ES",
+      "statement": "¿Por qué a los gatos les gustan tanto las cajas de cartón?",
+      "options": ["Porque les gusta comer cartón", "Los espacios cerrados reducen las hormonas de estrés, conservan el calor y ofrecen un escondite seguro", "El cartón afila los dientes"],
+      "correctIndex": 1,
+      "educationalTip": "Poner una caja de cartón en una habitación nueva ayuda a un gato tímido o recién adoptado a sentirse seguro."
+    },
+    {
+      "category": "CATS",
+      "language": "ES",
+      "statement": "¿Qué es el VIF (Virus de la Inmunodeficiencia Felina)?",
+      "options": ["Un virus contagioso a humanos y perros", "Un virus exclusivo de los gatos transmitido sobre todo por mordeduras profundas; los gatos VIF+ pueden vivir vidas largas y normales en casa", "Una peste aérea mortal"],
+      "correctIndex": 1,
+      "educationalTip": "Los gatos VIF+ pueden convivir pacíficamente con otros gatos tranquilos dentro de casa y son compañeros maravillosos."
+    },
+    {
+      "category": "CATS",
+      "language": "ES",
+      "statement": "¿Qué raza de gato es conocida como el 'gato nadador turco' por su curiosa afición al agua?",
+      "options": ["Van Turco", "Exótico de pelo corto", "Singapura"],
+      "correctIndex": 0,
+      "educationalTip": "El pelaje similar a la cachemira del Van Turco es naturalmente resistente al agua."
+    },
+    {
+      "category": "CATS",
+      "language": "ES",
+      "statement": "¿Qué debes hacer si un gato se esconde bajo la cama su primer día en un hogar nuevo?",
+      "options": ["Sacarlo a la fuerza para abrazarlo", "Dejarle comida, agua y arenero cerca en esa habitación tranquila y dejar que salga a su ritmo", "Poner música alta para distraerlo"],
+      "correctIndex": 1,
+      "educationalTip": "Permitir que el gato controle el ritmo de exploración construye una confianza profunda y duradera."
+    },
+    {
+      "category": "CATS",
+      "language": "ES",
+      "statement": "¿Por qué los gatos a veces llevan juguetes (o presas) a sus humanos?",
+      "options": ["Para presumir de velocidad", "Comparten una 'captura' con su grupo familiar o llevan el juguete a una zona segura", "Porque no les gusta el juguete"],
+      "correctIndex": 1,
+      "educationalTip": "Agradécele el gesto con calma y prémialo con un rato de juego o una golosina."
+    },
+    {
+      "category": "CATS",
+      "language": "ES",
+      "statement": "¿Qué función tienen las glándulas odoríferas situadas en las almohadillas de las patas de un gato?",
+      "options": ["Enfriar el cuerpo al correr", "Dejar marcas olfativas territoriales tanto al arañar como al amasar", "Lubricar las uñas"],
+      "correctIndex": 1,
+      "educationalTip": "Los rascadores funcionan mucho mejor si se colocan en zonas sociales visibles que escondidos en un rincón."
+    },
+    {
+      "category": "CATS",
+      "language": "ES",
+      "statement": "¿Qué sentido es el menos agudo en los gatos domésticos en comparación con su oído y olfato?",
+      "options": ["La visión muy de cerca (los objetos a menos de unos 25 cm se ven borrosos)", "El equilibrio", "El tacto"],
+      "correctIndex": 0,
+      "educationalTip": "Los gatos usan sus bigotes orientados hacia delante para detectar premios o presas justo bajo el hocico."
+    },
+    {
+      "category": "CATS",
+      "language": "ES",
+      "statement": "¿Cuánto tiempo suelen mamar los gatitos de su madre antes del destete completo?",
+      "options": ["1 semana", "Unas 6 a 8 semanas", "6 meses"],
+      "correctIndex": 1,
+      "educationalTip": "Los gatitos deben quedarse con su madre y hermanos hasta las 8–12 semanas para aprender a inhibir la mordida."
+    },
+    {
+      "category": "CATS",
+      "language": "ES",
+      "statement": "¿Qué es un gato 'tabby' (atigrado)?",
+      "options": ["Una raza pura específica", "Un patrón de pelaje (rayado, clásico, moteado o jaspeado) que incluye una 'M' en la frente", "Un gato sin cola"],
+      "correctIndex": 1,
+      "educationalTip": "El patrón atigrado es el camuflaje ancestral de los gatos salvajes."
+    },
+    {
+      "category": "CATS",
+      "language": "ES",
+      "statement": "¿Por qué a los gatos no les gustan los olores cítricos como el limón, la naranja o el pomelo?",
+      "options": ["Los aceites cítricos son irritantes y tóxicos para ellos, por lo que su olfato los evita por instinto", "Los cítricos les hacen estornudar de alegría", "Asocian los cítricos con el agua"],
+      "correctIndex": 0,
+      "educationalTip": "No uses nunca espráis cítricos sobre los gatos ni sobre sus camas."
+    },
+    {
+      "category": "CATS",
+      "language": "ES",
+      "statement": "¿Cuál es la forma más segura de transportar a un gato hasta el veterinario?",
+      "options": ["Cogido en brazos sin sujeción", "Dentro de un transportín rígido y seguro cubierto con una toalla ligera para reducir el estrés visual", "En una cesta de bicicleta"],
+      "correctIndex": 1,
+      "educationalTip": "Deja el transportín abierto en el salón con una manta cómoda dentro para que lo vea como un refugio habitual."
+    },
+    {
+      "category": "CATS",
+      "language": "ES",
+      "statement": "¿Qué pequeña raza de pelaje ondulado y orejas grandes recibe el apodo de 'gato duende' o 'gato caniche'?",
+      "options": ["Devon Rex", "Gato de los bosques de Noruega", "British Shorthair"],
+      "correctIndex": 0,
+      "educationalTip": "Los Devon Rex son muy sociables y les encanta subirse a los hombros de sus humanos."
+    },
+    {
+      "category": "CATS",
+      "language": "ES",
+      "statement": "¿Qué significa el bufido (hiss) o gruñido bajo de un gato?",
+      "options": ["Un saludo amistoso", "Un aviso defensivo claro pidiendo que tú u otro animal os apartéis", "Ganas de jugar"],
+      "correctIndex": 1,
+      "educationalTip": "Bufar no es 'mala conducta': es un aviso educado que ayuda a evitar una pelea física."
+    },
+    {
+      "category": "CATS",
+      "language": "ES",
+      "statement": "¿Por qué la obesidad es un riesgo importante de salud en los gatos de interior?",
+      "options": ["Porque les hace saltar demasiado alto", "El exceso de peso aumenta mucho el riesgo de diabetes felina, artrosis y lipidosis hepática", "Porque vuelve los ojos azules"],
+      "correctIndex": 1,
+      "educationalTip": "Mide las raciones diarias de alimento y fomenta sesiones diarias de juego activo."
+    },
+    {
+      "category": "CATS",
+      "language": "ES",
+      "statement": "¿Qué es un programa CER (Captura, Esterilización y Retorno) para colonias felinas?",
+      "options": ["Trasladar todos los gatos a jaulas", "Capturar humanitariamente gatos comunitarios, esterilizarlos y vacunarlos, y devolverlos a su territorio", "Enseñar trucos a los gatos callejeros"],
+      "correctIndex": 1,
+      "educationalTip": "El método CER es la gestión más ética y eficaz; una pequeña marca en la punta de la oreja identifica a los gatos esterilizados."
+    },
+    {
+      "category": "CATS",
+      "language": "ES",
+      "statement": "¿Cuántas horas al día puede llegar a dormir un gatito recién nacido?",
+      "options": ["8 horas", "Hasta 20–22 horas", "12 horas"],
+      "correctIndex": 1,
+      "educationalTip": "Durante el sueño profundo se libera la hormona del crecimiento, esencial para el desarrollo del cachorro."
+    },
+    {
+      "category": "CATS",
+      "language": "ES",
+      "statement": "¿Cómo detectan los gatos vibraciones sutiles en el suelo cuando se acercan pasos?",
+      "options": ["A través de mecanorreceptores en las almohadillas de las patas y en los bigotes", "Con la punta de la cola", "Con los dientes"],
+      "correctIndex": 0,
+      "educationalTip": "Esta sensibilidad explica por qué los gatos a menudo saben que llegas a casa antes de que abras la puerta."
+    },
+    {
+      "category": "CATS",
+      "language": "ES",
+      "statement": "¿Qué es la 'pica' en los gatos?",
+      "options": ["Perseguir punteros láser", "La conducta compulsiva de masticar o tragar materiales no comestibles como lana, plástico o cartón", "Dormir al sol"],
+      "correctIndex": 1,
+      "educationalTip": "Consulta al veterinario si tu gato come materiales no comestibles, ya que puede deberse a estrés o aburrimiento."
+    },
+    {
+      "category": "CATS",
+      "language": "ES",
+      "statement": "¿Por qué debe terminarse siempre una sesión de juego con puntero láser lanzando un juguete físico o premio?",
+      "options": ["Porque se acaba la batería", "Para que el gato sienta la satisfacción de atrapar físicamente una 'presa' y no quede frustrado", "Para limpiar el suelo"],
+      "correctIndex": 1,
+      "educationalTip": "Atrapar un juguete tangible completa la secuencia depredadora y hace que el juego sea gratificante."
+    },
+    {
+      "category": "CATS",
+      "language": "ES",
+      "statement": "¿Qué raza originaria de Noruega tiene un doble manto impermeable espeso y mechones de pelo en las orejas adaptados al frío?",
+      "options": ["Gato de los bosques de Noruega", "Balinés", "Havana Brown"],
+      "correctIndex": 0,
+      "educationalTip": "Los gatos de pelo largo agradecen un peinado suave diario para evitar nudos bajo las patas y detrás de las orejas."
+    },
+    {
+      "category": "CATS",
+      "language": "ES",
+      "statement": "¿Cuál es el método más fiable para identificar a un gato de interior que se escape accidentalmente a la calle?",
+      "options": ["Un microchip registrado con los datos de contacto actualizados", "Llamar su nombre una vez", "Confiar en que recuerde la dirección"],
+      "correctIndex": 0,
+      "educationalTip": "Incluso los gatos estrictamente de interior deben llevar microchip por si alguna vez queda abierta una puerta o ventana."
+    },
+    {
+      "category": "CATS",
+      "language": "ES",
+      "statement": "¿Qué revela el tamaño de las pupilas de un gato más allá de la cantidad de luz?",
+      "options": ["Nada en absoluto", "Pupilas muy dilatadas incluso con luz indican alta activación: miedo, entusiasmo o concentración de caza", "Su edad exacta"],
+      "correctIndex": 1,
+      "educationalTip": "Pupilas dilatadas junto con cuerpo agachado indican que está a punto de saltar sobre un juguete o que se ha asustado."
+    },
+    {
+      "category": "CATS",
+      "language": "ES",
+      "statement": "¿Por qué adoptar dos gatitos juntos ('adopción en pareja') suele ser más fácil que adoptar uno solo?",
+      "options": ["Porque comen la mitad", "Queman energía juntos, se enseñan límites en el juego y se hacen compañía", "Porque no necesitan juguetes"],
+      "correctIndex": 1,
+      "educationalTip": "Las parejas hermanas de refugio se hacen compañía mientras estás en el trabajo o estudiando."
+    },
+    {
+      "category": "CATS",
+      "language": "ES",
+      "statement": "¿Cuál es la parte más gratificante de ganarse el afecto de un gato?",
+      "options": ["Obedecen órdenes como soldados", "Como los gatos eligen libremente sus vínculos, sus ronroneos y parpadeos lentos son signos auténticos de confianza", "No requieren ningún cuidado"],
+      "correctIndex": 1,
+      "educationalTip": "¡Respetar los límites y los tiempos de un gato te convierte en su persona favorita del mundo!"
+    },
+    {
+      "category": "CATS",
+      "language": "ES",
+      "statement": "¿Cómo se llama la capa reflectante situada detrás de la retina del gato que hace que sus ojos brillen en la oscuridad?",
+      "options": ["Tapetum lucidum", "Córnea", "Nervio óptico"],
+      "correctIndex": 0,
+      "educationalTip": "Esta capa actúa como un espejo que devuelve la luz a través de la retina para aprovechar cada fotón en penumbra."
+    },
+    {
+      "category": "CATS",
+      "language": "ES",
+      "statement": "¿Qué raza británica robusta es famosa por su cara redonda, manto denso azul grisáceo y carácter tranquilo?",
+      "options": ["British Shorthair", "Cornish Rex", "Siamés"],
+      "correctIndex": 0,
+      "educationalTip": "Incluso las razas más tranquilas necesitan juego interactivo diario para mantenerse ágiles y en su peso ideal."
+    },
+    {
+      "category": "CATS",
+      "language": "ES",
+      "statement": "¿Por qué algunos gatos beben agua mojando una pata y lamiéndosela después?",
+      "options": ["Porque se han olvidado de usar la lengua", "Para evitar que los bigotes rocen los bordes de un cuenco estrecho o para calcular el nivel del agua", "Para lavarse las uñas"],
+      "correctIndex": 1,
+      "educationalTip": "Cambiar a un cuenco cerámico ancho y poco profundo o a una fuente de agua suele resolver este hábito."
+    },
+    {
+      "category": "CATS",
+      "language": "ES",
+      "statement": "¿Qué es el 'acné felino' y dónde aparece con mayor frecuencia?",
+      "options": ["Puntos negros y granitos en la barbilla del gato, a menudo causados por bacterias acumuladas en platos de plástico rayados", "Manchas en la punta de la cola", "Caspa en las orejas"],
+      "correctIndex": 0,
+      "educationalTip": "Utilizar platos planos de acero inoxidable o cerámica y lavarlos cada día previene el acné felino."
+    },
+    {
+      "category": "CATS",
+      "language": "ES",
+      "statement": "¿Por qué los gatos entierran sus excrementos en el arenero, mientras que los gatos dominantes en la calle suelen dejarlos descubiertos?",
+      "options": ["Enterrarlos oculta su olor de los depredadores y de otros gatos dominantes", "Porque no les gusta el olor de la arena", "Para ejercitar las patas delanteras"],
+      "correctIndex": 0,
+      "educationalTip": "Elige arena aglomerante fina y sin perfumes, ya que los olores artificiales fuertes pueden hacer que rechacen el arenero."
+    },
+    {
+      "category": "CATS",
+      "language": "ES",
+      "statement": "¿Qué raza de gato tiene el pelaje corto, suave y rizado en ondas y unas orejas grandes?",
+      "options": ["Cornish Rex", "Ragdoll", "Himalayo"],
+      "correctIndex": 0,
+      "educationalTip": "Los gatos Rex tienen un pelaje muy fino sin subpelo, por lo que les encantan las mantas y camas calentitas."
+    },
+    {
+      "category": "CATS",
+      "language": "ES",
+      "statement": "¿Qué es la 'agresividad redirigida' en los gatos?",
+      "options": ["Atacar un ratón de juguete", "Cuando un gato se altera por un estímulo externo (como un gato desconocido tras la ventana) y descarga la tensión contra alguien cercano", "Ronronear fuerte a la hora de cenar"],
+      "correctIndex": 1,
+      "educationalTip": "No intentes coger a un gato alterado de inmediato: déjalo tranquilo en una habitación con poca luz para que se calme."
+    },
+    {
+      "category": "CATS",
+      "language": "ES",
+      "statement": "¿Cuántos sonidos vocales diferentes pueden producir los gatos domésticos en comparación con los perros (unos 10)?",
+      "options": ["Unos 5 sonidos", "Hasta 100 vocalizaciones diferentes", "Exactamente 20 sonidos"],
+      "correctIndex": 1,
+      "educationalTip": "Cada gato desarrolla un vocabulario propio de gorjeos, ronroneos y maullidos para comunicarse con su familia humana."
+    },
+    {
+      "category": "CATS",
+      "language": "ES",
+      "statement": "¿Por qué la pérdida repentina de peso o el aumento de la sed en un gato mayor es motivo importante para acudir al veterinario?",
+      "options": ["Solo significa que hace más ejercicio", "Son signos tempranos habituales de enfermedades tratables como hipertiroidismo, diabetes o enfermedad renal", "Los gatos dejan de beber agua de forma natural con la edad"],
+      "correctIndex": 1,
+      "educationalTip": "Los gatos sénior (a partir de los 10 años) se benefician de revisiones y analíticas cada seis meses."
+    },
+    {
+      "category": "CATS",
+      "language": "ES",
+      "statement": "¿Cuál es la forma más segura de presentar a dos gatos adultos desconocidos en el mismo hogar?",
+      "options": ["Ponerlos cara a cara en la misma habitación desde el primer minuto", "Empezar con intercambio de olores en habitaciones separadas, luego contacto visual con barrera y finalmente encuentros cortos supervisados", "Encerrarlos juntos en un transportín"],
+      "correctIndex": 1,
+      "educationalTip": "Una presentación lenta y positiva durante 1 a 3 semanas evita el miedo territorial y favorece una convivencia pacífica."
+    }
+  ]
+}

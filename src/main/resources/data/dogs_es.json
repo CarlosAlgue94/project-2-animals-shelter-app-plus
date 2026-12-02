@@ -1,0 +1,884 @@
+{
+  "questions": [
+    {
+      "category": "DOGS",
+      "language": "ES",
+      "statement": "¿Cuál es la única parte del cuerpo donde los perros tienen glándulas sudoríparas funcionales para regular su temperatura?",
+      "options": ["En la lengua y el hocico", "En las almohadillas de las patas", "Detrás de las orejas"],
+      "correctIndex": 1,
+      "educationalTip": "Los perros se refrescan principalmente jadeando, con una ligera sudoración solo a través de las almohadillas."
+    },
+    {
+      "category": "DOGS",
+      "language": "ES",
+      "statement": "¿Qué gama de colores pueden percibir principalmente los perros debido a su visión dicromática?",
+      "options": ["Tonos de azul y amarillo", "Tonos de rojo y verde", "Solo escala de grises"],
+      "correctIndex": 0,
+      "educationalTip": "Elige juguetes azules o amarillos en lugar de rojos para que tu perro los vea fácilmente sobre el césped."
+    },
+    {
+      "category": "DOGS",
+      "language": "ES",
+      "statement": "¿Qué compuesto presente en el chocolate resulta altamente tóxico para los perros?",
+      "options": ["Lactosa", "Fructosa", "Teobromina"],
+      "correctIndex": 2,
+      "educationalTip": "Nunca compartas chocolate ni cacao con los perros; el chocolate negro contiene los niveles más altos de teobromina."
+    },
+    {
+      "category": "DOGS",
+      "language": "ES",
+      "statement": "¿Cuántos dientes permanentes tiene en total un perro adulto sano?",
+      "options": ["32 dientes", "42 dientes", "48 dientes"],
+      "correctIndex": 1,
+      "educationalTip": "El cepillado dental regular ayuda a prevenir el sarro en sus 42 dientes de adulto."
+    },
+    {
+      "category": "DOGS",
+      "language": "ES",
+      "statement": "¿Qué raza de perro es conocida por no ladrar de forma convencional y emitir en su lugar un sonido similar al canto tirolés?",
+      "options": ["Basenji", "Shiba Inu", "Whippet"],
+      "correctIndex": 0,
+      "educationalTip": "Cada raza se comunica de forma distinta; conocer las vocalizaciones de tu perro fortalece vuestro vínculo."
+    },
+    {
+      "category": "DOGS",
+      "language": "ES",
+      "statement": "¿Cuál es la temperatura corporal normal de un perro adulto en reposo?",
+      "options": ["Entre 36,0 °C y 37,2 °C", "Entre 38,0 °C y 39,2 °C", "Entre 40,0 °C y 41,0 °C"],
+      "correctIndex": 1,
+      "educationalTip": "La temperatura normal de un perro es superior a la humana; por encima de 39,5 °C requiere atención veterinaria."
+    },
+    {
+      "category": "DOGS",
+      "language": "ES",
+      "statement": "¿Qué función cumple el órgano vomeronasal (u órgano de Jacobson) ubicado en el paladar de los perros?",
+      "options": ["Regular la producción de saliva", "Detectar feromonas y señales químicas", "Equilibrar la presión interna del oído"],
+      "correctIndex": 1,
+      "educationalTip": "Permitir que tu perro olfatee durante los paseos le proporciona una estimulación mental esencial."
+    },
+    {
+      "category": "DOGS",
+      "language": "ES",
+      "statement": "¿Qué rasgo físico distingue al Chow Chow y al Shar Pei de la gran mayoría de las demás razas de perros?",
+      "options": ["Carecen de uñas retráctiles en las patas traseras", "Tienen la lengua de color azul negro", "Poseen una doble fila de dientes incisivos"],
+      "correctIndex": 1,
+      "educationalTip": "Ese pigmento es natural en estas razas, aunque cualquier mancha oscura nueva debe revisarla un veterinario."
+    },
+    {
+      "category": "DOGS",
+      "language": "ES",
+      "statement": "¿Cuál fue el nombre de la perra callejera soviética que se convirtió en el primer ser vivo en orbitar la Tierra en 1957?",
+      "options": ["Belka", "Strelka", "Laika"],
+      "correctIndex": 2,
+      "educationalTip": "Laika fue rescatada de las calles de Moscú; adoptar perros de refugio da un hogar lleno de cariño a animales sin hogar."
+    },
+    {
+      "category": "DOGS",
+      "language": "ES",
+      "statement": "¿Qué estructura ocular permite a los perros ver mucho mejor que los humanos en condiciones de poca luz?",
+      "options": ["El tapetum lucidum", "La fóvea central", "El cuerpo ciliar"],
+      "correctIndex": 0,
+      "educationalTip": "Incluso con buena visión nocturna, usa siempre accesorios reflectantes o collares LED en los paseos nocturnos."
+    },
+    {
+      "category": "DOGS",
+      "language": "ES",
+      "statement": "¿Cuánto dura aproximadamente el periodo de gestación de una perra?",
+      "options": ["Unos 45 días", "Unos 63 días", "Unos 90 días"],
+      "correctIndex": 1,
+      "educationalTip": "La esterilización ayuda a evitar camadas no deseadas y reduce la sobrepoblación en los refugios."
+    },
+    {
+      "category": "DOGS",
+      "language": "ES",
+      "statement": "¿Qué indica generalmente el bostezo de un perro cuando no tiene sueño ni acaba de despertarse?",
+      "options": ["Una señal de calma ante estrés o incomodidad", "Una invitación directa a jugar o correr", "Falta de oxígeno por sobrecalentamiento"],
+      "correctIndex": 0,
+      "educationalTip": "Reconocer señales de calma sutiles como bostezar o lamerse el hocico ayuda a mantener cómodo a tu perro."
+    },
+    {
+      "category": "DOGS",
+      "language": "ES",
+      "statement": "¿Qué raza está reconocida como la más rápida del mundo, capaz de alcanzar velocidades de unos 72 km/h?",
+      "options": ["Galgo inglés (Greyhound)", "Braco de Weimar", "Dóberman"],
+      "correctIndex": 0,
+      "educationalTip": "A pesar de su velocidad en carrera, los galgos retirados son famosos por ser muy tranquilos y cariñosos en casa."
+    },
+    {
+      "category": "DOGS",
+      "language": "ES",
+      "statement": "¿Qué rasgo físico único de cada perro equivale a la huella dactilar en los humanos?",
+      "options": ["El patrón de manchas en el paladar", "El patrón de surcos y crestas de su trufa (nariz)", "La forma exacta de los pliegues de sus orejas"],
+      "correctIndex": 1,
+      "educationalTip": "Aunque la trufa es única, el microchip sigue siendo el método más fiable para reunir mascotas perdidas con su familia."
+    },
+    {
+      "category": "DOGS",
+      "language": "ES",
+      "statement": "¿Qué raza gigante originaria de Suiza es históricamente famosa por rescatar a personas perdidas en la nieve de los Alpes?",
+      "options": ["Terranova", "San Bernardo", "Gran Danés"],
+      "correctIndex": 1,
+      "educationalTip": "Las razas gigantes requieren cuidado articular, nutrición adaptada y mucho espacio para desarrollarse bien."
+    },
+    {
+      "category": "DOGS",
+      "language": "ES",
+      "statement": "¿Por qué los cachorros nacen con los ojos y los canales auditivos completamente cerrados?",
+      "options": ["Para evitar infecciones por el líquido amniótico", "Porque su sistema nervioso aún es inmaduro y termina de desarrollarse tras nacer", "Porque su cráneo aún no tiene espacio para alojar los globos oculares"],
+      "correctIndex": 1,
+      "educationalTip": "Los cachorros deben permanecer con su madre y camada al menos 8 semanas para un sano desarrollo neurológico y social."
+    },
+    {
+      "category": "DOGS",
+      "language": "ES",
+      "statement": "¿Qué raza mexicana carece casi por completo de pelaje debido a una mutación genética dominante?",
+      "options": ["Chihuahua", "Xoloitzcuintle", "Rhodesian Ridgeback"],
+      "correctIndex": 1,
+      "educationalTip": "Las razas sin pelo necesitan protector solar apto para mascotas en verano y abrigo en invierno."
+    },
+    {
+      "category": "DOGS",
+      "language": "ES",
+      "statement": "¿Qué función cumplen las vibrisas (bigotes) situadas en el hocico y sobre los ojos de un perro?",
+      "options": ["Proteger la piel de las quemaduras solares", "Actuar como sensores táctiles que detectan corrientes de aire y objetos cercanos", "Filtrar el polvo antes de que entre en las fosas nasales"],
+      "correctIndex": 1,
+      "educationalTip": "Nunca recortes ni arranques los bigotes de un perro, ya que los necesita para su orientación espacial."
+    },
+    {
+      "category": "DOGS",
+      "language": "ES",
+      "statement": "¿De qué especie silvestre descienden directamente todos los perros domésticos actuales?",
+      "options": ["Del chacal dorado euroasiático", "De una población extinta de lobo gris", "Del zorro rojo común"],
+      "correctIndex": 1,
+      "educationalTip": "Miles de años de domesticación moldearon a los perros para prosperar con la compañía humana y el refuerzo positivo."
+    },
+    {
+      "category": "DOGS",
+      "language": "ES",
+      "statement": "¿Por qué los perros suelen dar vueltas en círculo antes de acostarse a dormir?",
+      "options": ["Para estimular la circulación sanguínea en las patas", "Es un instinto heredado para aplastar la hierba y detectar posibles peligros", "Para alinear su cuerpo con el campo magnético terrestre"],
+      "correctIndex": 1,
+      "educationalTip": "Proporcionar una cama blanda y tranquila en un rincón sin corrientes satisface su instinto natural de descanso."
+    },
+    {
+      "category": "DOGS",
+      "language": "ES",
+      "statement": "¿Qué fruta común NO debe darse nunca a los perros porque puede provocar insuficiencia renal aguda?",
+      "options": ["Arándanos", "Uvas y pasas", "Sandía sin semillas"],
+      "correctIndex": 1,
+      "educationalTip": "Mantén las uvas, las pasas y cualquier alimento que las contenga fuera de su alcance, ya que incluso pequeñas dosis son tóxicas."
+    },
+    {
+      "category": "DOGS",
+      "language": "ES",
+      "statement": "¿Qué edulcorante artificial presente en chicles sin azúcar y cremas de cacahuete es extremadamente peligroso para los perros?",
+      "options": ["Xilitol (azúcar de abedul)", "Estevia", "Sucralosa"],
+      "correctIndex": 0,
+      "educationalTip": "Revisa siempre la etiqueta de la crema de cacahuete antes de dársela a tu perro para asegurarte de que no contiene xilitol."
+    },
+    {
+      "category": "DOGS",
+      "language": "ES",
+      "statement": "¿Cuál es el propósito principal de implantar un microchip a un perro?",
+      "options": ["Rastrear su ubicación GPS en tiempo real", "Proporcionar una identificación permanente vinculada a los datos de contacto del responsable", "Monitorizar su frecuencia cardíaca y temperatura corporal"],
+      "correctIndex": 1,
+      "educationalTip": "Recuerda actualizar tu teléfono y dirección en el registro del microchip siempre que te mudes o cambies de número."
+    },
+    {
+      "category": "DOGS",
+      "language": "ES",
+      "statement": "¿Cuántos párpados tiene un perro en cada ojo?",
+      "options": ["Dos", "Tres", "Cuatro"],
+      "correctIndex": 1,
+      "educationalTip": "Los perros tienen párpado superior, inferior y un tercer párpado (membrana nictitante) que protege y lubrica el ojo."
+    },
+    {
+      "category": "DOGS",
+      "language": "ES",
+      "statement": "¿Qué sentido es el más desarrollado en los perros, estimado entre 10.000 y 100.000 veces más agudo que en los humanos?",
+      "options": ["Oído", "Olfato", "Vista"],
+      "correctIndex": 1,
+      "educationalTip": "Los juegos de olfato y alfombras olfativas estimulan su sentido principal y reducen el aburrimiento."
+    },
+    {
+      "category": "DOGS",
+      "language": "ES",
+      "statement": "¿Qué es la 'regla del 3-3-3' que se suele aplicar al adoptar un perro de un refugio?",
+      "options": ["3 comidas, 3 paseos y 3 siestas al día", "3 días para descomprimirse, 3 semanas para aprender la rutina y 3 meses para sentirse en casa", "3 vacunas, 3 visitas al veterinario y 3 clases de adiestramiento"],
+      "correctIndex": 1,
+      "educationalTip": "La paciencia durante los primeros tres meses ayuda a los perros recién adoptados a construir confianza y seguridad."
+    },
+    {
+      "category": "DOGS",
+      "language": "ES",
+      "statement": "¿Qué raza pequeña está reconocida oficialmente como la más pequeña del mundo por peso y altura?",
+      "options": ["Pomerania", "Chihuahua", "Yorkshire Terrier"],
+      "correctIndex": 1,
+      "educationalTip": "Las razas mini tienen huesos y tráquea delicados; usa un arnés acolchado en lugar de collar al cuello."
+    },
+    {
+      "category": "DOGS",
+      "language": "ES",
+      "statement": "¿Qué es el 'ojo de ballena' (whale eye) en el lenguaje corporal canino?",
+      "options": ["Cuando el perro abre mucho los ojos de emoción por la comida", "Cuando se ve el blanco de los ojos porque está estresado, incómodo o ansioso", "Una opacidad inofensiva del cristalino por la edad"],
+      "correctIndex": 1,
+      "educationalTip": "Cuando un perro muestra el ojo de ballena, dale espacio de inmediato para evitar que aumente su incomodidad."
+    },
+    {
+      "category": "DOGS",
+      "language": "ES",
+      "statement": "¿Qué raza amante del agua originaria de Canadá tiene membranas interdigitales y un doble manto impermeable?",
+      "options": ["Labrador Retriever", "Bóxer", "Dálmata"],
+      "correctIndex": 0,
+      "educationalTip": "Seca bien las orejas de tu perro después de nadar para prevenir otitis por humedad."
+    },
+    {
+      "category": "DOGS",
+      "language": "ES",
+      "statement": "¿Qué afección grave y mortal puede sufrir un perro dejado dentro de un coche aparcado incluso en un día templado de 22 °C?",
+      "options": ["Hipotermia", "Golpe de calor", "Artritis"],
+      "correctIndex": 1,
+      "educationalTip": "El interior de un vehículo se calienta en pocos minutos incluso con las ventanillas bajadas; nunca dejes un perro solo en el coche."
+    },
+    {
+      "category": "DOGS",
+      "language": "ES",
+      "statement": "¿Cuántos dientes de leche tienen los cachorros antes de que les salgan los dientes definitivos?",
+      "options": ["20 dientes", "28 dientes", "36 dientes"],
+      "correctIndex": 1,
+      "educationalTip": "Ofrece mordedores de caucho seguros durante el cambio de dientes (entre los 3 y los 6 meses) para aliviar las encías."
+    },
+    {
+      "category": "DOGS",
+      "language": "ES",
+      "statement": "¿Cuál es la forma más segura de saludar a un perro desconocido?",
+      "options": ["Alargar la mano directamente por encima de su cabeza", "Pedir permiso al responsable, colocarse de lado y dejar que el perro se acerque a olfatear", "Mirarlo fijamente a los ojos agachándose muy cerca"],
+      "correctIndex": 1,
+      "educationalTip": "Respetar el espacio personal del perro evita reacciones por miedo y favorece interacciones positivas."
+    },
+    {
+      "category": "DOGS",
+      "language": "ES",
+      "statement": "¿Qué enfermedad parasitaria transmitida por mosquitos afecta al corazón y las arterias pulmonares del perro?",
+      "options": ["Enfermedad de Lyme", "Filariosis (gusano del corazón)", "Parvovirus"],
+      "correctIndex": 1,
+      "educationalTip": "La prevención mensual recetada por el veterinario protege a los perros frente al gusano del corazón."
+    },
+    {
+      "category": "DOGS",
+      "language": "ES",
+      "statement": "¿Qué indica siempre el movimiento de la cola en un perro?",
+      "options": ["Felicidad pura y ganas de jugar", "Activación emocional, que puede ser entusiasmo, ansiedad o estado de alerta", "Miedo sumiso"],
+      "correctIndex": 1,
+      "educationalTip": "Lee siempre todo el cuerpo —altura y velocidad de la cola, orejas y postura— y no solo el movimiento de la cola."
+    },
+    {
+      "category": "DOGS",
+      "language": "ES",
+      "statement": "¿Qué hortalizas de la familia Allium pueden dañar los glóbulos rojos del perro y causar anemia hemolítica?",
+      "options": ["Zanahorias y judías verdes", "Cebollas, ajos y cebollino", "Calabaza y boniato"],
+      "correctIndex": 1,
+      "educationalTip": "Evita dar sobras de comida condimentadas con cebolla o ajo en polvo a los perros."
+    },
+    {
+      "category": "DOGS",
+      "language": "ES",
+      "statement": "¿Qué es el espolón (dewclaw) en la pata de un perro?",
+      "options": ["Un dedo vestigial similar a un pulgar situado más arriba en la cara interna de la pata", "Una glándula odorífera cerca del tobillo", "Una almohadilla extra para saltar"],
+      "correctIndex": 0,
+      "educationalTip": "Como los espolones no tocan el suelo para desgastarse, recórtalos regularmente para que no se enrollen ni se enganchen."
+    },
+    {
+      "category": "DOGS",
+      "language": "ES",
+      "statement": "¿Qué raza de pastoreo escocesa es considerada ampliamente una de las más inteligentes del mundo?",
+      "options": ["Border Collie", "Basset Hound", "Bulldog inglés"],
+      "correctIndex": 0,
+      "educationalTip": "Las razas de trabajo muy activas necesitan tanto ejercicio físico como retos mentales diarios."
+    },
+    {
+      "category": "DOGS",
+      "language": "ES",
+      "statement": "¿Por qué se recomienda el adiestramiento en positivo por encima de los métodos basados en el castigo?",
+      "options": ["Porque no requiere premios ni elogios", "Porque construye confianza, acelera el aprendizaje y evita el miedo o la agresividad", "Porque solo funciona en cachorros"],
+      "correctIndex": 1,
+      "educationalTip": "Premiar las conductas deseadas al instante con comida, juego o caricias crea una comunicación clara."
+    },
+    {
+      "category": "DOGS",
+      "language": "ES",
+      "statement": "¿Qué es la torsión gástrica (dilatación-vólvulo gástrico), una urgencia veterinaria frecuente en razas de tórax profundo?",
+      "options": ["Una alergia cutánea leve al césped", "Un giro potencialmente mortal del estómago dilatado por gases", "Una infección de oído causada por ácaros"],
+      "correctIndex": 1,
+      "educationalTip": "Utilizar comederos antivoracidad y evitar el ejercicio intenso justo después de comer ayuda a reducir su riesgo."
+    },
+    {
+      "category": "DOGS",
+      "language": "ES",
+      "statement": "¿A qué edad suelen comenzar los cachorros su pauta de vacunación básica?",
+      "options": ["En la primera semana de vida", "Entre las 6 y las 8 semanas", "A los 6 meses"],
+      "correctIndex": 1,
+      "educationalTip": "Sigue el calendario de vacunación del veterinario antes de llevar un cachorro a parques caninos muy concurridos."
+    },
+    {
+      "category": "DOGS",
+      "language": "ES",
+      "statement": "¿Qué es la 'reverencia de juego' (play bow) en los perros?",
+      "options": ["Agachar las patas delanteras y elevar la parte trasera para invitar a jugar", "Tumbarse boca arriba con las orejas pegadas", "Quedarse rígido con el pelo del lomo erizado"],
+      "correctIndex": 0,
+      "educationalTip": "La reverencia de juego indica que las persecuciones o luchas siguientes son pura diversión amistosa."
+    },
+    {
+      "category": "DOGS",
+      "language": "ES",
+      "statement": "¿Qué nutriente debe estar siempre a libre disposición de un perro las 24 horas del día?",
+      "options": ["Leche de vaca", "Agua fresca y limpia", "Caldo de huesos"],
+      "correctIndex": 1,
+      "educationalTip": "Lava el bebedero de tu perro todos los días con agua y jabón para evitar la proliferación de bacterias."
+    },
+    {
+      "category": "DOGS",
+      "language": "ES",
+      "statement": "¿Por qué las razas braquicéfalas (de hocico chato) como el Carlino o el Bulldog francés necesitan especial cuidado con el calor?",
+      "options": ["Su pelaje absorbe el doble de radiación solar", "Sus vías respiratorias acortadas hacen que el jadeo sea menos eficiente para enfriarse", "No tienen almohadillas en las patas"],
+      "correctIndex": 1,
+      "educationalTip": "Pasea a los perros braquicéfalos a primera hora de la mañana o al anochecer en verano y usa siempre arnés."
+    },
+    {
+      "category": "DOGS",
+      "language": "ES",
+      "statement": "¿Cómo se denomina la mancha blanca en forma de medallón o media luna en el pecho de muchos perros mestizos y negros?",
+      "options": ["Lista", "Medallón (o mancha irlandesa)", "Silla"],
+      "correctIndex": 1,
+      "educationalTip": "Los perros mestizos combinan rasgos únicos y suelen gozar de vigor híbrido con menos enfermedades hereditarias."
+    },
+    {
+      "category": "DOGS",
+      "language": "ES",
+      "statement": "¿Cómo se compara el oído de un perro con el humano en cuanto a sonidos de alta frecuencia?",
+      "options": ["Los perros oyen frecuencias mucho más altas (hasta unos 45.000–65.000 Hz)", "Los perros no oyen sonidos agudos", "Perros y humanos oyen exactamente el mismo rango"],
+      "correctIndex": 0,
+      "educationalTip": "Como tienen un oído tan sensible, los petardos y tormentas pueden abrumarlos: prepárales un refugio tranquilo en casa."
+    },
+    {
+      "category": "DOGS",
+      "language": "ES",
+      "statement": "¿Qué debes comprobar en los días calurosos de verano antes de pasear a tu perro sobre asfalto o cemento?",
+      "options": ["El índice UV en el móvil", "Colocar el dorso de la mano sobre el pavimento durante 7 segundos para verificar que no queme las almohadillas", "La dirección del viento"],
+      "correctIndex": 1,
+      "educationalTip": "Si el suelo quema en tu mano, pasea por zonas de césped con sombra o espera al anochecer."
+    },
+    {
+      "category": "DOGS",
+      "language": "ES",
+      "statement": "¿Qué enfermedad vírica contagiosa provoca vómitos y diarreas graves en cachorros no vacunados y se previene con vacuna?",
+      "options": ["Parvovirus canino", "Tiña", "Displasia de cadera"],
+      "correctIndex": 0,
+      "educationalTip": "El parvovirus es muy resistente en el ambiente; vacunar a los cachorros a tiempo salva vidas."
+    },
+    {
+      "category": "DOGS",
+      "language": "ES",
+      "statement": "¿Qué es la 'protección de recursos' en los perros?",
+      "options": ["Vigilar la casa de intrusos", "Gruñir, ponerse rígido o marcar para alejar a otros de la comida, juguetes o lugar de descanso", "Enterrar huesos en el jardín"],
+      "correctIndex": 1,
+      "educationalTip": "Nunca castigues un gruñido; consulta a un educador respetuoso y practica juegos de intercambio positivo."
+    },
+    {
+      "category": "DOGS",
+      "language": "ES",
+      "statement": "¿Qué raza ártica de trineo es famosa por su resistencia y fue clave en la carrera del suero de 1925 a Nome, Alaska?",
+      "options": ["Husky siberiano", "Cocker Spaniel", "Bichón Frisé"],
+      "correctIndex": 0,
+      "educationalTip": "Las razas nórdicas tienen un doble manto denso que nunca debe raparse, ya que aísla tanto del frío como del calor."
+    },
+    {
+      "category": "DOGS",
+      "language": "ES",
+      "statement": "¿Cómo es la 'sonrisa sumisa' de un perro?",
+      "options": ["Enseñar los dientes con cuerpo rígido y mirada fija", "Retraer los labios mostrando los dientes delanteros mientras entrecierra los ojos, baja las orejas y mueve la cola suavemente", "Bostezar repetidamente"],
+      "correctIndex": 1,
+      "educationalTip": "El contexto es clave: la sonrisa sumisa va acompañada de un cuerpo relajado y movimiento suave, no de tensión."
+    },
+    {
+      "category": "DOGS",
+      "language": "ES",
+      "statement": "¿Con qué frecuencia deberían acudir al veterinario los perros adultos sanos para un chequeo general?",
+      "options": ["Una vez cada 5 años", "Al menos una vez al año (y dos veces al año en perros sénior)", "Solo cuando dejan de comer"],
+      "correctIndex": 1,
+      "educationalTip": "Las revisiones anuales detectan cambios sutiles de peso, dentadura o articulaciones antes de que causen dolor."
+    },
+    {
+      "category": "DOGS",
+      "language": "ES",
+      "statement": "¿Qué función tienen las glándulas anales de un perro?",
+      "options": ["Producir enzimas digestivas", "Liberar marcadores olfativos individuales para comunicarse con otros perros", "Regular la hidratación corporal"],
+      "correctIndex": 1,
+      "educationalTip": "Arrastrar el trasero por el suelo o lamerse en exceso la zona suele indicar que las glándulas necesitan revisión veterinaria."
+    },
+    {
+      "category": "DOGS",
+      "language": "ES",
+      "statement": "¿Qué raza alemana fue desarrollada originalmente por un recaudador de impuestos como perro leal de protección personal?",
+      "options": ["Dóberman", "Caniche", "Beagle"],
+      "correctIndex": 0,
+      "educationalTip": "Una socialización temprana y amable con personas, sonidos y entornos diversos forma perros equilibrados."
+    },
+    {
+      "category": "DOGS",
+      "language": "ES",
+      "statement": "¿Por qué los perros inclinan la cabeza hacia un lado cuando escuchan hablar a los humanos?",
+      "options": ["Porque tienen otitis", "Para localizar mejor el origen del sonido y ver más claramente la expresión facial humana", "Para estirar los músculos del cuello"],
+      "correctIndex": 1,
+      "educationalTip": "Los perros observan con atención nuestras expresiones faciales y el tono de voz para entender nuestras emociones."
+    },
+    {
+      "category": "DOGS",
+      "language": "ES",
+      "statement": "¿Qué parásito externo puede transmitir la enfermedad de Lyme y la ehrlichiosis a los perros?",
+      "options": ["Pulgas", "Garrapatas", "Ácaros del oído"],
+      "correctIndex": 1,
+      "educationalTip": "Revisa el pelaje de tu perro tras pasear por zonas boscosas y usa antiparasitarios recomendados por el veterinario."
+    },
+    {
+      "category": "DOGS",
+      "language": "ES",
+      "statement": "¿Qué es la 'ansiedad por separación' en los perros?",
+      "options": ["Disfrutar de un rato tranquilo solo", "Conductas de angustia como aullar, caminar sin parar o destrozar objetos al quedarse solo", "Negarse a salir cuando llueve"],
+      "correctIndex": 1,
+      "educationalTip": "La habituación gradual a quedarse solo y los juguetes interactivos ayudan al perro a sentirse seguro en casa."
+    },
+    {
+      "category": "DOGS",
+      "language": "ES",
+      "statement": "¿Qué raza de perro es famosa por nacer completamente blanca y desarrollar sus manchas negras o hígado a medida que crece?",
+      "options": ["Dálmata", "Pastor australiano", "Jack Russell Terrier"],
+      "correctIndex": 0,
+      "educationalTip": "Los dálmatas tienen un metabolismo particular del ácido úrico y se benefician de dietas bajas en purinas y mucha agua."
+    },
+    {
+      "category": "DOGS",
+      "language": "ES",
+      "statement": "¿Cuál es la 'ventana de socialización' en los primeros meses de vida de un cachorro?",
+      "options": ["Entre las 3 y las 14 semanas de edad", "Entre 1 y 2 años de edad", "A partir de los 5 años"],
+      "correctIndex": 0,
+      "educationalTip": "La exposición positiva y tranquila a estímulos, sonidos y personas amables en esta etapa forja su confianza futura."
+    },
+    {
+      "category": "DOGS",
+      "language": "ES",
+      "statement": "¿Por qué NO deben darse nunca huesos cocinados de pollo o cerdo a los perros?",
+      "options": ["Porque no tienen sabor", "Porque al cocinarse se vuelven quebradizos y se astillan, pudiendo causar asfixia o perforaciones internas", "Porque provocan caries inmediatas"],
+      "correctIndex": 1,
+      "educationalTip": "Elige mordedores digeribles o juguetes de caucho resistentes en lugar de huesos cocinados."
+    },
+    {
+      "category": "DOGS",
+      "language": "ES",
+      "statement": "¿Qué significa que a un perro se le erice el pelo del cuello y el lomo (piloerección)?",
+      "options": ["Que tiene frío", "Una respuesta involuntaria del sistema nervioso ante la excitación, el miedo o la sorpresa", "Que está mudando el pelaje de invierno"],
+      "correctIndex": 1,
+      "educationalTip": "Que se le erice el pelo es como la piel de gallina en humanos: una reacción automática de activación, no siempre agresividad."
+    },
+    {
+      "category": "DOGS",
+      "language": "ES",
+      "statement": "¿Qué raza de pastoreo galesa se reconoce por sus patas cortas, cuerpo alargado y cara similar a la de un zorro?",
+      "options": ["Corgi galés de Pembroke", "Pastor de Shetland", "Cairn Terrier"],
+      "correctIndex": 0,
+      "educationalTip": "Los perros de espalda larga y patas cortas agradecen rampas para subir al sofá o la cama y proteger su columna."
+    },
+    {
+      "category": "DOGS",
+      "language": "ES",
+      "statement": "¿Cómo puedes saber si un perro está en un peso corporal saludable?",
+      "options": ["Sus costillas sobresalen mucho a simple vista desde lejos", "Se pueden palpar fácilmente las costillas sin presionar fuerte y se nota cintura vista desde arriba", "Su barriga cuelga muy abajo al caminar"],
+      "correctIndex": 1,
+      "educationalTip": "Mantener a un perro en su peso ideal puede alargarle la esperanza de vida hasta dos años y cuidar sus articulaciones."
+    },
+    {
+      "category": "DOGS",
+      "language": "ES",
+      "statement": "¿Qué plantas de bulbo habituales en los jardines son tóxicas para los perros si las desentierran y se las comen?",
+      "options": ["Narcisos y tulipanes", "Girasoles y caléndulas", "Dientes de león"],
+      "correctIndex": 0,
+      "educationalTip": "Supervisa a los perros en jardines donde haya bulbos plantados, ya que concentran la mayor cantidad de toxinas."
+    },
+    {
+      "category": "DOGS",
+      "language": "ES",
+      "statement": "¿Qué es el 'contracondicionamiento' en la educación canina?",
+      "options": ["Enseñar a un perro a no subirse a las encimeras de la cocina", "Cambiar la respuesta emocional de un perro ante un estímulo de miedo hacia una asociación positiva con premios", "Ejercitar al perro en una cinta de correr"],
+      "correctIndex": 1,
+      "educationalTip": "Asociar estímulos que dan respeto, como el cortaúñas, con premios muy sabrosos crea emociones positivas."
+    },
+    {
+      "category": "DOGS",
+      "language": "ES",
+      "statement": "¿Qué raza gigante originaria de Canadá tiene membranas interdigitales y un fuerte instinto de rescate acuático?",
+      "options": ["Terranova", "Lobero irlandés", "Mastín"],
+      "correctIndex": 0,
+      "educationalTip": "El cepillado regular evita nudos en razas de doble manto abundante como el Terranova."
+    },
+    {
+      "category": "DOGS",
+      "language": "ES",
+      "statement": "¿Por qué los perros escarban el suelo con las patas traseras después de orinar o defecar?",
+      "options": ["Para enterrar sus excrementos como los gatos", "Para esparcir feromonas de las glándulas de sus patas y dejar una marca visual y olfativa", "Para limpiarse el barro de las uñas"],
+      "correctIndex": 1,
+      "educationalTip": "Escarbar el suelo tras hacer sus necesidades es una conducta natural de comunicación olfativa."
+    },
+    {
+      "category": "DOGS",
+      "language": "ES",
+      "statement": "¿Cuál es uno de los principales beneficios de esterilizar a una perra?",
+      "options": ["Hace que crezca el doble", "Reduce drásticamente el riesgo de tumores mamarios y evita infecciones uterinas graves (piómetra)", "Cambia el color de su pelaje"],
+      "correctIndex": 1,
+      "educationalTip": "Consulta con el veterinario el momento más adecuado para esterilizar según la raza y tamaño de tu perro."
+    },
+    {
+      "category": "DOGS",
+      "language": "ES",
+      "statement": "¿Qué raza pequeña de rastreo es famosa por su carácter alegre, pelaje tricolor y potente olfato?",
+      "options": ["Beagle", "Schnauzer miniatura", "Boston Terrier"],
+      "correctIndex": 0,
+      "educationalTip": "Los perros de rastreo pueden seguir un rastro interesante durante kilómetros; llévalos siempre con correa en zonas abiertas."
+    },
+    {
+      "category": "DOGS",
+      "language": "ES",
+      "statement": "¿Qué es la 'tos de las perreras' (traqueobronquitis infecciosa canina)?",
+      "options": ["Una infección respiratoria contagiosa que provoca una tos seca y sonora", "Una alergia a las camas de perro", "Un síntoma de insuficiencia cardíaca"],
+      "correctIndex": 0,
+      "educationalTip": "La vacuna contra la Bordetella ayuda a proteger a perros que frecuentan parques, peluquerías o residencias."
+    },
+    {
+      "category": "DOGS",
+      "language": "ES",
+      "statement": "¿Qué suele significar que un perro se sacuda todo el cuerpo (como si se quitara agua) estando completamente seco?",
+      "options": ["Que tiene frío", "Una conducta de liberación de estrés para reiniciarse tras un momento tenso o intenso", "Que tiene pulgas"],
+      "correctIndex": 1,
+      "educationalTip": "Una sacudida completa después de una exploración veterinaria o un rato de juego indica que libera tensión."
+    },
+    {
+      "category": "DOGS",
+      "language": "ES",
+      "statement": "¿Qué raza tiene un pelaje rizado que crece de forma continua en lugar de mudar estacionalmente?",
+      "options": ["Caniche (Poodle)", "Pastor alemán", "Golden Retriever"],
+      "correctIndex": 0,
+      "educationalTip": "Los pelajes que no mudan necesitan cepillado cada pocos días y peluquería periódica para evitar nudos."
+    },
+    {
+      "category": "DOGS",
+      "language": "ES",
+      "statement": "¿Cuál es la forma más segura para que un perro viaje dentro de un coche?",
+      "options": ["Sentado en el regazo del conductor", "Sujeto dentro de un transportín homologado o con arnés de seguridad anclado al cinturón en los asientos traseros", "Suelto en el asiento del copiloto"],
+      "correctIndex": 1,
+      "educationalTip": "Asegurar al perro en el asiento trasero protege tanto al animal como a los pasajeros ante cualquier frenazo."
+    },
+    {
+      "category": "DOGS",
+      "language": "ES",
+      "statement": "¿Qué sentido es el ÚLTIMO en desarrollarse en los cachorros recién nacidos?",
+      "options": ["Tacto", "Gusto", "Vista y oído"],
+      "correctIndex": 2,
+      "educationalTip": "Durante las dos primeras semanas los cachorros se guían por el calor, el tacto y el olfato."
+    },
+    {
+      "category": "DOGS",
+      "language": "ES",
+      "statement": "¿Qué significa que un perro presione la cabeza con fuerza contra una pared o superficie dura repetidamente?",
+      "options": ["Que juega al escondite", "Un síntoma neurológico grave que requiere atención veterinaria inmediata", "Que quiere un masaje en la cabeza"],
+      "correctIndex": 1,
+      "educationalTip": "Presionar la cabeza contra la pared (head-pressing) es una señal de alerta médica urgente tanto en perros como en gatos."
+    },
+    {
+      "category": "DOGS",
+      "language": "ES",
+      "statement": "¿Qué raza guardiana de rebaños originaria de los Pirineos es conocida por su espeso pelaje blanco y alerta nocturna?",
+      "options": ["Perro de montaña de los Pirineos", "Vizsla", "Lebrel italiano"],
+      "correctIndex": 0,
+      "educationalTip": "Los perros guardianes de rebaño son pensadores independientes criados para tomar decisiones por sí mismos."
+    },
+    {
+      "category": "DOGS",
+      "language": "ES",
+      "statement": "¿Cuántas horas al día pasa durmiendo o descansando un perro adulto de media?",
+      "options": ["De 4 a 6 horas", "De 12 a 14 horas", "De 20 a 22 horas"],
+      "correctIndex": 1,
+      "educationalTip": "Los cachorros y los perros sénior pueden dormir hasta 18 horas al día para favorecer el crecimiento o el descanso."
+    },
+    {
+      "category": "DOGS",
+      "language": "ES",
+      "statement": "¿Qué es la 'coprofagia' en los perros?",
+      "options": ["Miedo a los ruidos fuertes", "La conducta de ingerir excrementos", "Beber agua en exceso"],
+      "correctIndex": 1,
+      "educationalTip": "Recoger enseguida las deposiciones y asegurar una dieta equilibrada ayuda a corregir este hábito."
+    },
+    {
+      "category": "DOGS",
+      "language": "ES",
+      "statement": "¿Qué nutriente constituye el componente principal del tejido muscular magro de un perro?",
+      "options": ["Proteína", "Azúcares simples", "Fibra"],
+      "correctIndex": 0,
+      "educationalTip": "Elige un alimento completo y equilibrado adaptado a la etapa vital de tu perro (cachorro, adulto o sénior)."
+    },
+    {
+      "category": "DOGS",
+      "language": "ES",
+      "statement": "¿Por qué los perros tienen la nariz húmeda?",
+      "options": ["Porque sudan exclusivamente por las fosas nasales", "Una fina capa de mucosidad ayuda a atrapar partículas olorosas y mejora el olfato", "Indica que tienen fiebre"],
+      "correctIndex": 1,
+      "educationalTip": "Una nariz seca o caliente por sí sola no indica enfermedad; fíjate en la energía, el apetito y el color de las encías."
+    },
+    {
+      "category": "DOGS",
+      "language": "ES",
+      "statement": "¿De qué color deben ser normalmente las encías de un perro sano (salvo que tengan pigmentación oscura natural)?",
+      "options": ["Blanco pálido", "Rosa chicle y húmedas", "Amarillo brillante o azulado"],
+      "correctIndex": 1,
+      "educationalTip": "Unas encías pálidas, blancas, azuladas o amarillas son signo de urgencia veterinaria."
+    },
+    {
+      "category": "DOGS",
+      "language": "ES",
+      "statement": "¿Qué raza de pastoreo es conocida por su pelaje mirlo (merle) y por tener a menudo un ojo de cada color (heterocromía)?",
+      "options": ["Pastor australiano", "Carlino", "Shar Pei"],
+      "correctIndex": 0,
+      "educationalTip": "Nunca deben cruzarse dos perros merle entre sí, ya que el gen doble merle puede causar sordera y ceguera."
+    },
+    {
+      "category": "DOGS",
+      "language": "ES",
+      "statement": "¿Qué es el 'enriquecimiento ambiental' para un perro de compañía?",
+      "options": ["Darle comida gourmet humana cara", "Actividades que estimulan conductas naturales como olfatear, roer, buscar comida y resolver retos", "Comprarle ropa de diseño"],
+      "correctIndex": 1,
+      "educationalTip": "Esparcir pienso por el césped para que lo busque cansa mentalmente a un perro tanto como un paseo largo."
+    },
+    {
+      "category": "DOGS",
+      "language": "ES",
+      "statement": "¿Qué enfermedad vírica transmitida por la saliva es casi siempre mortal una vez aparecen síntomas, haciendo obligatoria su vacuna?",
+      "options": ["Rabia", "Gripe canina", "Giardia"],
+      "correctIndex": 0,
+      "educationalTip": "Mantener al día la vacunación antirrábica protege a tu perro, a tu familia y a la salud pública."
+    },
+    {
+      "category": "DOGS",
+      "language": "ES",
+      "statement": "¿Cuál es la forma más segura de cortar las uñas de un perro?",
+      "options": ["Cortar recto al ras de la base de la uña", "Cortar solo las puntas poco a poco evitando el vaso sanguíneo interno de color rosado", "Usar tijeras escolares de papel"],
+      "correctIndex": 1,
+      "educationalTip": "Ten polvo hemostático a mano cuando cortes uñas por si rozas accidentalmente la vena interna."
+    },
+    {
+      "category": "DOGS",
+      "language": "ES",
+      "statement": "¿Qué raza japonesa se hizo mundialmente famosa por Hachiko, quien esperó a su compañero humano en la estación durante nueve años?",
+      "options": ["Akita Inu", "Papillon", "Samoyedo"],
+      "correctIndex": 0,
+      "educationalTip": "Los Akita son perros profundamente leales y serenos que prosperan con una guía tranquila y coherente."
+    },
+    {
+      "category": "DOGS",
+      "language": "ES",
+      "statement": "¿Qué suele significar que un perro se lama rápidamente el hocico con la lengua cuando no hay comida delante?",
+      "options": ["Que tiene hambre", "Una señal sutil de apaciguamiento o incomodidad pidiendo un poco de espacio", "Que le pica la nariz"],
+      "correctIndex": 1,
+      "educationalTip": "Notar este gesto cuando lo abrazamos o nos inclinamos encima nos ayuda a respetar su comodidad."
+    },
+    {
+      "category": "DOGS",
+      "language": "ES",
+      "statement": "¿Qué raza húngara de pelaje dorado rojizo es conocida como 'perro velcro' por su gran apego a la familia?",
+      "options": ["Braco húngaro (Vizsla)", "Malamute de Alaska", "Chow Chow"],
+      "correctIndex": 0,
+      "educationalTip": "Los perros muy afectuosos como el Vizsla se adaptan mejor a hogares donde no pasen muchas horas solos."
+    },
+    {
+      "category": "DOGS",
+      "language": "ES",
+      "statement": "¿Por qué los perros no deberían beber de charcos de agua estancada en la calle?",
+      "options": ["Porque el agua de lluvia carece de minerales", "Porque pueden contener bacterias como la Leptospira, parásitos como la Giardia o restos de anticongelante", "Porque el agua fría provoca hipo"],
+      "correctIndex": 1,
+      "educationalTip": "Lleva siempre un bebedero plegable y agua fresca en las excursiones para que no beba de charcos."
+    },
+    {
+      "category": "DOGS",
+      "language": "ES",
+      "statement": "¿Qué es la 'displasia de cadera' en los perros?",
+      "options": ["Un calambre muscular pasajero", "Una malformación en el desarrollo de la articulación de la cadera que provoca inestabilidad y artrosis", "Una alergia al pollo"],
+      "correctIndex": 1,
+      "educationalTip": "Mantener un peso saludable y realizar ejercicio de bajo impacto como nadar ayuda mucho a los perros con displasia."
+    },
+    {
+      "category": "DOGS",
+      "language": "ES",
+      "statement": "¿Qué pequeña raza terrier fue criada originalmente en Yorkshire, Inglaterra, para cazar ratas en las fábricas textiles?",
+      "options": ["Yorkshire Terrier", "Bichón Maltés", "Pequinés"],
+      "correctIndex": 0,
+      "educationalTip": "A pesar de su tamaño reducido, los terriers conservan un carácter valiente y activo y disfrutan de los juegos interactivos."
+    },
+    {
+      "category": "DOGS",
+      "language": "ES",
+      "statement": "¿Qué significa 'desensibilización' cuando se ayuda a un perro a superar el miedo a los truenos o a la aspiradora?",
+      "options": ["Exponer al perro al volumen máximo de golpe", "Exponer al perro al sonido a un nivel muy bajo que no le dé miedo e ir aumentando su intensidad gradualmente", "Ignorar al perro por completo"],
+      "correctIndex": 1,
+      "educationalTip": "Mantén al perro por debajo de su umbral de miedo para que esté tranquilo mientras aprende que el sonido es inofensivo."
+    },
+    {
+      "category": "DOGS",
+      "language": "ES",
+      "statement": "¿Qué antigua raza de lebrel es conocida por su constitución esbelta, orejas erguidas y gran agilidad?",
+      "options": ["Podenco faraónico (Pharaoh Hound)", "Rottweiler", "Boyero de Berna"],
+      "correctIndex": 0,
+      "educationalTip": "Los lebreles tienen la piel fina y poca grasa corporal, por lo que agradecen un abrigo en invierno."
+    },
+    {
+      "category": "DOGS",
+      "language": "ES",
+      "statement": "¿Cuál es el material más seguro e higiénico para los comederos y bebederos de un perro?",
+      "options": ["Acero inoxidable o cerámica sin plomo", "Plástico blando que se raya fácilmente", "Cartón"],
+      "correctIndex": 0,
+      "educationalTip": "Los cuencos de plástico rayados acumulan bacterias y pueden provocar irritación o acné en la barbilla del perro."
+    },
+    {
+      "category": "DOGS",
+      "language": "ES",
+      "statement": "¿Por qué los perros sénior suelen desarrollar una ligera neblina azulada en los ojos llamada 'esclerosis lenticular'?",
+      "options": ["Endurecimiento normal de las fibras del cristalino por la edad que rara vez causa ceguera", "Una infección ocular contagiosa", "Un signo de falta de vitaminas"],
+      "correctIndex": 0,
+      "educationalTip": "Pide al veterinario que distinga la esclerosis lenticular propia de la edad de las cataratas."
+    },
+    {
+      "category": "DOGS",
+      "language": "ES",
+      "statement": "¿Cuál es una de las grandes ventajas de adoptar un perro sénior de un refugio?",
+      "options": ["Los perros sénior no pueden aprender nada nuevo", "Suelen estar ya educados para hacer sus necesidades fuera, son más tranquilos y se adaptan con mucha dulzura", "Nunca necesitan salir a pasear"],
+      "correctIndex": 1,
+      "educationalTip": "Adoptar un perro mayor ofrece confort, compañía y cariño a un animal tranquilo en sus años dorados."
+    },
+    {
+      "category": "DOGS",
+      "language": "ES",
+      "statement": "¿Qué sustancia presente en el anticongelante de automóviles tiene un sabor dulce para los perros pero causa insuficiencia renal mortal?",
+      "options": ["Etilenglicol", "Suero fisiológico", "Aceite mineral"],
+      "correctIndex": 0,
+      "educationalTip": "Limpia enseguida cualquier derrame en el garaje y guarda los productos de automoción bien cerrados."
+    },
+    {
+      "category": "DOGS",
+      "language": "ES",
+      "statement": "¿Qué comunica el 'estornudo de juego' de un perro (bufidos cortos y secos mientras juega a luchar)?",
+      "options": ["Que tiene alergia al otro perro", "Que está indicando que el juego movido es puramente amistoso y sin agresividad", "Que está resfriado"],
+      "correctIndex": 1,
+      "educationalTip": "Los estornudos de juego son una de las señales más claras de que dos perros se lo están pasando bien juntos."
+    },
+    {
+      "category": "DOGS",
+      "language": "ES",
+      "statement": "¿Qué raza francesa es famosa por sus orejas erguidas similares a las de un murciélago, cuerpo compacto y carácter afectuoso?",
+      "options": ["Bulldog francés", "Setter irlandés", "Lebrel afgano"],
+      "correctIndex": 0,
+      "educationalTip": "Limpia suavemente los pliegues faciales con un paño húmedo y sécalos bien para evitar irritaciones."
+    },
+    {
+      "category": "DOGS",
+      "language": "ES",
+      "statement": "¿Por qué deben llevarse siempre bolsas y recoger las deposiciones del perro en los paseos?",
+      "options": ["Previene el contagio de parásitos intestinales y mantiene los espacios públicos limpios y agradables para todos", "Los excrementos fertilizan el asfalto", "Reduce la caída de pelo"],
+      "correctIndex": 0,
+      "educationalTip": "La recogida responsable protege a otros animales del barrio, a la fauna urbana y la convivencia ciudadana."
+    },
+    {
+      "category": "DOGS",
+      "language": "ES",
+      "statement": "¿Cuál es el factor más importante a la hora de elegir un perro para adoptar?",
+      "options": ["Adaptar el nivel de energía, temperamento y necesidades del perro a tu estilo de vida diario", "Elegir solo por el color del pelaje", "Escoger la raza de moda en redes sociales"],
+      "correctIndex": 0,
+      "educationalTip": "¡El equipo del refugio conoce muy bien el carácter de cada perro: pídeles consejo para encontrar a tu compañero ideal!"
+    },
+    {
+      "category": "DOGS",
+      "language": "ES",
+      "statement": "¿Qué raza de pastoreo originaria de Bélgica se utiliza ampliamente en rescate, policía y detección por su agilidad y energía?",
+      "options": ["Pastor belga Malinois", "Basset Hound", "Cavalier King Charles Spaniel"],
+      "correctIndex": 0,
+      "educationalTip": "Los perros de trabajo con mucha energía necesitan guías experimentados y estimulación física y mental diaria."
+    },
+    {
+      "category": "DOGS",
+      "language": "ES",
+      "statement": "¿Qué es el 'estornudo inverso' (reverse sneezing) en los perros?",
+      "options": ["Un ataque al corazón mortal", "Un espasmo inofensivo del paladar blando que provoca inhalaciones rápidas y sonoras por excitación o polen", "Un síntoma de rabia"],
+      "correctIndex": 1,
+      "educationalTip": "Acariciar suavemente la garganta del perro y hablarle con calma ayuda a cortar el episodio en pocos segundos."
+    },
+    {
+      "category": "DOGS",
+      "language": "ES",
+      "statement": "¿Qué premio natural deshidratado suele usarse en trocitos pequeños como refuerzo de alto valor en el adiestramiento?",
+      "options": ["Hígado de ternera liofilizado", "Alubias rojas crudas", "Beicon salado"],
+      "correctIndex": 0,
+      "educationalTip": "Los premios no deben superar el 10% de las calorías diarias del perro para mantener un peso saludable."
+    },
+    {
+      "category": "DOGS",
+      "language": "ES",
+      "statement": "¿Por qué los perros se enroscan en bola tapándose la nariz con la cola cuando duermen?",
+      "options": ["Porque están enfadados", "Para conservar el calor corporal y proteger los órganos vitales del abdomen", "Porque tienen dolor de oído"],
+      "correctIndex": 1,
+      "educationalTip": "Si tu perro duerme muy acurrucado, puede agradecer una manta suave o una cama con bordes acolchados."
+    },
+    {
+      "category": "DOGS",
+      "language": "ES",
+      "statement": "¿Qué pequeña raza de compañía originaria de la isla mediterránea de Malta es conocida por su manto blanco sedoso?",
+      "options": ["Bichón Maltés", "Terrier escocés", "Braco de Weimar"],
+      "correctIndex": 0,
+      "educationalTip": "Peinarlos suavemente cada día evita nudos detrás de las orejas y en las patas."
+    },
+    {
+      "category": "DOGS",
+      "language": "ES",
+      "statement": "¿Qué debes hacer si encuentras una garrapata enganchada en la piel de tu perro?",
+      "options": ["Quemarla con una cerilla", "Sujetarla al ras de la piel con unas pinzas finas o gancho quitagarrapatas y tirar recto de forma constante", "Cubrirla con esmalte de uñas"],
+      "correctIndex": 1,
+      "educationalTip": "Desinfecta la zona de la picadura tras extraerla y lávate bien las manos."
+    },
+    {
+      "category": "DOGS",
+      "language": "ES",
+      "statement": "¿Qué raza de perro es famosa por tener una cresta de pelo que crece en dirección opuesta a lo largo de la espalda?",
+      "options": ["Rhodesian Ridgeback", "Bóxer", "Golden Retriever"],
+      "correctIndex": 0,
+      "educationalTip": "Originario del sur de África, es un perro atlético y leal que se muestra muy tranquilo en casa si hace ejercicio."
+    },
+    {
+      "category": "DOGS",
+      "language": "ES",
+      "statement": "¿Qué significa entrenar la 'llamada' (recall) en un perro?",
+      "options": ["Enseñarle a ladrar cuando se le pide", "Enseñarle a acudir de forma fiable y alegre cada vez que lo llamamos", "Enseñarle a traer el periódico"],
+      "correctIndex": 1,
+      "educationalTip": "Nunca regañes a un perro cuando finalmente acude a tu llamada, o aprenderá a evitar acercarse."
+    },
+    {
+      "category": "DOGS",
+      "language": "ES",
+      "statement": "¿Por qué son beneficiosas las alfombrillas para lamer (lick mats) y los puzles interactivos para los perros?",
+      "options": ["Sustituyen por completo los paseos diarios", "Lamer y resolver retos libera endorfinas relajantes y ayuda a los perros ansiosos a comer más despacio", "Blanquean el pelaje"],
+      "correctIndex": 1,
+      "educationalTip": "Una alfombrilla para lamer con calabaza cocida o yogur natural sin azúcar es ideal para días de lluvia."
+    },
+    {
+      "category": "DOGS",
+      "language": "ES",
+      "statement": "¿Qué raza de lebrel originaria de Oriente Medio es una de las razas domésticas más antiguas de la historia?",
+      "options": ["Saluki", "Boston Terrier", "Labradoodle"],
+      "correctIndex": 0,
+      "educationalTip": "Los lebreles antiguos tienen una vista excelente y un fuerte instinto de persecución, por lo que necesitan espacios bien cercados."
+    }
+  ]
+}

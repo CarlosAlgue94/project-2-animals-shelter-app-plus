@@ -1,0 +1,804 @@
+{
+  "questions": [
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "ES",
+      "statement": "¿Qué significa que los reptiles y anfibios son animales 'ectotermos' (de sangre fría)?",
+      "options": ["Que su sangre siempre está helada", "Que dependen de fuentes de calor externas y gradientes térmicos en su entorno para regular su temperatura corporal", "Que no tienen corazón"],
+      "correctIndex": 1,
+      "educationalTip": "Proporciona siempre un gradiente térmico (una zona cálida de asoleamiento y una zona fresca de refugio) para que puedan termorregularse."
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "ES",
+      "statement": "¿Por qué los reptiles diurnos como los dragones barbudos y las tortugas de tierra necesitan iluminación UVB especializada?",
+      "options": ["Para que les brillen las escamas", "Los rayos UVB les permiten sintetizar vitamina D3, indispensable para absorber el calcio y prevenir la enfermedad ósea metabólica", "Para evitar que se evapore el agua"],
+      "correctIndex": 1,
+      "educationalTip": "Sustituye las bombillas o tubos UVB cada 6–12 meses según el fabricante, aunque sigan emitiendo luz visible."
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "ES",
+      "statement": "¿Por qué el agua del grifo debe tratarse con un acondicionador anticloro antes de usarla para ranas, salamandras o ajolotes?",
+      "options": ["Porque el agua del grifo no tiene oxígeno", "El cloro y las cloraminas se absorben rápidamente a través de la piel permeable de los anfibios y son tóxicos", "Los anfibios solo beben agua destilada"],
+      "correctIndex": 1,
+      "educationalTip": "Los anfibios respiran y absorben agua directamente por la piel: no uses nunca agua sin tratar ni jabones cerca de ellos."
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "ES",
+      "statement": "¿Qué es la 'Enfermedad Ósea Metabólica' (EOM / MBD) en reptiles en cautividad?",
+      "options": ["Un hongo contagioso de la piel", "Un debilitamiento y deformación dolorosa de los huesos causada por falta de luz UVB, vitamina D3 o calcio en la dieta", "El crecimiento normal del caparazón"],
+      "correctIndex": 1,
+      "educationalTip": "Espolvorear los insectos con calcio y ofrecer iluminación UVB adecuada previene esta enfermedad."
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "ES",
+      "statement": "¿Por qué los veterinarios de exóticos desaconsejan firmemente las 'piedras calefactoras' eléctricas enchufables?",
+      "options": ["Porque los reptiles tienen miedo de las piedras", "Calientan de forma desigual y sin termostato fiable, provocando a menudo quemaduras térmicas graves en el vientre del animal", "Porque gastan demasiada electricidad"],
+      "correctIndex": 1,
+      "educationalTip": "Usa lámparas de calor superiores o mantas térmicas externas conectadas siempre a un termostato."
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "ES",
+      "statement": "¿Qué es la 'ecdisis' en serpientes, lagartos y anfibios?",
+      "options": ["Hibernar bajo tierra", "La muda natural de la capa externa de la piel a medida que el animal crece", "Poner huevos"],
+      "correctIndex": 1,
+      "educationalTip": "Ofrecer un refugio húmedo con musgo esfagno húmedo ayuda a los reptiles a mudar limpiamente sin restos pegados en los dedos ni en la cola."
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "ES",
+      "statement": "¿Qué característica hace único al ajolote mexicano (Ambystoma mexicanum) respecto a la mayoría de salamandras?",
+      "options": ["Vive en desiertos secos", "Presenta neotenia: conserva sus branquias externas plumosas y su vida acuática en edad adulta sin hacer metamorfosis terrestre", "Tiene escamas como una serpiente"],
+      "correctIndex": 1,
+      "educationalTip": "Los ajolotes necesitan agua fresca, limpia y sin cloro (16–18 °C) y fondo liso o arena muy fina para que no traguen grava."
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "ES",
+      "statement": "¿Por qué no debe cogerse NUNCA a un gecko o a un lagarto por la cola?",
+      "options": ["Porque tienen la cola venenosa", "Muchos lagartos realizan 'autotomía caudal': desprenden la cola como defensa frente a depredadores", "Porque cambian de color para siempre"],
+      "correctIndex": 1,
+      "educationalTip": "Recoge siempre a los lagartos suavemente por debajo del cuerpo en lugar de agarrarlos desde arriba."
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "ES",
+      "statement": "¿Cómo ayuda la 'lengua bífida' de una serpiente a orientarse y cazar?",
+      "options": ["Probando sabores dulces", "Recogiendo partículas de olor del aire y llevándolas al órgano de Jacobson en el paladar para detectar la dirección del olor", "Picando a las presas"],
+      "correctIndex": 1,
+      "educationalTip": "Sacar la lengua rápidamente indica que la serpiente está explorando activamente y captando información olfativa."
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "ES",
+      "statement": "¿Por qué los ojos de las serpientes se vuelven de color azul lechoso o turbio durante unos días antes de mudar la piel?",
+      "options": ["Porque se quedan ciegas para siempre", "Se acumula líquido bajo la escama ocular vieja ('espectáculo') para ablandarla antes de la muda", "Porque tienen cataratas"],
+      "correctIndex": 1,
+      "educationalTip": "Evita manipular una serpiente mientras tiene los ojos turbios: ve poco y se siente vulnerable."
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "ES",
+      "statement": "¿Qué expresa un dragón barbudo cuando mueve lentamente una pata delantera haciendo círculos en el aire ('arm waving')?",
+      "options": ["Que nada en el aire", "Sumisión pacífica o saludo para indicar que no busca conflicto", "Que tiene hambre de fruta"],
+      "correctIndex": 1,
+      "educationalTip": "En cambio, mover la cabeza arriba y abajo rápidamente e inflar la barba negra indica dominancia, territorialidad o estrés."
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "ES",
+      "statement": "¿Por qué no debe confiarse NUNCA en la luz solar que entra a través de una ventana de cristal como fuente de UVB para un reptil?",
+      "options": ["Porque da demasiada claridad", "El cristal estándar filtra casi el 100% de los rayos UVB mientras retiene un calor peligroso", "El cristal convierte los UVB en rayos X"],
+      "correctIndex": 1,
+      "educationalTip": "No pongas nunca un terrario de cristal a pleno sol de una ventana: hace efecto invernadero y puede causar un golpe de calor mortal."
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "ES",
+      "statement": "¿Cuál es la diferencia básica entre una tortuga de tierra y una tortuga acuática?",
+      "options": ["Las de tierra son herbívoras terrestres con patas robustas, mientras que las acuáticas tienen membranas interdigitales y pasan gran parte del tiempo en el agua", "Las de tierra no tienen caparazón", "Las acuáticas escupen fuego"],
+      "correctIndex": 0,
+      "educationalTip": "No metas nunca una tortuga de tierra en agua honda: a diferencia de las acuáticas, no saben nadar y pueden ahogarse."
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "ES",
+      "statement": "¿Cuántos años pueden vivir muchas tortugas mediterráneas (como la tortuga mediterránea o la mora) en cautividad?",
+      "options": ["De 5 a 8 años", "De 50 a 80 años o más", "De 10 a 12 años"],
+      "correctIndex": 1,
+      "educationalTip": "Las tortugas a menudo viven más que sus primeros cuidadores: adoptar una implica planificar su cuidado durante décadas."
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "ES",
+      "statement": "¿Qué es el 'gut-loading' (carga intestinal) de los insectos alimento (grillos, cucarachas dubia, tenebrios)?",
+      "options": ["Congelar los insectos", "Alimentar los insectos con verduras nutritivas y dieta rica en calcio 24 horas antes de ofrecérselos al reptil o anfibio", "Pintar los insectos de colores"],
+      "correctIndex": 1,
+      "educationalTip": "Unos insectos bien nutridos transfieren vitaminas y minerales esenciales directamente a las mascotas insectívoras."
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "ES",
+      "statement": "¿Qué característica distingue a los geckos leopardo de la mayoría de otras especies de geckos?",
+      "options": ["Tienen párpados móviles (pueden parpadear y cerrar los ojos para dormir) y carecen de láminas adhesivas para trepar por el cristal", "Viven bajo el agua", "Vuelan entre los árboles"],
+      "correctIndex": 0,
+      "educationalTip": "Los geckos leopardo son lagartos terrestres crepusculares que almacenan reservas de grasa en su cola gruesa."
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "ES",
+      "statement": "¿Por qué deben lavarse SIEMPRE las manos antes y después de manipular anfibios como ranas o salamandras?",
+      "options": ["Para calentarse las manos", "Las grasas, cremas y jabones de la piel humana dañan la piel porosa de los anfibios, y reptiles/anfibios pueden portar bacterias Salmonella", "Para hacerlos resbaladizos"],
+      "correctIndex": 1,
+      "educationalTip": "Manipula los anfibios lo mínimo posible y solo con las manos limpias mojadas con agua sin cloro o guantes de nitrilo sin talco."
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "ES",
+      "statement": "¿Qué es el 'piramidismo' en tortugas de tierra en cautividad?",
+      "options": ["Construir pirámides de arena", "Crecimiento anormal en forma de pirámide de las placas del caparazón causado por baja humedad crónica, deshidratación o dieta inadecuada", "Envejecimiento normal"],
+      "correctIndex": 1,
+      "educationalTip": "Ofrecer microclimas húmedos, baños tibios poco profundos regulares y hierbas silvestres ricas en fibra favorece un caparazón liso."
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "ES",
+      "statement": "¿Por qué es peligroso alimentar a reptiles y anfibios con insectos capturados en el jardín o el campo (como luciérnagas)?",
+      "options": ["Porque son demasiado rápidos", "Pueden contener pesticidas, parásitos o toxinas naturales: las luciérnagas son mortalmente tóxicas para dragones barbudos y lagartos", "Los reptiles tienen alergia al exterior"],
+      "correctIndex": 1,
+      "educationalTip": "Consigue siempre insectos alimento criados en cautividad de proveedores fiables."
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "ES",
+      "statement": "¿Cómo trepan los geckos crestados (Correlophus ciliatus) por cristales verticales lisos y ramas?",
+      "options": ["Con garras afiladas de águila", "Mediante estructuras microscópicas (setas) en sus dedos que generan adhesión molecular de van der Waals", "Segregando pegamento"],
+      "correctIndex": 1,
+      "educationalTip": "Los geckos crestados son arborícolas de Nueva Caledonia y necesitan terrarios altos con ramas, follaje y dieta completa para geckos."
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "ES",
+      "statement": "¿Por qué debe evitarse la arena cálcica suelta ('calci-sand') como sustrato para geckos leopardo y dragones barbudos?",
+      "options": ["Porque huele a menta", "Pueden lamerla o ingerirla accidentalmente al cazar insectos, provocando obstrucciones intestinales mortales", "Se derrite bajo las lámparas"],
+      "correctIndex": 1,
+      "educationalTip": "Usa sustratos seguros como baldosa de pizarra rugosa, papel absorbente o mezclas naturalistas bien estudiadas."
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "ES",
+      "statement": "¿Qué es la 'brumación' en los reptiles?",
+      "options": ["Mudar los dientes", "Un periodo de reposo invernal en reptiles de climas templados donde bajan el metabolismo, el ritmo cardíaco y el apetito por el frío", "Cambiar el dibujo de la piel"],
+      "correctIndex": 1,
+      "educationalTip": "Haz revisar siempre al reptil por un veterinario de exóticos antes de una brumación: un animal enfermo o con parásitos no debe brumar."
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "ES",
+      "statement": "¿Por qué NO deben darse roedores vivos a las serpientes cuando hay presas descongeladas disponibles?",
+      "options": ["Los roedores vivos tienen peor sabor", "Un ratón o rata asustado puede morder gravemente los ojos, el hocico o la columna de la serpiente", "Las serpientes solo comen carne cocida"],
+      "correctIndex": 1,
+      "educationalTip": "Descongela las presas en agua tibia y ofrécelas con pinzas largas para proteger tanto a la serpiente como tus dedos."
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "ES",
+      "statement": "¿Cuáles son los dos motivos principales por los que los camaleones necesitan terrarios de malla ventilada en lugar de peceras cerradas de cristal?",
+      "options": ["Odian ver su reflejo", "Son muy propensos a infecciones respiratorias en aire estancado y beben gotas de agua de las hojas en lugar de cuencos", "El cristal bloquea el cambio de color"],
+      "correctIndex": 1,
+      "educationalTip": "Los sistemas de lluvia automática o goteadores sobre plantas naturales seguras garantizan su hidratación."
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "ES",
+      "statement": "¿Por qué el caparazón de una tortuga se considera una parte viva de su esqueleto?",
+      "options": ["Es solo una mochila extraíble", "Está fusionado directamente con la columna vertebral y las costillas, con nervios y riego sanguíneo bajo las placas de queratina", "Está hecho de barro seco"],
+      "correctIndex": 1,
+      "educationalTip": "No taladres, pintes ni barnices nunca el caparazón de una tortuga: cualquier daño provoca dolor e infecciones graves."
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "ES",
+      "statement": "¿Qué significa que una pitón bola (Python regius) se enrolle formando una esfera compacta con la cabeza escondida dentro?",
+      "options": ["Que se prepara para atacar", "Es una postura defensiva tímida y no agresiva cuando se siente nerviosa o insegura", "Que hace ejercicio muscular"],
+      "correctIndex": 1,
+      "educationalTip": "Deja a la pitón tranquila dentro de un escondite ajustado para que recupere la sensación de seguridad."
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "ES",
+      "statement": "¿Por qué las tortugas acuáticas como las de orejas rojas necesitan acuarios muy grandes y filtración potente?",
+      "options": ["Generan muchos desechos en el agua y crecen bastante (20–30 cm), necesitando unos 38 litros de agua por cada 2,5 cm de caparazón", "Nadan a 100 km/h", "Respiran por branquias"],
+      "correctIndex": 0,
+      "educationalTip": "También necesitan una plataforma completamente seca bajo lámpara de calor y UVB para secar por completo su caparazón."
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "ES",
+      "statement": "¿Por qué debe esperarse 48 horas después de alimentar a una serpiente antes de manipularla?",
+      "options": ["Porque tienen sueño", "Manipular una serpiente con el estómago lleno puede provocar regurgitación por estrés, lo que daña su esófago", "Cambia el color de las escamas"],
+      "correctIndex": 1,
+      "educationalTip": "Deja que la serpiente digiera tranquila en su refugio cálido durante al menos dos días enteros después de comer."
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "ES",
+      "statement": "¿Qué es la 'estomatitis infecciosa' (mouth rot) en los reptiles?",
+      "options": ["Perder los dientes de leche", "Una infección bacteriana de las encías y la boca que causa inflamación, pus o rechazo de la comida, a menudo por estrés o frío", "Un cambio normal de color"],
+      "correctIndex": 1,
+      "educationalTip": "Mantén temperaturas e higiene correctas y acude al veterinario de exóticos si notas inflamación en la boca."
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "ES",
+      "statement": "¿Cómo funciona realmente el cambio rápido de color de un camaleón?",
+      "options": ["Copiando cualquier papel pintado", "Expandiendo o contrayendo células pigmentarias y nanocristales (iridóforos) de la piel según el estado de ánimo, temperatura, luz y comunicación", "Comiendo insectos de colores"],
+      "correctIndex": 1,
+      "educationalTip": "Los colores oscuros y apagados en un camaleón suelen indicar estrés, frío o enfermedad."
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "ES",
+      "statement": "¿Por qué muchos anfibios tienen dos etapas vitales diferenciadas (como renacuajo y rana)?",
+      "options": ["Porque se aburren del agua", "La metamorfosis permite pasar de una larva acuática con branquias a un adulto terrestre o semiacuático con pulmones y respiración cutánea", "Porque mudan los huesos"],
+      "correctIndex": 1,
+      "educationalTip": "Anfibio significa 'doble vida', reflejando su dependencia de hábitats acuáticos limpios y terrestres húmedos."
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "ES",
+      "statement": "¿Qué debes hacer si un gecko crestado desprende su cola?",
+      "options": ["Intentar pegársela de nuevo", "Mantener el terrario muy limpio (con papel absorbente) mientras cicatriza, sabiendo que los geckos crestados NO regeneran la cola", "Dejar de alimentarlo"],
+      "correctIndex": 1,
+      "educationalTip": "A diferencia de los geckos leopardo, los geckos crestados viven perfectamente sanos y ágiles sin regenerar la cola."
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "ES",
+      "statement": "¿Por qué todo dispositivo de calefacción de un terrario debe estar controlado por un termostato?",
+      "options": ["Para ahorrar pilas", "Las mantas y lámparas sin regular pueden sobrecalentarse en días cálidos y causar quemaduras graves o golpes de calor", "Para cambiar el color de la luz"],
+      "correctIndex": 1,
+      "educationalTip": "Usa termómetros e higrómetros digitales con sonda tanto en la zona cálida como en la fría."
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "ES",
+      "statement": "¿Cómo evoluciona la dieta de un dragón barbudo de cría a adulto?",
+      "options": ["100% grillos toda la vida", "Las crías comen sobre todo insectos (~70–80%) para crecer, mientras que los adultos pasan a comer sobre todo hojas verdes y verduras (~70–80%)", "Solo pan con leche"],
+      "correctIndex": 1,
+      "educationalTip": "Hojas seguras para dragones barbudos incluyen escarola, hojas de diente de león, canónigos, nabo y calabacín."
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "ES",
+      "statement": "¿Por qué los reptiles y anfibios capturados de la naturaleza son una mala opción en comparación con los criados en cautividad?",
+      "options": ["Los criados en cautividad son más dóciles", "Los animales silvestres sufren estrés extremo, portan muchos parásitos, se adaptan mal y se dañan los ecosistemas", "Los silvestres no comen nunca"],
+      "correctIndex": 1,
+      "educationalTip": "Elige siempre animales criados en cautividad de forma ética o adopta a través de protectoras de exóticos."
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "ES",
+      "statement": "¿Qué es la 'necrosis de la cola' (tail rot) en lagartos como dragones barbudos y geckos?",
+      "options": ["Una muda normal", "Oscurecimiento y resecamiento de la punta de la cola causado por restos de muda que cortan la circulación o por un mordisco", "Mover la cola contento"],
+      "correctIndex": 1,
+      "educationalTip": "Revisa siempre los dedos y la punta de la cola después de cada muda para comprobar que no quedan anillos de piel vieja."
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "ES",
+      "statement": "¿Por qué las serpientes del maíz (Pantherophis guttatus) son populares entre cuidadores principiantes responsables?",
+      "options": ["Porque son diminutas como lombrices", "Son colúbridos dóciles, resistentes, criados en cautividad, con necesidades térmicas sencillas y buen apetito", "Porque comen verduras"],
+      "correctIndex": 1,
+      "educationalTip": "Las serpientes del maíz son grandes escapistas: asegura siempre la tapa del terrario con cierres de seguridad."
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "ES",
+      "statement": "¿Cómo se tragan las ranas las presas grandes?",
+      "options": ["Masticando con muelas", "Retrayendo los globos oculares hacia el paladar para ayudar a empujar el alimento hacia la garganta", "Disolviendo la comida fuera del cuerpo"],
+      "correctIndex": 1,
+      "educationalTip": "¡Ver a una rana parpadear fuerte al tragar muestra esta curiosa adaptación anatómica!"
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "ES",
+      "statement": "¿Por qué la 'podredumbre del caparazón' (shell rot) es un riesgo para tortugas acuáticas y de ambientes húmedos?",
+      "options": ["Porque el caparazón se disuelve con la lluvia", "Se desarrollan infecciones bacterianas o fúngicas cuando no tienen una zona seca para secarse o viven sobre sustrato sucio y mojado", "Ocurre por comer zanahorias"],
+      "correctIndex": 1,
+      "educationalTip": "Una plataforma cálida completamente seca y agua limpia filtrada mantienen sano el caparazón."
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "ES",
+      "statement": "¿Por qué no debe ponerse NUNCA grava de acuario más pequeña que la cabeza de un ajolote en su tanque?",
+      "options": ["Porque tiñe el agua de verde", "Los ajolotes cazan por succión y tragan piedrecitas fácilmente, provocando obstrucciones intestinales mortales", "La grava les raya las branquias"],
+      "correctIndex": 1,
+      "educationalTip": "Usa fondo de cristal desnudo, cantos rodados grandes mayores que su cabeza o arena muy fina."
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "ES",
+      "statement": "¿Qué es el 'tercer ojo' (ojo parietal) situado en la parte superior de la cabeza de dragones barbudos, iguanas y muchos lagartos?",
+      "options": ["Un ojo de repuesto para leer", "Un órgano fotosensible que detecta sombras de depredadores aéreos y regula los ritmos circadianos y el asoleamiento", "Un cuerno para pelear"],
+      "correctIndex": 1,
+      "educationalTip": "Evita acercar la mano directamente desde arriba de un lagarto: hacer sombra sobre el ojo parietal activa el reflejo de huida."
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "ES",
+      "statement": "¿Por qué el aguacate, el ruibarbo y las luciérnagas NO deben darse NUNCA a dragones barbudos ni tortugas?",
+      "options": ["Porque son amargos", "Contienen toxinas potentes que pueden provocar insuficiencia cardíaca rápida o daño orgánico grave", "Provocan hiperactividad"],
+      "correctIndex": 1,
+      "educationalTip": "Ofrece solo hojas verdes seguras verificadas, calabazas e insectos criados en cautividad."
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "ES",
+      "statement": "¿Cómo se desplazan las serpientes sin tener patas?",
+      "options": ["Rodando solo de lado", "Utilizando escamas ventrales especializadas y ondas coordinadas de músculos potentes a lo largo de su columna flexible", "Saltando"],
+      "correctIndex": 1,
+      "educationalTip": "Proporciona ramas para trepar, refugios con textura y elementos de enriquecimiento para que ejerciten su musculatura."
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "ES",
+      "statement": "¿Por qué las ranas arborícolas de White (Litoria caerulea) son apreciadas por los aficionados a los anfibios?",
+      "options": ["Porque viven en los desiertos", "Son ranas nocturnas resistentes, tranquilas, con una expresión característica que parece una sonrisa", "No necesitan nunca agua"],
+      "correctIndex": 1,
+      "educationalTip": "Tienen tendencia a la obesidad si comen demasiado: alimenta a los adultos 2–3 veces por semana con insectos adecuados."
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "ES",
+      "statement": "¿Qué es el 'ciclo del nitrógeno' en el acuario de una tortuga acuática, rana o ajolote?",
+      "options": ["Bombear gas nitrógeno al agua", "Bacterias beneficiosas del filtro que transforman el amoníaco tóxico de los desechos en nitrato menos nocivo para mantener el agua segura", "Cambiar el color del tanque"],
+      "correctIndex": 1,
+      "educationalTip": "Analiza regularmente el amoníaco, los nitritos y los nitratos del agua y realiza cambios parciales semanales."
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "ES",
+      "statement": "¿Por qué dos machos de dragón barbudo, camaleón o gecko leopardo NO deben alojarse NUNCA juntos?",
+      "options": ["Porque comparten mal la comida", "Son estrictamente territoriales y pelean, causando mordeduras graves, pérdida de cola o estrés crónico", "Porque hacen demasiado ruido"],
+      "correctIndex": 1,
+      "educationalTip": "Casi todos los reptiles viven mucho mejor alojados de forma individual en su propio terrario."
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "ES",
+      "statement": "¿Qué es la 'impactación' en reptiles y anfibios?",
+      "options": ["Chocar contra el cristal", "Una obstrucción peligrosa del tracto digestivo causada por tragar sustrato suelto, presas demasiado grandes o deshidratación", "Mudar la piel"],
+      "correctIndex": 1,
+      "educationalTip": "Ofrece presas de una anchura no superior a la distancia entre los ojos del lagarto o de la rana."
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "ES",
+      "statement": "¿Por qué las tortugas de tierra necesitan un recinto exterior seguro (cuando hace buen tiempo) o un recinto interior muy amplio en lugar de un acuario pequeño de cristal?",
+      "options": ["Odian las paredes de cristal", "Los tanques de cristal tienen poca ventilación y son demasiado pequeños para herbívoros activos que caminan largas distancias cada día", "Las tortugas escalan el cristal"],
+      "correctIndex": 1,
+      "educationalTip": "Las 'mesas para tortugas' abiertas por arriba o los recintos exteriores con malla antidepredadores son mucho más adecuados."
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "ES",
+      "statement": "¿Cómo detectan las pitones bola, las boas y los crótalos a las presas de sangre caliente en la oscuridad absoluta?",
+      "options": ["Con orejas de radar", "Mediante fosetas termorreceptoras labiales o loreales en la cabeza que captan la radiación infrarroja", "Brillando en la oscuridad"],
+      "correctIndex": 1,
+      "educationalTip": "Entibiar ligeramente la presa descongelada ayuda a estas serpientes a apuntar con precisión a las pinzas."
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "ES",
+      "statement": "¿Qué indica que los ojos de un camaleón se vean hundidos dentro de la cabeza?",
+      "options": ["Que guiña un ojo", "Un signo clásico de deshidratación o enfermedad: ofrece gotas de agua de inmediato y consulta a un veterinario de exóticos", "Que duerme"],
+      "correctIndex": 1,
+      "educationalTip": "Un camaleón sano tiene los ojos llenos, prominentes y con movimiento independiente."
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "ES",
+      "statement": "¿Por qué los termómetros analógicos adhesivos redondos deben sustituirse por termómetros digitales con sonda o pistolas infrarrojas?",
+      "options": ["Los analógicos pesan demasiado", "Solo miden de forma imprecisa la temperatura del cristal, y el adhesivo puede herir al reptil si se despega", "Los digitales calientan el terrario"],
+      "correctIndex": 1,
+      "educationalTip": "No uses nunca cinta adhesiva dentro de un terrario de reptiles o anfibios."
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "ES",
+      "statement": "¿Qué es la 'retención de huevos' (distocia) en reptiles hembra?",
+      "options": ["Pegar los huevos entre sí", "Cuando una hembra grávida no puede expulsar los huevos (incluso sin fecundar) por falta de caja de puesta húmeda, falta de calcio o estrés", "Incubar los huevos como una gallina"],
+      "correctIndex": 1,
+      "educationalTip": "Las hembras de lagarto y serpiente pueden poner huevos infértiles sin macho: ofrece siempre un recipiente húmedo profundo para la puesta."
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "ES",
+      "statement": "¿Por qué son nocturnas las ranas de ojos rojos (Agalychnis callidryas)?",
+      "options": ["Odian las hojas verdes", "Dormir pegadas bajo las hojas de día oculta sus ojos rojos brillantes y los flancos azules de los depredadores diurnos", "Solo ven de noche"],
+      "correctIndex": 1,
+      "educationalTip": "Si se asustan de noche, abren de golpe sus ojos rojos y sus patas naranjas para desconcertar a los depredadores."
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "ES",
+      "statement": "¿Qué debe hacer un cuidador responsable si una tortuga acuática se hace demasiado grande para su acuario?",
+      "options": ["Liberarla en un estanque o río local", "Ampliar su hábitat o contactar con un centro de rescate autorizado; no liberes NUNCA mascotas en la naturaleza", "Ponerla en un cubo"],
+      "correctIndex": 1,
+      "educationalTip": "Las tortugas liberadas como la de Florida se convierten en especies invasoras que transmiten enfermedades y desplazan a la fauna autóctona."
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "ES",
+      "statement": "¿Cómo eliminan los reptiles los desechos de ácido úrico sin perder demasiada agua?",
+      "options": ["Sudándolos", "Excretan 'uratos' sólidos de color blanco tiza junto con las heces oscuras", "No producen desechos"],
+      "correctIndex": 1,
+      "educationalTip": "Unos uratos sanos son blancos y blandos; si son amarillos o muy duros pueden indicar deshidratación."
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "ES",
+      "statement": "¿Por qué los geckos crestados y gárgola tienen cola prensil?",
+      "options": ["Para cavar túneles profundos", "Para enrollarla alrededor de las ramas como una quinta extremidad y mantener el equilibrio en los árboles", "Para almacenar grasa como los geckos leopardo"],
+      "correctIndex": 1,
+      "educationalTip": "Coloca lianas horizontales y diagonales, corteza de alcornoque y follaje en terrarios de geckos arborícolas."
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "ES",
+      "statement": "¿Cuál es un signo habitual de 'infección respiratoria' en serpientes, tortugas y lagartos?",
+      "options": ["Estornudar una vez al año", "Silbidos al respirar, respirar con la boca abierta, burbujas en las narinas o levantar la cabeza hacia arriba, a menudo por temperaturas demasiado bajas", "Sacar la lengua"],
+      "correctIndex": 1,
+      "educationalTip": "Si oyes silbidos o ves burbujas nasales, revisa la temperatura del terrario y consulta rápidamente al veterinario de exóticos."
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "ES",
+      "statement": "¿Por qué los ajolotes tienen branquias externas plumosas a los lados de la cabeza?",
+      "options": ["Son antenas decorativas", "Absorben el oxígeno disuelto directamente del agua fría", "Captan ondas de radio"],
+      "correctIndex": 1,
+      "educationalTip": "Las branquias curvadas hacia delante o la punta de la cola doblada en un ajolote indican estrés o demasiada corriente del filtro."
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "ES",
+      "statement": "¿Por qué los terrarios de reptiles deben incluir al menos dos refugios idénticos: uno en la zona cálida y otro en la zona fresca?",
+      "options": ["Para que tenga habitación de invitados", "Para que el reptil no tenga que elegir nunca entre sentirse protegido y estar a la temperatura adecuada", "Para bloquear la luz UVB"],
+      "correctIndex": 1,
+      "educationalTip": "Los refugios ajustados donde el cuerpo toca las paredes hacen que serpientes y geckos se sientan muy seguros."
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "ES",
+      "statement": "¿Qué alimentación necesitan las tortugas de tierra herbívoras adultas (como la mediterránea o la rusa)?",
+      "options": ["Pienso de perro y plátanos", "Hierbas silvestres ricas en fibra (diente de león, llantén, trébol), hojas verdes oscuras y flores comestibles, con muy poca fruta y proteína", "Pan y queso"],
+      "correctIndex": 1,
+      "educationalTip": "Las dietas ricas en proteína o azúcares causan crecimiento anormal del caparazón y daño renal."
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "ES",
+      "statement": "¿Por qué las pitones bola a veces hacen 'huelgas de hambre' temporales durante semanas?",
+      "options": ["Porque odian a su cuidador", "Instintos estacionales, una muda cercana o pequeños cambios ambientales pueden pausar su metabolismo ectotermo lento", "Porque se han vuelto vegetarianas"],
+      "correctIndex": 1,
+      "educationalTip": "Revisa temperaturas, humedad y refugios, controla el peso y consulta al veterinario si pierde peso de forma apreciable."
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "ES",
+      "statement": "¿Cómo obtienen sus toxinas cutáneas las ranas flecha venenosas en la naturaleza, y son tóxicas las nacidas en cautividad?",
+      "options": ["Nacen mortales para siempre", "En la selva sintetizan toxinas a partir de insectos ricos en alcaloides; las criadas en cautividad con moscas de la fruta no son tóxicas", "Beben veneno"],
+      "correctIndex": 1,
+      "educationalTip": "Las ranas flecha criadas en cautividad son anfibios diurnos fascinantes para observar en vivarios plantados bioactivos."
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "ES",
+      "statement": "¿Qué es un 'vivario bioactivo' para reptiles y anfibios?",
+      "options": ["Una caja de plástico con pilas", "Un hábitat naturalista con plantas vivas, sustrato orgánico y un equipo de limpieza (colémbolos e isópodos) que recicla desechos", "Un tanque con música"],
+      "correctIndex": 1,
+      "educationalTip": "Los sistemas bioactivos mantienen la humedad estable y fomentan conductas naturales de exploración."
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "ES",
+      "statement": "¿Por qué deben evitarse las bombillas nocturnas de luz roja o azul para los reptiles?",
+      "options": ["Porque atraen mosquitos", "Los reptiles ven la luz de colores, lo que altera su ciclo natural de día y noche y su descanso", "Porque congelan el terrario"],
+      "correctIndex": 1,
+      "educationalTip": "Si hace falta calor nocturno, utiliza emisores sin luz como una lámpara cerámica (CHE) o proyector de calor profundo (DHP)."
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "ES",
+      "statement": "¿Para qué sirve un comedero cerámico con borde curvado hacia dentro para lagartos insectívoros?",
+      "options": ["Para hacer remolinos de agua", "Para evitar que se escapen los gusanos o cucarachas e impedir que el lagarto trague sustrato al cazar", "Para pesar al lagarto"],
+      "correctIndex": 1,
+      "educationalTip": "Los comederos antifuga mantienen la alimentación limpia, cómoda y segura."
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "ES",
+      "statement": "¿Por qué las serpientes no tienen párpados móviles?",
+      "options": ["Porque no duermen nunca", "Cada ojo está protegido por una escama transparente fusionada llamada 'espectáculo' que se muda junto con la piel", "Sus ojos son de cristal"],
+      "correctIndex": 1,
+      "educationalTip": "Tras cada muda de una serpiente, comprueba en la piel vieja que hayan salido las dos cápsulas oculares transparentes."
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "ES",
+      "statement": "¿Qué es la 'podredumbre de escamas' (dermatitis vesicular) en serpientes y lagartos?",
+      "options": ["Decoloración normal", "Una infección bacteriana de la piel causada por vivir sobre sustrato constantemente mojado y sucio", "Crecimiento de cuernos nuevos"],
+      "correctIndex": 1,
+      "educationalTip": "Mantén la superficie del sustrato seca (ofreciendo humedad dentro de un refugio húmedo específico) y limpia los excrementos pronto."
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "ES",
+      "statement": "¿En qué se diferencian las salamandras y tritones de los lagartos pese a tener una silueta parecida?",
+      "options": ["Las salamandras tienen pelo", "Las salamandras son anfibios con piel húmeda y permeable sin escamas ni garras, mientras que los lagartos son reptiles con escamas secas y garras", "Los lagartos solo viven en el mar"],
+      "correctIndex": 1,
+      "educationalTip": "No confundas nunca una salamandra con un lagarto: sus necesidades de humedad y temperatura son totalmente distintas."
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "ES",
+      "statement": "¿Por qué la temperatura superficial del 'punto de asoleamiento' se mide diferente de la temperatura ambiente del aire?",
+      "options": ["El aire pesa más que las piedras", "Las superficies bajo el foco absorben calor radiante y se calientan mucho más que el aire; una pistola infrarroja mide la temperatura exacta de la roca", "Los termómetros se rompen bajo la luz"],
+      "correctIndex": 1,
+      "educationalTip": "Una pistola termómetro infrarroja permite comprobar al instante la temperatura de la roca caliente, el agua y la zona fresca."
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "ES",
+      "statement": "¿Qué significa que un dragón barbudo abra la boca mientras toma el calor bajo el foco?",
+      "options": ["Que ruge como un dinosaurio", "Regula su temperatura corporal liberando exceso de calor, de forma similar al jadeo de un perro", "Que se ahoga"],
+      "correctIndex": 1,
+      "educationalTip": "Abrir la boca bajo el foco es termorregulación normal; hacerlo en la zona fría puede indicar sobrecalentamiento o problema respiratorio."
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "ES",
+      "statement": "¿Por qué los reptiles necesitan enriquecimiento ambiental (ramas, corteza de alcornoque, túneles, texturas variadas)?",
+      "options": ["Solo los mamíferos se aburren", "Explorar olores nuevos, estructuras para trepar y retos de búsqueda mantiene a los reptiles ágiles y mentalmente activos", "Para esconderlos de la vista"],
+      "correctIndex": 1,
+      "educationalTip": "Cambiar de sitio ramas seguras o añadir un tubo de alcornoque despierta la curiosidad natural de serpientes y lagartos."
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "ES",
+      "statement": "¿Qué debes hacer si una serpiente se enrolla alrededor de tu brazo durante la manipulación?",
+      "options": ["Tirar fuerte de ella por la cabeza", "Desenrollarla con calma empezando por la punta de la cola, y no poner nunca una constrictora grande alrededor del cuello", "Rociarla con agua fría"],
+      "correctIndex": 1,
+      "educationalTip": "Las serpientes se agarran al brazo simplemente para sentirse sujetas y no caer: sostén su cuerpo con ambas manos."
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "ES",
+      "statement": "¿Por qué los reptiles y anfibios son compromisos a largo plazo y no 'mascotas fáciles de bajo mantenimiento'?",
+      "options": ["Porque deben pasearse con correa cada día", "Viven entre 10 y más de 50 años y dependen totalmente de calefacción precisa, UVB, humedad y veterinario de exóticos", "Porque ladran de noche"],
+      "correctIndex": 1,
+      "educationalTip": "Preparar todo el hábitat con parámetros comprobados antes de adoptar garantiza décadas de bienestar."
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "ES",
+      "statement": "¿Qué papel tienen los 'colémbolos' y los 'isópodos' en un terrario bioactivo?",
+      "options": ["Son plagas tóxicas", "Son detritívoros beneficiosos que descomponen excrementos, mudas y hojas secas, manteniendo sano el sustrato", "Muerden a los reptiles"],
+      "correctIndex": 1,
+      "educationalTip": "Incluso en terrarios bioactivos hay que retirar manualmente los desechos grandes y renovar el agua cada día."
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "ES",
+      "statement": "¿Cómo absorben el agua las ranas y los sapos terrestres?",
+      "options": ["Porque no tienen boca", "No beben por la boca como los mamíferos: se sientan en agua poco profunda y la absorben por una zona vascularizada del vientre ('parche pélvico')", "Para enfriarse los pies"],
+      "correctIndex": 1,
+      "educationalTip": "Proporciona un plato poco profundo y fácil de salir con agua sin cloro para que puedan hidratarse."
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "ES",
+      "statement": "¿Qué es el 'stargazing' (mirar las estrellas) en serpientes y lagartos?",
+      "options": ["Disfrutar de la astronomía de noche", "Un síntoma neurológico grave en el que el animal retuerce la cabeza hacia arriba de forma anormal y requiere atención veterinaria inmediata", "Estirarse después de comer"],
+      "correctIndex": 1,
+      "educationalTip": "Haz siempre cuarentena a los reptiles nuevos en una sala separada durante 60–90 días."
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "ES",
+      "statement": "¿Por qué es tan importante hacer una cuarentena de 60–90 días a cualquier reptil o anfibio recién adoptado?",
+      "options": ["Para enseñarle su nombre", "Para evitar que ácaros ocultos, parásitos internos o enfermedades víricas se contagien a los demás animales de casa", "Para ahorrar calefacción"],
+      "correctIndex": 1,
+      "educationalTip": "Usa papel absorbente como sustrato durante la cuarentena para controlar fácilmente las deposiciones y detectar ácaros."
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "ES",
+      "statement": "¿Cómo respiran las tortugas acuáticas silvestres mientras bruman bajo el agua en invierno?",
+      "options": ["Por branquias como los tiburones", "Ralentizando mucho su metabolismo y absorbiendo oxígeno disuelto a través de los vasos sanguíneos de la garganta y la cloaca", "Aguantan la respiración 6 meses"],
+      "correctIndex": 1,
+      "educationalTip": "Las tortugas mantenidas en interior a temperatura cálida todo el año no necesitan brumar."
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "ES",
+      "statement": "¿Por qué debe tenerse en cuenta la malla metálica superior del terrario al colocar las lámparas UVB?",
+      "options": ["La malla refleja el calor hacia arriba", "La malla metálica fina puede bloquear entre un 30% y un 50% de la radiación UVB, exigiendo ajustar la distancia o usar tubos T5 HO", "Los reptiles roen el cristal"],
+      "correctIndex": 1,
+      "educationalTip": "Sigue las tablas de distancia de índice UV recomendadas para cada especie y tipo de tubo."
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "ES",
+      "statement": "¿Cuál es la mejor manera de ganarse la confianza de un lagarto tímido como un gecko leopardo o un dragón barbudo?",
+      "options": ["Perseguirlo por el terrario hasta que se canse", "Dejar la mano quieta con calma dentro del terrario, hablar suavemente y ofrecer insectos con pinzas a su ritmo", "Golpear el cristal"],
+      "correctIndex": 1,
+      "educationalTip": "Sesiones cortas, tranquilas y positivas construyen confianza de forma progresiva."
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "ES",
+      "statement": "¿En qué se diferencia la muda de piel de una serpiente de la de un lagarto?",
+      "options": ["Las serpientes suelen mudar toda la piel de una sola pieza entera del revés, mientras que los lagartos mudan a trozos", "Los lagartos no mudan nunca", "Las serpientes solo mudan la cola"],
+      "correctIndex": 0,
+      "educationalTip": "Una muda de serpiente entera de una pieza (incluyendo las escamas oculares y la punta de la cola) indica una hidratación óptima."
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "ES",
+      "statement": "¿Por qué los anfibios se consideran 'especies bioindicadoras' en todo el planeta?",
+      "options": ["Porque brillan cerca de la contaminación", "Su piel permeable y su ciclo de vida acuático-terrestre los hacen muy vulnerables a la contaminación y la pérdida de hábitat", "Porque migran por los océanos"],
+      "correctIndex": 1,
+      "educationalTip": "Proteger los humedales y adoptar animales criados en cautividad ayuda a conservar los anfibios silvestres."
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "ES",
+      "statement": "¿Qué NO debe hacerse NUNCA con el agua sobrante o el sustrato de un terrario o acuario de exóticos?",
+      "options": ["Verter el agua por el desagüe interior", "Verter agua, plantas, caracoles o sustrato en ríos o charcas naturales donde patógenos exóticos (como el hongo quitridio) pueden infectar anfibios autóctonos", "Compostar papel limpio"],
+      "correctIndex": 1,
+      "educationalTip": "La tenencia responsable también protege a la fauna silvestre local de enfermedades introducidas."
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "ES",
+      "statement": "¿Cómo se limpian los ojos los geckos que carecen de párpados móviles (como el gecko crestado o el gecko diurno)?",
+      "options": ["Lloran constantemente", "Se limpian la escama transparente del ojo lamiéndola con su lengua larga y flexible", "Se frotan los ojos en la arena"],
+      "correctIndex": 1,
+      "educationalTip": "¡Ver a un gecko crestado limpiándose el ojo con la lengua es una de las escenas más curiosas de la naturaleza!"
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "ES",
+      "statement": "¿Por qué a menudo hace falta un ventilador de acuario o enfriador (chiller) para los ajolotes en climas cálidos?",
+      "options": ["A los ajolotes les encantan los cubitos de hielo", "Las temperaturas del agua por encima de 20–21 °C provocan estrés grave, bajada de defensas e infecciones por hongos", "El agua caliente los convierte en ranas"],
+      "correctIndex": 1,
+      "educationalTip": "Mantén el acuario del ajolote lejos de radiadores y ventanas soleadas."
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "ES",
+      "statement": "¿Qué es la 'ratio calcio-fósforo' en la nutrición de los reptiles?",
+      "options": ["El peso del plato de comida", "Los reptiles necesitan aproximadamente el doble de calcio que de fósforo (ratio 2:1) para que el calcio se absorba correctamente en los huesos", "El número de insectos por semana"],
+      "correctIndex": 1,
+      "educationalTip": "La mayoría de insectos alimento tienen mucho fósforo, por eso hay que espolvorearlos con calcio puro."
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "ES",
+      "statement": "¿Por qué las tortugas de tierra necesitan un hueso de sepia o bloque de calcio en su recinto?",
+      "options": ["Para afilarse las garras", "Roer el hueso de sepia aporta calcio extra y ayuda a desgastar de forma natural su pico de queratina", "Para flotar encima"],
+      "correctIndex": 1,
+      "educationalTip": "Servir la comida sobre una baldosa plana de pizarra también ayuda a mantener el pico y las uñas bien limados."
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "ES",
+      "statement": "¿Cómo actúa la 'constricción' de una pitón bola o de una serpiente del maíz sobre la presa?",
+      "options": ["Tritura todos los huesos en polvo", "Enrolla sus anillos firmemente alrededor de la presa para detener la circulación sanguínea", "Inyecta veneno"],
+      "correctIndex": 1,
+      "educationalTip": "Ni la pitón bola ni la serpiente del maíz son venenosas: son constrictoras inofensivas."
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "ES",
+      "statement": "¿Por qué muchos anfibios cantan o croan principalmente de noche o después de llover?",
+      "options": ["Porque tienen miedo del sol", "La alta humedad evita que su piel húmeda se seque mientras los machos llaman a las hembras y marcan territorio", "La lluvia les duele en los oídos"],
+      "correctIndex": 1,
+      "educationalTip": "Solo los machos de rana tienen sacos vocales para emitir cantos potentes."
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "ES",
+      "statement": "¿Qué debe hacerse si a un reptil le queda piel de muda pegada en los dedos?",
+      "options": ["Frotarlo con jabón y cepillo", "Un baño de 15 minutos en agua tibia poco profunda y retirar suavemente la piel ablandada con un bastoncillo húmedo, sin tirar nunca en seco", "Arrancar la piel seca con pinzas"],
+      "correctIndex": 1,
+      "educationalTip": "Tirar de la piel seca por la fuerza puede arrancar las escamas nuevas de debajo y hacer heridas."
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "ES",
+      "statement": "¿Por qué conviene localizar un veterinario de exóticos especializado en reptiles y anfibios ANTES de adoptar?",
+      "options": ["Para comprar pienso", "Las clínicas convencionales de perros y gatos a menudo carecen de equipamiento y formación específica para reptiles y anfibios", "Para sacar licencia de perro"],
+      "correctIndex": 1,
+      "educationalTip": "Una revisión anual y análisis coprológico de parásitos mantienen sano a tu reptil o anfibio."
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "ES",
+      "statement": "¿Cómo beben agua las serpientes en su terrario?",
+      "options": ["Lamiendo con su lengua bífida como un perro", "Sumergiendo ligeramente el hocico y aspirando el agua por succión muscular de la garganta", "A través de las escamas"],
+      "correctIndex": 1,
+      "educationalTip": "Coloca un cuenco de agua estable lo bastante ancho para que la serpiente pueda remojar su cuerpo si lo desea."
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "ES",
+      "statement": "¿Qué es la 'hipervitaminosis A' en reptiles y anfibios?",
+      "options": ["Comer demasiadas zanahorias", "Toxicidad causada por un exceso de suplementos sintéticos de vitamina A, que provoca descamación de la piel y daño orgánico", "Falta de luz UVB"],
+      "correctIndex": 1,
+      "educationalTip": "Administra multivitamínicos con moderación (habitualmente una vez por semana o cada quince días) junto con el calcio."
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "ES",
+      "statement": "¿Por qué los geckos crestados son buenos compañeros para cuidadores que prefieren alimentar con pocos insectos?",
+      "options": ["Comen pienso seco de perro", "En la naturaleza comen fruta madura, néctar e insectos, y las papillas completas formuladas para geckos cubren su nutrición base", "Viven del aire"],
+      "correctIndex": 1,
+      "educationalTip": "Ofrecer ocasionalmente insectos espolvoreados con calcio complementa su dieta y los estimula a cazar."
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "ES",
+      "statement": "¿Cuál es el factor más importante para mantener sano a cualquier reptil o anfibio?",
+      "options": ["Decoraciones caras de cristal", "Replicar fielmente su microclima natural: temperaturas exactas, UVB, humedad, agua limpia y nutrición específica", "Manipularlo cada hora"],
+      "correctIndex": 1,
+      "educationalTip": "¡Cuando reproduces con precisión su hábitat natural, los reptiles y anfibios prosperan durante décadas!"
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "ES",
+      "statement": "¿Por qué los camaleones tienen ojos que se mueven de forma independiente en dos direcciones distintas a la vez?",
+      "options": ["Porque tienen los ojos sueltos", "Para vigilar 360 grados buscando depredadores y presas simultáneamente, y luego enfocar ambos ojos al frente antes de lanzar la lengua", "Para dormir con un ojo abierto"],
+      "correctIndex": 1,
+      "educationalTip": "¡La lengua balística de un camaleón puede proyectarse más del doble de la longitud de su cuerpo en una fracción de segundo!"
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "ES",
+      "statement": "¿Qué debes revisar primero si un reptil deja de comer repentinamente?",
+      "options": ["Si ponen su programa favorito en la tele", "Las temperaturas del terrario (zona cálida y fresca), la humedad, si está a punto de mudar y posibles fuentes de estrés", "Si necesita un jersey"],
+      "correctIndex": 1,
+      "educationalTip": "Como los reptiles dependen del calor para digerir, una bajada de unos pocos grados puede detener su apetito."
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "ES",
+      "statement": "¿Por qué los reptiles y anfibios deben entenderse como 'compañeros de observación' más que mascotas para abrazar?",
+      "options": ["Porque no son inteligentes", "No buscan afecto social como los mamíferos, de modo que respetar la tranquilidad de su hábitat los mantiene más sanos", "Porque odian a los humanos"],
+      "correctIndex": 1,
+      "educationalTip": "¡Disfrutar observando sus fascinantes conductas naturales es la esencia de cuidar reptiles y anfibios con responsabilidad!"
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "ES",
+      "statement": "¿Qué ocurre si un ajolote sufre una pequeña lesión en un filamento branquial, un dedo o la punta de la cola?",
+      "options": ["No se cura nunca", "Posee una capacidad regenerativa extraordinaria y puede regenerar extremidades, branquias e incluso partes de órganos en agua fría y limpia", "Se convierte en salamandra"],
+      "correctIndex": 1,
+      "educationalTip": "Pese a su asombrosa regeneración, prevenir lesiones con decoración lisa y compañeros tranquilos es fundamental."
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "ES",
+      "statement": "¿Por qué deben adoptarse o adquirirse siempre reptiles y anfibios criados en cautividad de criadores éticos o protectoras?",
+      "options": ["Porque cuestan más", "Protege los ecosistemas silvestres del expolio y garantiza animales más sanos, sin parásitos y adaptados al cuidado humano", "No necesitan lámparas de calor"],
+      "correctIndex": 1,
+      "educationalTip": "¡Las protectoras de exóticos acogen dragones barbudos, geckos leopardo, serpientes del maíz y tortugas que buscan hogares responsables!"
+    }
+  ]
+}

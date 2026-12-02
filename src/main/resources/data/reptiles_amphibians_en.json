@@ -1,0 +1,804 @@
+{
+  "questions": [
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "EN",
+      "statement": "What does it mean that reptiles and amphibians are 'ectothermic' (cold-blooded)?",
+      "options": ["Their blood is always freezing cold", "They rely on external heat sources and temperature gradients in their environment to regulate body temperature", "They do not have a heart"],
+      "correctIndex": 1,
+      "educationalTip": "Always provide a thermal gradient (a warm basking zone and a cooler retreat) so your reptile can thermoregulate."
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "EN",
+      "statement": "Why do diurnal reptiles such as bearded dragons and tortoises require specialized UVB lighting?",
+      "options": ["To make their scales glow", "UVB rays enable them to synthesize Vitamin D3, which is essential to absorb calcium and prevent Metabolic Bone Disease", "To keep water from evaporating"],
+      "correctIndex": 1,
+      "educationalTip": "Replace linear UVB bulbs every 6–12 months according to manufacturer guidelines, even if they still emit visible light."
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "EN",
+      "statement": "Why must tap water be treated with a reptile/amphibian water conditioner before using it for frogs, salamanders, or axolotls?",
+      "options": ["Tap water has no oxygen", "Chlorine and chloramines in tap water are rapidly absorbed through amphibians' permeable skin and are toxic", "Amphibians only drink distilled water"],
+      "correctIndex": 1,
+      "educationalTip": "Amphibians breathe and absorb water directly through their skin—never use untreated tap water or soaps near them."
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "EN",
+      "statement": "What is 'Metabolic Bone Disease' (MBD) in captive reptiles?",
+      "options": ["A contagious skin fungus", "A painful weakening and deformity of bones caused by lack of UVB light, Vitamin D3, or dietary calcium", "Normal shell growth in tortoises"],
+      "correctIndex": 1,
+      "educationalTip": "Dusting feeder insects with calcium powder and providing proper UVB lighting prevents MBD."
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "EN",
+      "statement": "Why are 'heat rocks' (electric plug-in hot stones) strongly discouraged by reptile veterinarians?",
+      "options": ["Reptiles are afraid of rocks", "They heat unevenly and lack reliable thermostats, frequently causing severe thermal burns on a reptile's belly", "They use too much electricity"],
+      "correctIndex": 1,
+      "educationalTip": "Use overhead basking lamps or under-tank heat mats connected to a reliable dimming/pulse thermostat instead."
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "EN",
+      "statement": "What is 'ecdysis' in snakes, lizards, and amphibians?",
+      "options": ["Hibernating underground", "The natural shedding of the outer layer of skin as the animal grows", "Laying eggs"],
+      "correctIndex": 1,
+      "educationalTip": "Providing a humid hide box with damp sphagnum moss helps reptiles shed cleanly without stuck skin on toes or tail tips."
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "EN",
+      "statement": "What is unique about the Mexican axolotl (Ambystoma mexicanum) compared to most other salamanders?",
+      "options": ["It lives in dry deserts", "It exhibits neoteny—retaining its feathery external gills and aquatic lifestyle into adulthood instead of metamorphosing onto land", "It has scales like a snake"],
+      "correctIndex": 1,
+      "educationalTip": "Axolotls require cool, clean, dechlorinated water (16–18 °C / 60–64 °F) and fine sand or bare-bottom tanks so they don't swallow gravel."
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "EN",
+      "statement": "Why should you NEVER grab a gecko or lizard by its tail?",
+      "options": ["Their tails are venomous", "Many lizards perform 'caudal autotomy'—detaching their tail as a defense mechanism against predators", "It makes them change color permanently"],
+      "correctIndex": 1,
+      "educationalTip": "Always scoop lizards gently from underneath their body rather than grabbing from above."
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "EN",
+      "statement": "How does a snake's 'forked tongue' help it navigate and hunt?",
+      "options": ["By tasting sweetness", "By collecting airborne scent particles and delivering them to the Jacobson's (vomeronasal) organ in the roof of its mouth for directional smell", "By stinging prey"],
+      "correctIndex": 1,
+      "educationalTip": "Rapid tongue-flicking means a snake is actively exploring and gathering scent information from its surroundings."
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "EN",
+      "statement": "Why do snakes' eyes turn milky blue or cloudy for several days before shedding?",
+      "options": ["They are going permanently blind", "Fluid builds up beneath the old eye scale ('spectacle' or brille) to loosen it before shedding", "They have a cataract"],
+      "correctIndex": 1,
+      "educationalTip": "Avoid handling snakes while they are 'in blue'—their vision is reduced and they feel vulnerable."
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "EN",
+      "statement": "What does a bearded dragon mean when it rapidly waves one front arm in a slow circle?",
+      "options": ["It is swimming in the air", "Peaceful submission or acknowledgment ('arm waving') to show it means no harm", "It is hungry for fruit"],
+      "correctIndex": 1,
+      "educationalTip": "In contrast, fast head-bobbing and a puffed-out black beard signal dominance, territoriality, or stress."
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "EN",
+      "statement": "Why should glass window light NEVER be relied upon as a reptile's UVB source?",
+      "options": ["Sunlight makes tanks too bright", "Standard window glass filters out virtually 100% of UVB rays while still trapping dangerous heat", "Glass turns UVB into X-rays"],
+      "correctIndex": 1,
+      "educationalTip": "Never place a glass terrarium in direct window sunlight, as it acts like a greenhouse and can fatally overheat your pet."
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "EN",
+      "statement": "What is the basic difference between a tortoise and an aquatic turtle?",
+      "options": ["Tortoises are land-dwelling herbivores with sturdy elephant-like feet, while aquatic turtles have webbed feet/flippers and spend most of their time in water", "Tortoises have no shells", "Aquatic turtles breathe fire"],
+      "correctIndex": 0,
+      "educationalTip": "Never put a land tortoise into deep water—unlike aquatic turtles, tortoises cannot swim and can drown."
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "EN",
+      "statement": "How long can many Mediterranean tortoises (such as Hermann's or Greek tortoises) live in captivity?",
+      "options": ["5 to 8 years", "50 to 80+ years", "10 to 12 years"],
+      "correctIndex": 1,
+      "educationalTip": "Tortoises often outlive their first caretakers—responsible owners plan long-term stewardship for decades."
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "EN",
+      "statement": "What is 'gut-loading' feeder insects (such as crickets, dubia roaches, and mealworms)?",
+      "options": ["Freezing insects solid", "Feeding nutrient-rich vegetables and calcium-fortified diets to feeder insects 24 hours before offering them to your reptile or amphibian", "Painting insects bright colors"],
+      "correctIndex": 1,
+      "educationalTip": "Healthy, gut-loaded insects pass vital vitamins and minerals directly on to insectivorous pets."
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "EN",
+      "statement": "Why are leopard geckos unique among most gecko species?",
+      "options": ["They have movable eyelids (so they can blink and close their eyes to sleep) and lack sticky toe pads for climbing glass", "They live underwater", "They fly between trees"],
+      "correctIndex": 0,
+      "educationalTip": "Leopard geckos are terrestrial, crepuscular lizards that store fat reserves in their thick tails."
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "EN",
+      "statement": "Why should hands ALWAYS be washed before and after handling amphibians like frogs or salamanders?",
+      "options": ["To warm up your hands", "Oils, lotions, and soaps on human skin harm amphibians' porous skin, and reptiles/amphibians can carry Salmonella bacteria", "To make them slippery"],
+      "correctIndex": 1,
+      "educationalTip": "Handle amphibians minimally and only with clean, dechlorinated-water-wet hands or powder-free nitrile gloves."
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "EN",
+      "statement": "What is 'pyramiding' in captive tortoises?",
+      "options": ["Building sand pyramids", "Abnormal bumpy, pyramid-shaped growth of shell scutes caused by chronic low humidity, dehydration, or improper diet during growth", "Normal aging"],
+      "correctIndex": 1,
+      "educationalTip": "Providing humid microclimates, regular shallow warm soaks, and high-fiber weeds/greens promotes smooth shell development."
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "EN",
+      "statement": "Why is it unsafe to feed wild-caught insects (such as fireflies or garden bugs) to pet reptiles and amphibians?",
+      "options": ["Wild insects are too fast", "Wild bugs may carry pesticides, parasites, or natural toxins—fireflies (lightning bugs) are fatally toxic to bearded dragons and lizards", "Captive reptiles are allergic to outdoors"],
+      "correctIndex": 1,
+      "educationalTip": "Always source feeder insects from reputable captive-bred suppliers."
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "EN",
+      "statement": "How do crested geckos (Correlophus ciliatus) climb smooth vertical glass and branches?",
+      "options": ["With sharp eagle talons", "Using microscopic hair-like structures (setae) on their toe pads that create molecular van der Waals adhesion", "By secreting sticky glue"],
+      "correctIndex": 1,
+      "educationalTip": "Crested geckos are arboreal lizards from New Caledonia that thrive in tall enclosures with branches, foliage, and complete gecko diet."
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "EN",
+      "statement": "Why should loose calcium sand ('calci-sand') be avoided as a substrate for leopard geckos and bearded dragons?",
+      "options": ["It smells like mint", "Reptiles may intentionally lick or accidentally ingest it while hunting, leading to fatal intestinal impaction", "It melts under heat lamps"],
+      "correctIndex": 1,
+      "educationalTip": "Use safe solid substrates like textured slate tile, paper towels, or carefully researched naturalistic topsoil/play-sand mixes."
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "EN",
+      "statement": "What is 'brumation' in reptiles?",
+      "options": ["Shedding teeth", "A seasonal winter dormancy in temperate reptiles where metabolism, heart rate, and appetite slow down in response to cooler temperatures", "Changing skin patterns"],
+      "correctIndex": 1,
+      "educationalTip": "Always have a reptile checked by an exotic vet for parasites before allowing brumation, as sick reptiles should not brumate."
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "EN",
+      "statement": "Why should snakes NEVER be fed live rodents when frozen-thawed prey is available?",
+      "options": ["Live rodents taste worse", "A frightened live mouse or rat can severely bite and injure a snake's eyes, face, or spine", "Snakes only eat cooked meat"],
+      "correctIndex": 1,
+      "educationalTip": "Thaw frozen rodents safely in warm water and offer them with long feeding tongs to protect both your snake and your fingers."
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "EN",
+      "statement": "What are the two main reasons why chameleons require screen or hybrid ventilated enclosures rather than sealed glass tanks?",
+      "options": ["They hate seeing their reflection", "Chameleons are prone to respiratory infections in stagnant air and prefer drinking water droplets off leaves rather than from bowls", "Glass blocks their color changes"],
+      "correctIndex": 1,
+      "educationalTip": "Automated misting systems or dripper bottles provide hydration on live safe plants for chameleons."
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "EN",
+      "statement": "Why is a turtle or tortoise's shell considered a living part of its skeleton?",
+      "options": ["It is just a removable backpack", "The shell is fused directly to the spine and ribs, containing nerves and blood supply beneath keratin scutes", "It is made of dried mud"],
+      "correctIndex": 1,
+      "educationalTip": "Never drill, paint, or coat a turtle's shell—damage to the shell causes pain and serious infection."
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "EN",
+      "statement": "What does it mean when a ball python curls tightly into a compact sphere with its head tucked inside?",
+      "options": ["It is preparing to strike", "It is a shy, non-aggressive defense posture used when feeling nervous or overwhelmed", "It is exercising its muscles"],
+      "correctIndex": 1,
+      "educationalTip": "Give a balled-up python quiet space inside a snug hide box so it feels secure."
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "EN",
+      "statement": "Why do aquatic turtles such as red-eared sliders require very large aquariums and heavy-duty filtration?",
+      "options": ["They produce significant waste in water and grow large (20–30 cm), needing at least 10 gallons (38 L) of water per inch of shell length", "They swim at 100 km/h", "They breathe through gills"],
+      "correctIndex": 0,
+      "educationalTip": "Aquatic turtles also need a completely dry basking dock under both heat and UVB lamps so their shells can dry thoroughly."
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "EN",
+      "statement": "Why should you wait 48 hours after feeding a snake before handling it?",
+      "options": ["Snakes are sleepy after eating", "Handling a snake with a full stomach can cause stress-induced regurgitation, which damages its esophagus", "It changes the snake's scale color"],
+      "correctIndex": 1,
+      "educationalTip": "Let snakes digest undisturbed in their warm hide for at least two full days after a meal."
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "EN",
+      "statement": "What is 'mouth rot' (infectious stomatitis) in reptiles?",
+      "options": ["Losing baby teeth", "A bacterial infection of the gums and oral lining causing swelling, pus, or refusal to eat, often linked to stress or improper temperatures", "A normal color change inside the mouth"],
+      "correctIndex": 1,
+      "educationalTip": "Maintain proper enclosure temperatures and hygiene, and consult an exotic vet promptly if you notice mouth swelling."
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "EN",
+      "statement": "How does a chameleon's rapid color change actually work?",
+      "options": ["By matching every wallpaper pattern", "By expanding or contracting specialized pigment cells and nanocrystals (iridophores) in its skin in response to mood, temperature, light, and communication", "By eating colored insects"],
+      "correctIndex": 1,
+      "educationalTip": "Dark, dull colors in a chameleon often signal stress, cold, or illness, whereas bright colors show comfort or alertness."
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "EN",
+      "statement": "Why do amphibians need two distinct life stages in many species (such as tadpole to frog)?",
+      "options": ["They get bored of water", "Metamorphosis allows aquatic gill-breathing larvae to transform into lung-and-skin-breathing terrestrial or semi-aquatic adults", "They shed their bones"],
+      "correctIndex": 1,
+      "educationalTip": "Amphibian means 'double life'—reflecting their close dependence on clean aquatic and moist terrestrial habitats."
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "EN",
+      "statement": "What should you do if a crested gecko drops its tail?",
+      "options": ["Try to glue it back on", "Keep the enclosure extra clean (paper towel substrate) while the healed tail base closes cleanly—note that crested geckos do NOT regrow dropped tails", "Panic and stop feeding it"],
+      "correctIndex": 1,
+      "educationalTip": "Unlike leopard geckos, crested geckos live healthy, active lives as 'frog-butts' without regrowing their tails."
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "EN",
+      "statement": "Why must every heating device in a reptile terrarium be regulated by a thermostat?",
+      "options": ["To save battery power", "Unregulated heat mats and lamps can overheat dangerously during warm weather, causing severe burns or heatstroke", "To change light colors"],
+      "correctIndex": 1,
+      "educationalTip": "Use a digital probe thermometer and hygrometer on both the warm and cool sides to monitor conditions accurately."
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "EN",
+      "statement": "What does a bearded dragon's diet look like as it grows from a juvenile to an adult?",
+      "options": ["100% crickets for life", "Juveniles eat mostly insects (~70–80%) for growth, while adults shift to mostly leafy greens and vegetables (~70–80%) with fewer insects", "Only bread and milk"],
+      "correctIndex": 1,
+      "educationalTip": "Safe staple greens for bearded dragons include collard greens, dandelion greens, mustard greens, and squash."
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "EN",
+      "statement": "Why are wild-caught reptiles and amphibians poor choices compared to captive-bred animals?",
+      "options": ["Captive-bred animals are gentler", "Wild-caught pets suffer high transport stress, carry heavy parasite loads, adapt poorly to captivity, and harm wild ecosystems", "Wild reptiles never eat"],
+      "correctIndex": 1,
+      "educationalTip": "Always choose captive-bred reptiles/amphibians or adopt from reputable reptile rescues."
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "EN",
+      "statement": "What is 'tail rot' in lizards such as bearded dragons and geckos?",
+      "options": ["Normal shedding", "Necrosis (darkening and shriveling) of the tail tip caused by retained shed constricting blood flow or a bite injury", "A tail wag"],
+      "correctIndex": 1,
+      "educationalTip": "Always check toes and tail tips after every shed to ensure no tight bands of old skin remain."
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "EN",
+      "statement": "Why do corn snakes make popular beginner snakes for responsible caretakers?",
+      "options": ["They stay tiny like earthworms", "They are docile, hardy, captive-bred colubrids with straightforward temperature needs and reliable appetites", "They eat vegetables"],
+      "correctIndex": 1,
+      "educationalTip": "Corn snakes are skilled escape artists—always use secure locking clips on terrarium lids."
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "EN",
+      "statement": "How do frogs swallow large insects or prey?",
+      "options": ["By chewing with molar teeth", "By pulling their eyeballs down into the roof of their mouth to help push food down their throat", "By dissolving food outside their body"],
+      "correctIndex": 1,
+      "educationalTip": "Watching a frog blink hard while swallowing shows its unique anatomy in action!"
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "EN",
+      "statement": "Why is 'shell rot' a risk for aquatic turtles and high-humidity tortoises?",
+      "options": ["Shells dissolve in rain", "Bacterial or fungal infections develop on the shell when turtles lack a dry basking area or live on filthy wet substrate", "It happens from eating carrots"],
+      "correctIndex": 1,
+      "educationalTip": "A warm, completely dry basking platform and clean filtered water keep turtle shells healthy."
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "EN",
+      "statement": "Why should aquarium gravel smaller than an axolotl's head NEVER be used in an axolotl tank?",
+      "options": ["Gravel turns water green", "Axolotls hunt by suction feeding and easily swallow small stones, causing fatal intestinal blockages", "Gravel scratches their gills"],
+      "correctIndex": 1,
+      "educationalTip": "Use bare glass, large smooth river rocks bigger than the axolotl's head, or ultra-fine sand."
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "EN",
+      "statement": "What is the 'third eye' (parietal eye) found on the top of the head of bearded dragons, iguanas, and many lizards?",
+      "options": ["A spare eye for reading", "A light-sensitive organ that detects shadows from overhead predators and helps regulate circadian rhythms and basking", "A horn for fighting"],
+      "correctIndex": 1,
+      "educationalTip": "Avoid reaching straight down from directly above a lizard—shadowing its parietal eye triggers a predator reflex."
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "EN",
+      "statement": "Why should avocado, rhubarb, and fireflies NEVER be fed to bearded dragons or tortoises?",
+      "options": ["They taste bitter", "They contain potent toxins that can cause rapid heart failure or organ damage in reptiles", "They cause hyperactivity"],
+      "correctIndex": 1,
+      "educationalTip": "Stick to verified reptile-safe greens, squashes, and captive-bred insects."
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "EN",
+      "statement": "How do snakes move without legs?",
+      "options": ["By rolling sideways only", "Using specialized belly scales (scutes) and coordinated waves of strong muscles along their flexible spine", "By hopping"],
+      "correctIndex": 1,
+      "educationalTip": "Provide climbing branches, textured hides, and enrichment items so snakes can exercise their muscles."
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "EN",
+      "statement": "Why are White's tree frogs (Australian green tree frogs) popular among amphibian enthusiasts?",
+      "options": ["They live in deserts", "They are hardy, docile, nocturnal tree frogs with a characteristic 'smiling' expression and tolerant care needs", "They never need water"],
+      "correctIndex": 1,
+      "educationalTip": "White's tree frogs are prone to obesity if overfed—feed appropriately sized gut-loaded insects 2–3 times a week for adults."
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "EN",
+      "statement": "What is the 'nitrogen cycle' in an aquatic turtle, frog, or axolotl tank?",
+      "options": ["Pumping nitrogen gas into water", "Beneficial filter bacteria converting toxic ammonia from waste into less harmful nitrate so water stays safe", "Changing tank colors"],
+      "correctIndex": 1,
+      "educationalTip": "Test aquarium water regularly for ammonia, nitrite, and nitrate, and perform partial weekly water changes."
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "EN",
+      "statement": "Why should two male bearded dragons, chameleons, or leopard geckos NEVER be housed together?",
+      "options": ["They share food unevenly", "They are strictly territorial and will fight, causing severe bite wounds, tail loss, or chronic stress", "They make too much noise"],
+      "correctIndex": 1,
+      "educationalTip": "Almost all reptiles thrive best when housed individually in their own dedicated enclosure."
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "EN",
+      "statement": "What is 'impaction' in reptiles and amphibians?",
+      "options": ["Running into glass", "A dangerous blockage of the digestive tract caused by swallowing loose substrate, oversized prey, or dehydration", "Shedding skin"],
+      "correctIndex": 1,
+      "educationalTip": "Feed prey items no wider than the space between your lizard's or frog's eyes."
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "EN",
+      "statement": "Why do tortoises need an outdoor secure pen (when weather permits) or a very large indoor enclosure rather than a small glass aquarium?",
+      "options": ["Tortoises hate glass walls", "Glass tanks have poor airflow and are far too small for active roaming herbivores that walk long distances daily", "Tortoises climb glass"],
+      "correctIndex": 1,
+      "educationalTip": "Open-topped 'tortoise tables' or spacious outdoor pens with predator-proof mesh lids suit tortoises much better."
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "EN",
+      "statement": "How do pit vipers, ball pythons, and boas detect warm-blooded prey in complete darkness?",
+      "options": ["With radar ears", "Using heat-sensing labial or loreal pits along their face that detect infrared thermal radiation", "By glowing in the dark"],
+      "correctIndex": 1,
+      "educationalTip": "Warming thawed prey slightly before offering helps heat-sensing snakes strike accurately at feeding tongs."
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "EN",
+      "statement": "What does it mean when a chameleon's eyes appear sunken into its head?",
+      "options": ["It is winking", "A classic sign of dehydration or illness—offer water droplets immediately and consult an exotic vet", "It is sleeping"],
+      "correctIndex": 1,
+      "educationalTip": "Healthy chameleons have full, independently rotating turret-like eyes."
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "EN",
+      "statement": "Why should analog stick-on dial thermometers be replaced with digital probe thermometers or infrared temp guns?",
+      "options": ["Dial thermometers are too heavy", "Stick-on dials only measure the glass wall temperature inaccurately, and adhesive tape can injure reptiles if it falls off", "Digital thermometers warm the tank"],
+      "correctIndex": 1,
+      "educationalTip": "Never use tape or sticky adhesives inside a reptile or amphibian enclosure."
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "EN",
+      "statement": "What is 'egg binding' (dystocia) in female reptiles?",
+      "options": ["Gluing eggs together", "When a gravid female is unable to pass her eggs (even unfertilized slugs) due to lack of a moist laying box, low calcium, or stress", "Sitting on eggs like a hen"],
+      "correctIndex": 1,
+      "educationalTip": "Female lizards and snakes can lay infertile eggs without a male—always provide a deep moist lay box if your female is gravid."
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "EN",
+      "statement": "Why are red-eyed tree frogs nocturnal?",
+      "options": ["They hate green leaves", "Sleeping tucked tightly onto the underside of leaves by day hides their bright red eyes and blue flanks from daytime predators", "They only see at night"],
+      "correctIndex": 1,
+      "educationalTip": "When startled at night, flashing their bright red eyes and orange feet startles predators ('startle coloration')."
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "EN",
+      "statement": "What should a responsible caretaker do if a pet aquatic turtle outgrows its tank?",
+      "options": ["Release it into a local pond or river", "Upgrade its habitat or contact a licensed reptile rescue—NEVER release captive pets into the wild", "Keep it in a bucket"],
+      "correctIndex": 1,
+      "educationalTip": "Released pet turtles like red-eared sliders become invasive species that spread disease and harm native wildlife."
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "EN",
+      "statement": "How do reptiles eliminate concentrated uric acid waste without losing excess water?",
+      "options": ["By sweating it out", "They excrete solid white chalky 'urates' alongside darker feces", "They never produce waste"],
+      "correctIndex": 1,
+      "educationalTip": "Healthy urates are bright white and soft—yellow or hard chalky urates can indicate dehydration."
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "EN",
+      "statement": "Why do crested geckos and gargoyle geckos have prehensile tails?",
+      "options": ["To dig deep burrows", "To wrap around branches like a fifth limb for balance while climbing in trees", "To store fat like leopard geckos"],
+      "correctIndex": 1,
+      "educationalTip": "Provide plenty of horizontal and diagonal vines, cork bark, and foliage in arboreal gecko enclosures."
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "EN",
+      "statement": "What is 'respiratory infection' (RI) in snakes, turtles, and lizards, and what is a common sign?",
+      "options": ["Sneezing once a year", "Wheezing, open-mouth breathing, bubbles around the nostrils, or tilting the head upward to breathe—often caused by too-cold temperatures", "Flicking the tongue"],
+      "correctIndex": 1,
+      "educationalTip": "If you hear wheezing or see nasal bubbles, check enclosure temperatures and book an exotic vet visit promptly."
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "EN",
+      "statement": "Why do axolotls have feathery external gills on the sides of their head?",
+      "options": ["They are decorative antennae", "They absorb dissolved oxygen directly from cool water", "They detect radio waves"],
+      "correctIndex": 1,
+      "educationalTip": "Forward-curled gills or a hooked tail tip in an axolotl are classic signs of stress or strong filter water current."
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "EN",
+      "statement": "Why should reptile enclosures include at least two identical hide boxes—one on the warm side and one on the cool side?",
+      "options": ["So the reptile has a guest room", "So the reptile never has to choose between feeling safe/hidden and being at the right temperature", "To block UVB light"],
+      "correctIndex": 1,
+      "educationalTip": "Snug hides where the reptile's body touches the sides make snakes and geckos feel deeply secure."
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "EN",
+      "statement": "What kind of food do adult herbivorous tortoises (like Hermann's or Russian tortoises) thrive on?",
+      "options": ["Dog food and bananas", "High-fiber leafy weeds (dandelion, plantain, clover), dark greens, and edible flowers—very low in fruit and protein", "Bread and cheese"],
+      "correctIndex": 1,
+      "educationalTip": "High-protein or sugary diets cause rapid abnormal shell growth and kidney strain in grazing tortoises."
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "EN",
+      "statement": "Why do ball pythons sometimes go on temporary 'feeding strikes' (refusing meals for weeks)?",
+      "options": ["They hate their owner", "Seasonal breeding instincts, an upcoming shed, or minor husbandry changes can pause their slow ectothermic metabolism", "They turned vegetarian"],
+      "correctIndex": 1,
+      "educationalTip": "Double-check enclosure temperatures, humidity, and hide security, and track weight—consult a vet if weight drops noticeably."
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "EN",
+      "statement": "How do poison dart frogs get their skin toxins in the wild, and are captive-bred dart frogs poisonous?",
+      "options": ["They are born deadly forever", "Wild frogs synthesize toxins from alkaloid-rich rainforest insects; captive-bred dart frogs fed fruit flies are completely non-toxic", "They drink venom"],
+      "correctIndex": 1,
+      "educationalTip": "Captive-bred dart frogs are fascinating diurnal display amphibians that thrive in planted bioactive vivariums."
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "EN",
+      "statement": "What is a 'bioactive vivarium' for reptiles and amphibians?",
+      "options": ["A plastic box with batteries", "A naturalistic enclosure with live plants, soil substrate, and a 'clean-up crew' (springtails and isopods) that recycle waste naturally", "A tank with loud music"],
+      "correctIndex": 1,
+      "educationalTip": "Bioactive setups maintain stable humidity and encourage natural digging and exploring behaviors."
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "EN",
+      "statement": "Why should red or blue 'night heat bulbs' be avoided for reptiles at night?",
+      "options": ["They attract mosquitoes", "Reptiles can see colored light, which disrupts their natural day-night sleep cycle", "They freeze the tank"],
+      "correctIndex": 1,
+      "educationalTip": "If nighttime heat is needed, use lightless heaters such as a Ceramic Heat Emitter (CHE) or Deep Heat Projector (DHP)."
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "EN",
+      "statement": "What is the purpose of a 'feeding dish' with smooth curved inward rims for insect-eating lizards?",
+      "options": ["To make water swirl", "To keep mealworms and dubia roaches contained so the lizard does not ingest substrate while striking at bugs", "To weigh the lizard"],
+      "correctIndex": 1,
+      "educationalTip": "Escape-proof ceramic dishes make feeding clean, easy, and safe."
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "EN",
+      "statement": "Why do snakes lack movable eyelids?",
+      "options": ["They never sleep", "Each eye is protected by a transparent fused scale called a 'spectacle' (or brille) that sheds along with their skin", "Their eyes are made of glass"],
+      "correctIndex": 1,
+      "educationalTip": "After a snake sheds, always check the shed skin to verify both clear eye caps came off cleanly."
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "EN",
+      "statement": "What is 'scale rot' (vesicular dermatitis) in snakes and lizards?",
+      "options": ["Normal color fading", "A bacterial skin infection caused by living on persistently wet, dirty substrate", "Growing new horns"],
+      "correctIndex": 1,
+      "educationalTip": "Keep substrate dry on the surface (offering humidity inside a dedicated humid hide) and spot-clean waste promptly."
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "EN",
+      "statement": "How do salamanders and newts differ from lizards despite having a similar body shape?",
+      "options": ["Salamanders have fur", "Salamanders are amphibians with moist, scaleless permeable skin and no claws, whereas lizards are reptiles with dry keratin scales and claws", "Lizards live only in oceans"],
+      "correctIndex": 1,
+      "educationalTip": "Never confuse a salamander with a lizard—their moisture and temperature requirements are completely different."
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "EN",
+      "statement": "Why is a 'basking spot' surface temperature measured differently from ambient air temperature?",
+      "options": ["Air is heavier than rocks", "Surfaces directly under a heat lamp absorb radiant heat and get much hotter than surrounding air—an infrared temp gun measures exact surface warmth", "Thermometers break under lights"],
+      "correctIndex": 1,
+      "educationalTip": "An inexpensive infrared temperature gun lets you check basking rock, water, and cool-zone temperatures in one second."
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "EN",
+      "statement": "What does it mean when a bearded dragon gapes its mouth open while sitting under its heat lamp?",
+      "options": ["It is roaring like a dinosaur", "It is regulating its body temperature by releasing excess heat—similar to how a dog pants", "It is choking"],
+      "correctIndex": 1,
+      "educationalTip": "Gaping specifically under the basking light is normal thermoregulation; gaping in the cool zone may indicate overheating or respiratory trouble."
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "EN",
+      "statement": "Why do reptiles need enrichment (branches, cork bark, tunnels, varied textures) in their enclosures?",
+      "options": ["Only mammals get bored", "Exploring new scents, climbing structures, and foraging puzzles keeps reptiles physically fit and mentally stimulated", "To hide them from view"],
+      "correctIndex": 1,
+      "educationalTip": "Rearranging safe climbing branches or introducing a new cork tube sparks healthy curiosity in snakes and lizards."
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "EN",
+      "statement": "What should you do if a snake wraps around your arm or neck during handling?",
+      "options": ["Pull the snake straight backward by its head", "Calmly unwind it starting from the tail end—and never place a large constrictor around your neck", "Spray it with cold water"],
+      "correctIndex": 1,
+      "educationalTip": "Snakes grip onto arms simply to feel supported and avoid falling—support their body weight gently with both hands."
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "EN",
+      "statement": "Why are reptiles and amphibians long-term commitments rather than 'easy low-maintenance pets'?",
+      "options": ["They require daily walking on a leash", "They live 10 to 50+ years and depend entirely on precise heating, UVB, humidity, and specialized exotic vet care", "They bark at night"],
+      "correctIndex": 1,
+      "educationalTip": "Setting up the right habitat before bringing your pet home sets both of you up for decades of success."
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "EN",
+      "statement": "What is the role of 'springtails' and 'isopods' in a bioactive terrarium?",
+      "options": ["They are toxic pests", "They are beneficial detritivores that break down reptile droppings, shed skin, and decaying leaves, keeping soil healthy", "They bite reptiles"],
+      "correctIndex": 1,
+      "educationalTip": "Even in bioactive tanks, caretakers still spot-clean large waste and refresh water dishes daily."
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "EN",
+      "statement": "Why do frogs and toads absorb water through a specialized patch of skin on their belly called the 'pelvic patch'?",
+      "options": ["Because they have no mouth", "They do not drink water through their mouths like mammals—instead they sit in shallow water and absorb it through their skin", "To cool their feet"],
+      "correctIndex": 1,
+      "educationalTip": "Provide a shallow, easy-to-exit dish of dechlorinated water so terrestrial frogs and toads can soak safely."
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "EN",
+      "statement": "What is 'stargazing' in snakes and lizards?",
+      "options": ["Enjoying astronomy at night", "A serious neurological symptom where the animal twists its head upward abnormally, requiring immediate exotic veterinary evaluation", "Stretching after a meal"],
+      "correctIndex": 1,
+      "educationalTip": "Always quarantine new reptiles in a separate room for 60–90 days before placing them near existing pets."
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "EN",
+      "statement": "Why is quarantining any newly adopted reptile or amphibian for 60–90 days so important?",
+      "options": ["To teach it its name", "To prevent hidden mites, internal parasites, or viral diseases from spreading to other animals in your home", "To save on heating"],
+      "correctIndex": 1,
+      "educationalTip": "Use paper towel substrate during quarantine so you can easily monitor droppings and spot any tiny mites."
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "EN",
+      "statement": "How do aquatic turtles breathe while brumating underwater in cold winter ponds in the wild?",
+      "options": ["Through gills like sharks", "By slowing their metabolism dramatically and absorbing dissolved oxygen through blood vessels in their throat and cloaca", "They hold one breath for 6 months"],
+      "correctIndex": 1,
+      "educationalTip": "Pet indoor turtles kept at warm year-round temperatures do not need to brumate."
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "EN",
+      "statement": "Why should screen mesh lids on reptile tanks be accounted for when positioning UVB lamps?",
+      "options": ["Mesh reflects heat upward", "Fine metal screen mesh can block 30–50% of UVB output, requiring proper lamp distance or T5 HO fixtures", "Reptiles chew through glass"],
+      "correctIndex": 1,
+      "educationalTip": "Follow reliable UV Index distance charts for your specific species and fixture type."
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "EN",
+      "statement": "What is the best way to build trust with a shy lizard such as a leopard gecko or bearded dragon?",
+      "options": ["Chasing it around the tank until it tires", "Resting your hand calmly near it inside the enclosure, speaking softly, and offering tongs-fed treats on its terms", "Tapping on the glass"],
+      "correctIndex": 1,
+      "educationalTip": "Short, calm, positive handling sessions build steady confidence over time."
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "EN",
+      "statement": "Why do snakes and lizards shed their skin differently?",
+      "options": ["Snakes usually shed their entire skin in one continuous inside-out piece, whereas lizards shed in patches", "Lizards never shed", "Snakes shed only their tails"],
+      "correctIndex": 0,
+      "educationalTip": "A complete, intact snake shed (including eye caps and tail tip) is a great sign of proper hydration and humidity."
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "EN",
+      "statement": "Why are amphibians considered 'ecological indicator species' around the world?",
+      "options": ["Because they glow near pollution", "Their permeable skin and dual aquatic-terrestrial life cycle make them among the first animals affected by pollution and habitat loss", "Because they migrate across oceans"],
+      "correctIndex": 1,
+      "educationalTip": "Protecting wetlands and choosing captive-bred pets helps safeguard vulnerable wild amphibian populations."
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "EN",
+      "statement": "What should you NEVER do with leftover aquarium water or substrate from an exotic pet enclosure?",
+      "options": ["Pour water down an indoor drain", "Dump water, plants, snails, or substrate into local streams or ponds where non-native pathogens (like chytrid fungus) could infect wild amphibians", "Compost clean paper towels"],
+      "correctIndex": 1,
+      "educationalTip": "Responsible exotic pet keeping also protects local native wildlife from introduced diseases."
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "EN",
+      "statement": "How do geckos clean their eyes if they belong to a species without movable eyelids (like crested or day geckos)?",
+      "options": ["They cry constantly", "They wipe their clear eye scales clean with their long flexible tongue", "They rub their eyes on sand"],
+      "correctIndex": 1,
+      "educationalTip": "Seeing a crested gecko lick its own eyeball is one of nature's most charming quirks!"
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "EN",
+      "statement": "Why is a 'cool water chiller' or fan often needed for axolotl aquariums in warm climates?",
+      "options": ["Axolotls love ice cubes", "Water temperatures above 20–21 °C (68–70 °F) cause severe stress, immune suppression, and fungal infections in axolotls", "Warm water turns them into frogs"],
+      "correctIndex": 1,
+      "educationalTip": "Keep axolotl tanks away from radiators and sunny windows, using aquarium cooling fans or chillers in summer."
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "EN",
+      "statement": "What is 'calcium-to-phosphorus ratio' in reptile nutrition?",
+      "options": ["The weight of the food bowl", "Reptiles need roughly twice as much calcium as phosphorus (2:1 ratio) in their diet so calcium is properly absorbed into bones", "The number of bugs per week"],
+      "correctIndex": 1,
+      "educationalTip": "Most feeder insects are naturally high in phosphorus, which is why dusting with plain calcium powder is essential."
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "EN",
+      "statement": "Why do tortoises need a cuttlebone or calcium block available in their enclosure?",
+      "options": ["To sharpen their claws", "Gnawing on cuttlebone provides extra calcium and helps naturally trim their keratin beak", "To float on"],
+      "correctIndex": 1,
+      "educationalTip": "Feeding on a flat piece of slate tile also helps keep a tortoise's beak and nails neatly worn."
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "EN",
+      "statement": "What does a ball python or corn snake's 'constriction' behavior actually do to prey?",
+      "options": ["It crushes every bone into powder", "It wraps coils snugly around prey to restrict blood circulation—which is why prey must be properly thawed and sized", "It injects venom"],
+      "correctIndex": 1,
+      "educationalTip": "Neither ball pythons nor corn snakes are venomous—they are non-venomous constrictors."
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "EN",
+      "statement": "Why do many amphibians vocalize (croak or call) primarily at night or after rain?",
+      "options": ["They are afraid of the sun", "High humidity prevents their moist skin from drying out while males call to attract mates and mark territory", "Rain hurts their ears"],
+      "correctIndex": 1,
+      "educationalTip": "Only male frogs have vocal sacs to produce loud mating calls."
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "EN",
+      "statement": "What is 'shedding aid' soaking for a reptile with stuck shed on its toes?",
+      "options": ["Scrubbing with soap and a brush", "A 15-minute soak in shallow lukewarm water followed by gently rolling off loosened skin with a damp cotton swab—never pulling dry skin forcefully", "Peeling dry skin with tweezers"],
+      "correctIndex": 1,
+      "educationalTip": "Pulling dry stuck shed forcefully can tear healthy new scales underneath."
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "EN",
+      "statement": "Why should you locate an exotic reptile/amphibian veterinarian BEFORE adopting?",
+      "options": ["To buy pet food", "Standard dog-and-cat clinics often lack specialized equipment and training for reptiles and amphibians", "To get a dog license"],
+      "correctIndex": 1,
+      "educationalTip": "An annual wellness check and fecal parasite exam keep your reptile or amphibian thriving."
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "EN",
+      "statement": "How do snakes drink water in their terrarium?",
+      "options": ["By lapping with their forked tongue like a dog", "By submerging their mouth slightly and using muscular suction in their throat to draw water in", "Through their scales"],
+      "correctIndex": 1,
+      "educationalTip": "Provide a sturdy water bowl large enough for your snake to soak its body if it chooses."
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "EN",
+      "statement": "What is 'hypervitaminosis A' in reptiles and amphibians?",
+      "options": ["Eating too many carrots", "Toxicity caused by excessive synthetic Vitamin A supplementation, leading to skin peeling and organ damage", "A lack of UVB light"],
+      "correctIndex": 1,
+      "educationalTip": "Use multivitamin supplements sparingly (usually once a week or every other week) alongside regular calcium dusting."
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "EN",
+      "statement": "Why do crested geckos make great companions for keepers who prefer minimal insect feeding?",
+      "options": ["They eat dry dog kibble", "In the wild they eat fruit, nectar, and insects, and nutritionally complete powdered gecko diets mixed with water meet their core needs", "They live on air"],
+      "correctIndex": 1,
+      "educationalTip": "Offering occasional calcium-dusted insects alongside complete gecko diet adds great enrichment for crested geckos."
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "EN",
+      "statement": "What is the most important factor in keeping any reptile or amphibian healthy?",
+      "options": ["Expensive glass decorations", "Replicating its natural microclimate—accurate temperatures, UVB, humidity, clean water, and species-specific nutrition", "Handling it every hour"],
+      "correctIndex": 1,
+      "educationalTip": "When you recreate their natural habitat parameters accurately, reptiles and amphibians thrive for decades!"
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "EN",
+      "statement": "Why do chameleons have eyes that move independently in two different directions at once?",
+      "options": ["Because their eyes are loose", "To scan 360 degrees for predators and insects simultaneously, then focus both eyes forward for stereoscopic depth perception before shooting their tongue", "To sleep with one eye open"],
+      "correctIndex": 1,
+      "educationalTip": "A chameleon's ballistic tongue can launch more than twice its body length in a fraction of a second!"
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "EN",
+      "statement": "What should you check first if a reptile suddenly stops eating?",
+      "options": ["Whether its favorite TV show is on", "Enclosure temperatures (basking and cool zones), humidity, upcoming shed cycle, and stress levels", "Whether it needs a sweater"],
+      "correctIndex": 1,
+      "educationalTip": "Because reptiles depend on heat to digest food, a drop of just a few degrees in basking temperature can shut down appetite."
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "EN",
+      "statement": "Why are reptiles and amphibians best viewed as 'observational companions' rather than cuddly pets?",
+      "options": ["They are unintelligent", "They do not seek social affection like mammals, so respecting their calm, low-stress habitat routines keeps them healthiest", "They hate humans"],
+      "correctIndex": 1,
+      "educationalTip": "Appreciating reptiles and amphibians for their fascinating natural behaviors is the heart of responsible stewardship!"
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "EN",
+      "statement": "What happens if an axolotl suffers a minor injury to a gill filament, toe, or tail tip?",
+      "options": ["It never heals", "Axolotls possess extraordinary regenerative abilities and can regrow limbs, gills, and even parts of organs cleanly in clean cool water", "It turns into a salamander"],
+      "correctIndex": 1,
+      "educationalTip": "Despite their amazing regeneration, preventing injuries with smooth decor and calm tankmates is always essential."
+    },
+    {
+      "category": "REPTILES_AMPHIBIANS",
+      "language": "EN",
+      "statement": "Why should you always adopt or purchase captive-bred reptiles and amphibians from ethical breeders or rescues?",
+      "options": ["They cost more", "It protects wild ecosystems from over-collection and ensures healthier, parasite-free animals adapted to human care", "They don't need heat lamps"],
+      "correctIndex": 1,
+      "educationalTip": "Reptile rescues are full of wonderful bearded dragons, leopard geckos, corn snakes, and turtles waiting for knowledgeable homes!"
+    }
+  ]
+}

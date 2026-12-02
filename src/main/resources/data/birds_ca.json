@@ -1,0 +1,724 @@
+{
+  "questions": [
+    {
+      "category": "BIRDS",
+      "language": "CA",
+      "statement": "Quina fruita habitual conté un compost anomenat persina que és altament tòxic per als ocells de companyia?",
+      "options": ["Plàtan", "Alvocat", "Nabiu"],
+      "correctIndex": 1,
+      "educationalTip": "No donis mai alvocat, xocolata, cafeïna ni ceba als ocells: fins i tot petites quantitats poden ser mortals."
+    },
+    {
+      "category": "BIRDS",
+      "language": "CA",
+      "statement": "Com s'anomena l'òrgan vocal situat a la base de la tràquea dels ocells que permet als lloros imitar la veu humana?",
+      "options": ["Laringe", "Faringe", "Siringe"],
+      "correctIndex": 2,
+      "educationalTip": "Parlar-li amb suavitat cada dia aporta enriquiment social al teu ocell, tant si imita paraules com si no."
+    },
+    {
+      "category": "BIRDS",
+      "language": "CA",
+      "statement": "Quin petit lloro australià és l'espècie d'ocell de companyia més popular del món?",
+      "options": ["El periquito comú", "La nimfa (carolina)", "L'inseparable"],
+      "correctIndex": 0,
+      "educationalTip": "Els periquitos són ocells socials d'estol que viuen molt més feliços en parella i amb temps de vol fora de la gàbia."
+    },
+    {
+      "category": "BIRDS",
+      "language": "CA",
+      "statement": "Per què els vapors dels estris de cuina antiadherents sobreescalfats (com el tefló) són mortals per als ocells?",
+      "options": ["Paralitza instantàniament el seu sistema digestiu", "Els ocells tenen un sistema respiratori molt eficient que absorbeix ràpidament gasos tòxics", "Les partícules cobreixen les plomes i causen hipotèrmia"],
+      "correctIndex": 1,
+      "educationalTip": "Evita paelles amb PTFE/PFOA, aerosols i espelmes perfumades prop dels ocells; fes servir acer inoxidable o ferro colat."
+    },
+    {
+      "category": "BIRDS",
+      "language": "CA",
+      "statement": "Com estan disposats els dits d'un lloro per ajudar-lo a grimpar i agafar objectes?",
+      "options": ["Tres dits cap endavant i un cap enrere", "Els quatre dits cap endavant", "Dos dits cap endavant i dos cap enrere (zigodàctils)"],
+      "correctIndex": 2,
+      "educationalTip": "Ofereix perxes de fusta natural de diferents diàmetres per exercitar les seves potes zigodàctiles."
+    },
+    {
+      "category": "BIRDS",
+      "language": "CA",
+      "statement": "Com s'anomena l'estructura carnosa i cerosa situada sobre el bec dels periquitos i lloros que sovint indica el sexe?",
+      "options": ["Cera (cèrium)", "Barbeta", "Cresta"],
+      "correctIndex": 0,
+      "educationalTip": "Els canvis de color o textura a la cera d'ocells adults poden indicar canvis hormonals o de salut."
+    },
+    {
+      "category": "BIRDS",
+      "language": "CA",
+      "statement": "Quina espècie de lloro africà és famosa per tenir la capacitat cognitiva d'un infant petit i un vocabulari de centenars de paraules?",
+      "options": ["Lloro del Senegal", "Lloro gris africà (Iaco)", "Lloro de Meyer"],
+      "correctIndex": 1,
+      "educationalTip": "Els lloros molt intel·ligents necessiten jocs de farratge i interacció diària per evitar que s'arrenquin les plomes."
+    },
+    {
+      "category": "BIRDS",
+      "language": "CA",
+      "statement": "Quina és la funció principal d'un os de sípia col·locat dins la gàbia d'un ocell?",
+      "options": ["Absorbir l'excés d'humitat de la gàbia", "Servir de material per fer el niu", "Aportar calci i ajudar a mantenir el bec llimat"],
+      "correctIndex": 2,
+      "educationalTip": "Ofereix sempre un os de sípia o bloc mineral perquè l'ocell reguli la seva ingesta de calci."
+    },
+    {
+      "category": "BIRDS",
+      "language": "CA",
+      "statement": "Com s'anomenen les plomes noves en creixement embolicades en una funda protectora de queratina?",
+      "options": ["Plomes de canó (o de sang)", "Plomissol", "Plomes de contorn"],
+      "correctIndex": 0,
+      "educationalTip": "Les plomes en creixement són sensibles perquè tenen reg sanguini; manipula amb suavitat els ocells en muda."
+    },
+    {
+      "category": "BIRDS",
+      "language": "CA",
+      "statement": "Què significa generalment que un lloro grinyoli suaument el bec abans d'anar a dormir?",
+      "options": ["Que té un dolor dental greu", "Que se sent segur, relaxat i content", "Que està a punt de regurgitar per estrès"],
+      "correctIndex": 1,
+      "educationalTip": "El grinyol suau del bec a l'hora de dormir és un senyal clàssic que l'ocell se sent protegit."
+    },
+    {
+      "category": "BIRDS",
+      "language": "CA",
+      "statement": "Quin petit lloro amb cresta originari d'Austràlia és conegut per xiular melodies i tenir galtes taronges brillants?",
+      "options": ["Conure del sol", "Lloro Eclectus", "Nimfa (Nymphicus hollandicus)"],
+      "correctIndex": 2,
+      "educationalTip": "Les nimfes poden viure entre 15 i 25 anys; adoptar un ocell és un compromís a llarg termini."
+    },
+    {
+      "category": "BIRDS",
+      "language": "CA",
+      "statement": "Com s'anomena la bossa muscular prop de la gola de l'ocell on s'emmagatzema i s'estova temporalment l'aliment?",
+      "options": ["El pap", "El pedrer", "La cloaca"],
+      "correctIndex": 0,
+      "educationalTip": "Canvia l'aigua fresca almenys un o dos cops al dia per evitar infeccions al pap."
+    },
+    {
+      "category": "BIRDS",
+      "language": "CA",
+      "statement": "Per què s'han d'evitar generalment els miralls com a joguina per a ocells solitaris com periquitos o nimfes?",
+      "options": ["Perquè no veuen el seu reflex per la visió ultraviolada", "Perquè l'ocell es pot obsessionar amb el reflex i patir estrès o problemes de conducta", "Perquè el vidre fa malbé la retina"],
+      "correctIndex": 1,
+      "educationalTip": "Substitueix els miralls per joguines de fusta, paper per estripar i reptes per buscar menjar."
+    },
+    {
+      "category": "BIRDS",
+      "language": "CA",
+      "statement": "Quina espècie de lloro presenta un dimorfisme sexual extrem on els mascles són verd brillant i les femelles vermell i blau intens?",
+      "options": ["Guacamai escarlata", "Guacamai blau i groc", "Lloro Eclectus"],
+      "correctIndex": 2,
+      "educationalTip": "Els lloros Eclectus tenen un tracte digestiu molt llarg i necessiten abundant fruita i verdura fresca."
+    },
+    {
+      "category": "BIRDS",
+      "language": "CA",
+      "statement": "Quina glàndula situada prop de la base de la cua produeix l'oli que els ocells fan servir per impermeabilitzar les plomes?",
+      "options": ["Glàndula uropigial", "Glàndula sebàcia", "Glàndula suprarenal"],
+      "correctIndex": 0,
+      "educationalTip": "Ofereix banyeres poc profundes o polvorització suau amb aigua tèbia per afavorir la cura del plomatge."
+    },
+    {
+      "category": "BIRDS",
+      "language": "CA",
+      "statement": "Quants anys poden arribar a viure en captivitat grans lloros com els guacamais o les cacatues amb bones cures?",
+      "options": ["De 15 a 20 anys", "De 50 a 80 anys o més", "De 25 a 30 anys"],
+      "correctIndex": 1,
+      "educationalTip": "Com que viuen dècades, les persones responsables planifiquen la cura d'aquests ocells a molt llarg termini."
+    },
+    {
+      "category": "BIRDS",
+      "language": "CA",
+      "statement": "Quin petit ocell cantor, originari de les illes Macaronèsiques, s'ha criat durant segles pel seu cant?",
+      "options": ["Diamant mandarí", "Pardal de Java", "Canari domèstic"],
+      "correctIndex": 2,
+      "educationalTip": "Els canaris necessiten gàbies amples i horitzontals per poder volar d'una perxa a l'altra."
+    },
+    {
+      "category": "BIRDS",
+      "language": "CA",
+      "statement": "Com s'anomena el comportament dels lloros que consisteix a dilatar i contraure ràpidament la pupil·la per expressar emoció o alerta?",
+      "options": ["Flashing ocular (eye pinning)", "Balanceig de cap", "Espetec de bec"],
+      "correctIndex": 0,
+      "educationalTip": "Observar el llenguatge corporal ajuda a respectar els límits i el benestar del lloro."
+    },
+    {
+      "category": "BIRDS",
+      "language": "CA",
+      "statement": "Per què una dieta basada només en llavors és poc saludable per a la majoria de lloros domèstics?",
+      "options": ["Les llavors tenen toxines naturals que danyen el fetge", "És massa rica en greixos i deficient en vitamines essencials com la vitamina A i el calci", "Els lloros no poden digerir la closca de les llavors"],
+      "correctIndex": 1,
+      "educationalTip": "Basa la seva dieta en pinso extrusionat formulat i verdures fresques, reservant les llavors com a premi."
+    },
+    {
+      "category": "BIRDS",
+      "language": "CA",
+      "statement": "Quina espècie de petit lloro africà és famosa per formar vincles de parella molt estrets i afectuosos?",
+      "options": ["Inseparable (Agapornis)", "Cotorra argentina", "Lori"],
+      "correctIndex": 0,
+      "educationalTip": "Els inseparables són molt actius i curiosos; ofereix-los joguines segures per rosegar i temps de vol supervisat."
+    },
+    {
+      "category": "BIRDS",
+      "language": "CA",
+      "statement": "Com s'anomena l'estómac muscular dels ocells que triturar aliments durs com les llavors?",
+      "options": ["El pap", "El pedrer (ventricle)", "L'esòfag"],
+      "correctIndex": 1,
+      "educationalTip": "Els lloros pelen les llavors abans d'empassar-les, així que normalment no necessiten sorra insoluble (grit)."
+    },
+    {
+      "category": "BIRDS",
+      "language": "CA",
+      "statement": "Per què els ocells solen amagar els símptomes de malaltia fins que aquesta està força avançada?",
+      "options": ["Perquè no senten dolor", "Com a animals presa a la natura, mostrar debilitat els converteix en blanc fàcil per als depredadors", "Perquè el seu sistema immunitari ho cura tot de nit"],
+      "correctIndex": 1,
+      "educationalTip": "Pesar el teu ocell setmanalment en una bàscula digital de precisió ajuda a detectar malalties a temps."
+    },
+    {
+      "category": "BIRDS",
+      "language": "CA",
+      "statement": "Com s'anomenen els anells de pell nua al voltant dels ulls de molts lloros que poden enrogir-se quan s'emocionen?",
+      "options": ["Anells perioftàlmics", "Lore", "Cobertores auriculars"],
+      "correctIndex": 0,
+      "educationalTip": "Els guacamais es ruboritzen a la pell facial nua quan estan contents o entusiasmats."
+    },
+    {
+      "category": "BIRDS",
+      "language": "CA",
+      "statement": "Per què es desaconsellen generalment les gàbies rodones per als ocells de companyia?",
+      "options": ["Perquè s'oxiden més de pressa", "La manca de racons els genera inseguretat i els barrots estrets a dalt poden atrapar dits o becs", "Perquè es maregen volant en cercles"],
+      "correctIndex": 1,
+      "educationalTip": "Tria una gàbia rectangular espaiosa amb separació de barrots segura per a l'espècie del teu ocell."
+    },
+    {
+      "category": "BIRDS",
+      "language": "CA",
+      "statement": "Quin tipus de llum és essencial perquè els ocells sintetitzin vitamina D3 i absorbeixin correctament el calci?",
+      "options": ["Làmpades vermelles de calor", "Llum UVB d'espectre complet (o llum solar directa segura)", "Llums nocturnes blaves"],
+      "correctIndex": 1,
+      "educationalTip": "El vidre de les finestres filtra els raigs UVB, per això els ocells d'interior es beneficien d'il·luminació UVB específica."
+    },
+    {
+      "category": "BIRDS",
+      "language": "CA",
+      "statement": "Per a què serveix palpar l'os de la quilla (estèrnum) en un ocell de companyia?",
+      "options": ["Per saber-ne l'edat exacta", "Per avaluar la condició corporal i la massa muscular (si està prim, sa o amb sobrepès)", "Per mesurar l'envergadura de les ales"],
+      "correctIndex": 1,
+      "educationalTip": "Una quilla molt afilada i sortint amb músculs enfonsats indica pèrdua de pes i requereix visita veterinària."
+    },
+    {
+      "category": "BIRDS",
+      "language": "CA",
+      "statement": "Quina cacatua australiana es reconeix a l'instant pel plomatge blanc i la cresta groga brillant?",
+      "options": ["Cacatua de cresta groga (galerita)", "Cacatua galah (rosada)", "Cacatua de les Moluques"],
+      "correctIndex": 0,
+      "educationalTip": "Les cacatues són molt afectuoses, produeixen pols de ploma ('powder down') i necessiten molt enriquiment diari."
+    },
+    {
+      "category": "BIRDS",
+      "language": "CA",
+      "statement": "Què és la 'pols de ploma' (powder down) que produeixen les cacatues, nimfes i lloros grisos africans?",
+      "options": ["Una infecció per fongs", "Plomes especialitzades que es desfan en una pols blanca fina per impermeabilitzar i condicionar el plomatge", "Caspa per aire sec"],
+      "correctIndex": 1,
+      "educationalTip": "Els purificadors d'aire HEPA i els banys freqüents ajuden a mantenir l'ambient net amb aquestes espècies."
+    },
+    {
+      "category": "BIRDS",
+      "language": "CA",
+      "statement": "Quantes hores de son ininterromput, a les fosques i en silenci necessiten la majoria de lloros cada nit?",
+      "options": ["De 4 a 5 hores", "De 10 a 12 hores", "De 16 a 18 hores"],
+      "correctIndex": 1,
+      "educationalTip": "Un bon descans nocturn evita irritabilitat, conductes hormonals i baixades de defenses."
+    },
+    {
+      "category": "BIRDS",
+      "language": "CA",
+      "statement": "Per què NO s'ha d'acariciar mai un lloro per l'esquena, sota les ales ni prop de la cua?",
+      "options": ["Perquè fa malbé les plomes de vol", "Aquestes zones són estímuls hormonals d'aparellament que generen frustració i agressivitat", "Perquè hi tenen pessigolles"],
+      "correctIndex": 1,
+      "educationalTip": "Limita les carícies suaus estrictament al cap, les galtes i el coll del lloro."
+    },
+    {
+      "category": "BIRDS",
+      "language": "CA",
+      "statement": "Quina espècie de lloro sud-americà és famosa per construir grans nius comunals de branques en lloc de niar en cavitats?",
+      "options": ["Cotorra argentina (Myiopsitta monachus)", "Guacamai jacint", "Lloro amazònic"],
+      "correctIndex": 0,
+      "educationalTip": "A les cotorres argentines els encanta entrellaçar branquetes i tires de paper per construir."
+    },
+    {
+      "category": "BIRDS",
+      "language": "CA",
+      "statement": "Què són les 'barres d'estrès' a les plomes d'un ocell?",
+      "options": ["Ratlles decoratives naturals", "Línies horitzontals febles i translúcides causades per malaltia, mala nutrició o estrès mentre creixia la ploma", "Signes de vellesa"],
+      "correctIndex": 1,
+      "educationalTip": "Una dieta equilibrada de pinso extrusionat i verdures riques en betacarotens enforteix les plomes noves."
+    },
+    {
+      "category": "BIRDS",
+      "language": "CA",
+      "statement": "Quins lloros acolorits d'Australàsia que s'alimenten de nèctar tenen la punta de la llengua en forma de pinzell?",
+      "options": ["Loris i loriquets", "Periquitos", "Caiques"],
+      "correctIndex": 0,
+      "educationalTip": "Els loris requereixen dietes especialitzades de nèctar i fruita fresca en lloc de mescles de llavors seques."
+    },
+    {
+      "category": "BIRDS",
+      "language": "CA",
+      "statement": "Per què s'han d'evitar les fundes de paper de vidre per a les perxes de les gàbies?",
+      "options": ["Perquè els ocells es mengen el paper", "El gra abrasiu fereix la pell delicada de la planta de les potes i provoca pododermatitis (bumblefoot)", "Perquè taquen les plomes"],
+      "correctIndex": 1,
+      "educationalTip": "Fes servir branques naturals no tòxiques (com pomer, salze o manzanita) en lloc de perxes de paper de vidre."
+    },
+    {
+      "category": "BIRDS",
+      "language": "CA",
+      "statement": "Què és la 'pododermatitis' (bumblefoot) en els ocells de companyia?",
+      "options": ["Un pas de ball", "Inflamació i nafres doloroses a la planta de les potes causades per perxes uniformes, obesitat o manca de vitamina A", "Ungles massa llargues"],
+      "correctIndex": 1,
+      "educationalTip": "Variar el gruix i la textura de les perxes reparteix la pressió de manera saludable a les potes."
+    },
+    {
+      "category": "BIRDS",
+      "language": "CA",
+      "statement": "En què es diferencia el sistema respiratori dels ocells del dels mamífers?",
+      "options": ["Els ocells respiren per la pell", "Tenen pulmons rígids connectats a diversos sacs aeris que permeten un flux d'aire unidireccional continu", "Només tenen un pulmó"],
+      "correctIndex": 1,
+      "educationalTip": "Com que l'aire passa pels pulmons i sacs aeris, són extraordinàriament sensibles a fums i productes químics."
+    },
+    {
+      "category": "BIRDS",
+      "language": "CA",
+      "statement": "Quin petit lloro sud-americà és conegut com el 'pallasso del món dels lloros' per saltar i arrossegar-se jugant sobre tovalloles?",
+      "options": ["Caique", "Pionus", "Brotogeris"],
+      "correctIndex": 0,
+      "educationalTip": "Els lloros juganers com els caiques necessiten joguines de pota, cordes i estones de joc supervisat."
+    },
+    {
+      "category": "BIRDS",
+      "language": "CA",
+      "statement": "Què significa que un ocell descansi sobre una sola pota?",
+      "options": ["Que té l'altra pota trencada", "Que està totalment relaxat, còmode i conservant l'escalfor corporal", "Que es prepara per atacar"],
+      "correctIndex": 1,
+      "educationalTip": "Amagar una pota entre les plomes esponjades de la panxa és el senyal màxim de benestar."
+    },
+    {
+      "category": "BIRDS",
+      "language": "CA",
+      "statement": "Quins metalls pesants presents en pintures antigues, bijuteria barata o filferro galvanitzat poden intoxicar els ocells?",
+      "options": ["Plom i zinc", "Calci i magnesi", "Ferro i potassi"],
+      "correctIndex": 0,
+      "educationalTip": "Tria sempre gàbies d'acer inoxidable o amb recobriment en pols lliure de plom i zinc."
+    },
+    {
+      "category": "BIRDS",
+      "language": "CA",
+      "statement": "Per què els ocells de companyia necessiten objectes segurs per rosegar i estripar cada dia?",
+      "options": ["Per esmolar les dents (no tenen dents)", "Rosegar manté el seu bec de queratina en creixement continu ben condicionat i evita l'avorriment", "Per fer túnels subterranis"],
+      "correctIndex": 1,
+      "educationalTip": "Ofereix fusta de pi sense tractar, balsa, fulles de palma i cartró com a joguines destructibles segures."
+    },
+    {
+      "category": "BIRDS",
+      "language": "CA",
+      "statement": "Què és un 'ensurt nocturn' (night fright) en ocells com les nimfes i els periquitos?",
+      "options": ["Negar-se a sopar", "Un episodi sobtat de pànic en foscor total per ombres o sorolls que fa que l'ocell bati les ales contra la gàbia", "Cantar a mitjanit"],
+      "correctIndex": 1,
+      "educationalTip": "Una llum tènue de companyia prop de la gàbia ajuda que vegin les perxes si s'espanten de nit."
+    },
+    {
+      "category": "BIRDS",
+      "language": "CA",
+      "statement": "Quin espectre de llum poden veure els ocells que els humans no percebem?",
+      "options": ["Només infraroig", "Llum ultraviolada (UV)", "Raigs X"],
+      "correctIndex": 1,
+      "educationalTip": "La visió tetracromàtica UV els ajuda a identificar fruits madurs i detalls del plomatge invisibles per a nosaltres."
+    },
+    {
+      "category": "BIRDS",
+      "language": "CA",
+      "statement": "Què és l'ordre 'puja' (step-up) en l'educació d'ocells de companyia?",
+      "options": ["Ensenyar l'ocell a pujar escales", "Demanar a l'ocell que pugi tranquil·lament a la mà o a una perxa manual mitjançant reforç positiu", "Apujar el volum de la ràdio"],
+      "correctIndex": 1,
+      "educationalTip": "L'entrenament amb 'target' i el 'step-up' construeixen confiança sense haver d'agafar mai l'ocell per força."
+    },
+    {
+      "category": "BIRDS",
+      "language": "CA",
+      "statement": "Quins lloros neotropicals són famosos pel plomatge verd vibrant, el cant musical i la personalitat expressiva?",
+      "options": ["Lloros amazònics", "Diamants de Gould", "Tórtores diamant"],
+      "correctIndex": 0,
+      "educationalTip": "Els amazònics tendeixen a guanyar pes amb dietes riques en pipes; les verdures fresques i el vol són clau."
+    },
+    {
+      "category": "BIRDS",
+      "language": "CA",
+      "statement": "Per què s'han d'apagar SEMPRE els ventiladors de sostre abans de deixar sortir un ocell de la gàbia?",
+      "options": ["Perquè l'aire els resseca els ulls", "Les aspes en moviment suposen un perill mortal de col·lisió per a un ocell volant", "Perquè fan massa soroll"],
+      "correctIndex": 1,
+      "educationalTip": "Tanca també finestres, tapa miralls grans al principi i abaixa la tapa del vàter durant el vol lliure."
+    },
+    {
+      "category": "BIRDS",
+      "language": "CA",
+      "statement": "Què és el 'farratge' (foraging) per a un ocell que viu a casa?",
+      "options": ["Volar al carrer sense supervisió", "Cercar, desembolicar o esforçar-se per treure menjar amagat, imitant com els ocells silvestres passen el dia", "Dormir al terra de la gàbia"],
+      "correctIndex": 1,
+      "educationalTip": "Embolicar premis en paper o amagar pinso en joguines interactives manté l'ocell actiu i feliç."
+    },
+    {
+      "category": "BIRDS",
+      "language": "CA",
+      "statement": "Quin petit ocell australià és famós pel cap negre, vermell o groc i el plomatge de colors intensos?",
+      "options": ["Diamant de Gould", "Canari", "Pardal comú"],
+      "correctIndex": 0,
+      "educationalTip": "Els diamants són ocells d'observació que prosperen en voladores espaioses amb altres companys de la seva espècie."
+    },
+    {
+      "category": "BIRDS",
+      "language": "CA",
+      "statement": "Què és la 'regurgitació' quan un lloro mou el cap amunt i avall i ofereix aliment a la seva persona favorita o joguina?",
+      "options": ["Sempre un signe d'intoxicació", "Un gest afectuós de vinculació o festeig (mentre que el vòmit amb sacsejades brusques indica malaltia)", "Una manera de netejar-se el bec"],
+      "correctIndex": 1,
+      "educationalTip": "Si el teu lloro regurgita cap a tu, redirigeix-lo amb calma cap a una joguina per no fomentar conductes hormonals."
+    },
+    {
+      "category": "BIRDS",
+      "language": "CA",
+      "statement": "Com mantenen els ocells les plomes netes i ben alineades?",
+      "options": ["Rebolcant-se al fang", "Empolainant-se: entrellaçant les bàrbules de les plomes amb el bec i banyant-se regularment", "Mudant totes les plomes cada setmana"],
+      "correctIndex": 1,
+      "educationalTip": "A la majoria de lloros els encanta polvoritzar-se amb aigua tèbia o banyar-se en un plat poc profund."
+    },
+    {
+      "category": "BIRDS",
+      "language": "CA",
+      "statement": "Quina és l'espècie de lloro volador més gran del món, famosa pel plomatge blau cobalt i els anells grocs als ulls?",
+      "options": ["Guacamai jacint", "Periquito comú", "Nimfa"],
+      "correctIndex": 0,
+      "educationalTip": "Els guacamais jacints silvestres són vulnerables per la pèrdua d'hàbitat; dona suport sempre a l'adopció responsable."
+    },
+    {
+      "category": "BIRDS",
+      "language": "CA",
+      "statement": "Per què els ossos buits (pneumàtics) són avantatjosos per als ocells voladors?",
+      "options": ["Perquè emmagatzemen aigua extra", "Els reforços interns els fan molt resistents alhora que mantenen l'esquelet lleuger per volar", "Els ajuden a nedar sota l'aigua"],
+      "correctIndex": 1,
+      "educationalTip": "Manipula els ocells amb suavitat sense prémer mai el pit, ja que no tenen diafragma i necessiten moure el tòrax per respirar."
+    },
+    {
+      "category": "BIRDS",
+      "language": "CA",
+      "statement": "Quina au domèstica pacífica i tranquil·la emet un suau parrupeig i viu feliç en parella o petits grups?",
+      "options": ["Tórtora turca domèstica (Streptopelia risoria)", "Guacamai escarlata", "Cacatua"],
+      "correctIndex": 0,
+      "educationalTip": "Les tórtores busquen aliment a terra i agraeixen plataformes planes i gàbies amples."
+    },
+    {
+      "category": "BIRDS",
+      "language": "CA",
+      "statement": "Què significa que un ocell estigui 'enfilat' (plomes molt inflades) amb letargia, ulls tancats i al fons de la gàbia?",
+      "options": ["Que té ganes de jugar", "Que probablement està malalt i intenta conservar escalfor: acudeix al veterinari d'exòtics de seguida", "Que es prepara per cantar"],
+      "correctIndex": 1,
+      "educationalTip": "Un ocell inflat i quiet al terra de la gàbia és un signe clàssic d'urgència veterinària."
+    },
+    {
+      "category": "BIRDS",
+      "language": "CA",
+      "statement": "Quina deficiència vitamínica és la més habitual en ocells alimentats només amb llavors, causant infeccions respiratòries?",
+      "options": ["Manca de vitamina A", "Manca de vitamina C", "Manca de vitamina K"],
+      "correctIndex": 0,
+      "educationalTip": "Aliments rics en betacarotens com pastanaga, moniato, pebrot vermell i fulles verdes aporten vitamina A de manera segura."
+    },
+    {
+      "category": "BIRDS",
+      "language": "CA",
+      "statement": "Què sol significar una sacsejada ràpida i lateral de la cua en un lloro?",
+      "options": ["El mateix que en un gos enfadat", "Alegria, entusiasme o recol·locació de les plomes després d'empolainar-se", "Que no pot moure la cua"],
+      "correctIndex": 1,
+      "educationalTip": "Un lloro content sol fer una petita sacsejada de cua quan et saluda o gaudeix d'un premi."
+    },
+    {
+      "category": "BIRDS",
+      "language": "CA",
+      "statement": "Per què NO s'ha de col·locar la gàbia d'un ocell a la cuina ni davant d'una finestra amb corrents d'aire?",
+      "options": ["Perquè als ocells no els agrada la llum", "A la cuina hi ha vapors tòxics i canvis bruscos de temperatura, i els corrents refreden els ocells", "Perquè mirarien massa la televisió"],
+      "correctIndex": 1,
+      "educationalTip": "Situa la gàbia recolzada contra una paret en una sala lluminosa i social perquè se senti protegit i acompanyat."
+    },
+    {
+      "category": "BIRDS",
+      "language": "CA",
+      "statement": "Quina cotorra asiàtica és famosa perquè els mascles desenvolupen un collar negre i rosat al coll entre els 18 i 36 mesos?",
+      "options": ["Cotorra de Kramer (Psittacula krameri)", "Periquito comú", "Inseparable"],
+      "correctIndex": 0,
+      "educationalTip": "Les cotorres de Kramer són grans imitadores vocals que gaudeixen amb l'ensinistrament en positiu diari."
+    },
+    {
+      "category": "BIRDS",
+      "language": "CA",
+      "statement": "Per què molts veterinaris d'exòtics recomanen mantenir les plomes de vol senceres sempre que l'entorn sigui segur?",
+      "options": ["Per estalviar tisores", "Volar afavoreix la salut cardiovascular, el to muscular i la confiança psicològica de l'ocell", "Perquè les plomes no tornen a créixer"],
+      "correctIndex": 1,
+      "educationalTip": "Volar és l'exercici natural de les aus: adaptar una habitació segura permet que exercitin les ales."
+    },
+    {
+      "category": "BIRDS",
+      "language": "CA",
+      "statement": "Què és la 'muda' en els ocells?",
+      "options": ["Una malaltia bacteriana de la pell", "La renovació natural i periòdica de les plomes velles per plomes noves", "Un estat d'hibernació hivernal"],
+      "correctIndex": 1,
+      "educationalTip": "Durant la muda, una bona proteïna, banys freqüents i carícies suaus al cap alleugen la picor de les plomes noves."
+    },
+    {
+      "category": "BIRDS",
+      "language": "CA",
+      "statement": "Com s'anomena l'obertura posterior única dels ocells on desemboquen els aparells digestiu, urinari i reproductor?",
+      "options": ["El pap", "La cloaca", "La siringe"],
+      "correctIndex": 1,
+      "educationalTip": "Observar diàriament les deposicions (femta, urats blancs i orina transparent) ajuda a vigilar la seva salut."
+    },
+    {
+      "category": "BIRDS",
+      "language": "CA",
+      "statement": "Per què les cordes de cotó desfilades o refugis de tela poden ser perillosos si un ocell els rosega?",
+      "options": ["Perquè perden color", "Els fils solts es poden enredar als dits o empassar-se i causar obstruccions greus al pap", "Perquè als ocells no els agraden els teixits tous"],
+      "correctIndex": 1,
+      "educationalTip": "Revisa les joguines de corda sovint i retalla els fils solts, o tria fusta natural, espart i cuir."
+    },
+    {
+      "category": "BIRDS",
+      "language": "CA",
+      "statement": "Quina cotorra sud-americana destaca pel plomatge groc i taronja brillant i pels seus crits d'estol potents i entusiastes?",
+      "options": ["Conure del sol (Aratinga solstitialis)", "Conure de galtes verdes", "Periquito comú"],
+      "correctIndex": 0,
+      "educationalTip": "Informa't sempre del volum vocal natural d'una espècie abans d'adoptar-la, especialment si vius en un pis."
+    },
+    {
+      "category": "BIRDS",
+      "language": "CA",
+      "statement": "Com alimenten els pares els pollets acabats de néixer en espècies nidícoles com lloros i pinsans?",
+      "options": ["Donant-los llavors senceres i dures", "Regurgitant aliment estovat i nutritiu des del pap directament al bec del pollet", "Els pollets mengen pinso sòlid des del primer dia"],
+      "correctIndex": 1,
+      "educationalTip": "La cria a mà requereix formació especialitzada per evitar cremades al pap o aspiracions."
+    },
+    {
+      "category": "BIRDS",
+      "language": "CA",
+      "statement": "Què indica una cacatua o una nimfa quan aixeca ben dreta la seva cresta de plomes?",
+      "options": ["Que està adormida", "Que està alerta, sorpresa, curiosa o emocionada", "Que té infecció d'oïda"],
+      "correctIndex": 1,
+      "educationalTip": "Una cresta relaxada i lleugerament inclinada enrere indica tranquil·litat i comoditat."
+    },
+    {
+      "category": "BIRDS",
+      "language": "CA",
+      "statement": "Per què s'han de retirar les fruites i verdures fresques de la gàbia al cap d'unes hores?",
+      "options": ["Perquè els ocells només mengen de nit", "Els aliments frescos humits es fan malbé ràpidament a temperatura ambient i generen bacteris o floridura", "Perquè perden el color"],
+      "correctIndex": 1,
+      "educationalTip": "Serveix la verdura fresca al matí i retira les restes al cap de 2 a 4 hores."
+    },
+    {
+      "category": "BIRDS",
+      "language": "CA",
+      "statement": "Quin sentit sol estar MENYS desenvolupat en la majoria de lloros en comparació amb els mamífers?",
+      "options": ["La visió en color", "El sentit de l'olfacte", "L'oïda"],
+      "correctIndex": 1,
+      "educationalTip": "Els ocells es guien principalment per una vista i una oïda extraordinàries."
+    },
+    {
+      "category": "BIRDS",
+      "language": "CA",
+      "statement": "Què és el 'picatge de plomes' (arrencar-se les plomes) en lloros en captivitat?",
+      "options": ["La muda estacional normal", "Una conducta d'estrès, avorriment, problema mèdic o manca d'enriquiment que porta l'ocell a danyar-se el plomatge", "Preparar el niu"],
+      "correctIndex": 1,
+      "educationalTip": "Cal descartar primer paràsits, infeccions o carències nutricionals amb un veterinari d'exòtics."
+    },
+    {
+      "category": "BIRDS",
+      "language": "CA",
+      "statement": "Quin lloro africà tranquil i afectuós es reconeix pel cap gris fosc, la panxa groga brillant i el caràcter assossegat?",
+      "options": ["Lloro del Senegal", "Guacamai", "Cacatua de cresta groga"],
+      "correctIndex": 0,
+      "educationalTip": "Els lloros del gènere Poicephalus (com el del Senegal) són bons companys de pis pel seu volum vocal moderat."
+    },
+    {
+      "category": "BIRDS",
+      "language": "CA",
+      "statement": "Per què els ocells mouen el cap amunt i avall (head bobbing)?",
+      "options": ["Perquè tenen singlot", "Per calcular distàncies (percepció de profunditat), expressar alegria o demanar atenció social", "Per estirar les ales"],
+      "correctIndex": 1,
+      "educationalTip": "Com que tenen els ulls als costats del cap, moure'l els ajuda a mesurar distàncies abans de saltar o volar."
+    },
+    {
+      "category": "BIRDS",
+      "language": "CA",
+      "statement": "Quin especialista veterinari és el més indicat per atendre ocells de companyia?",
+      "options": ["Qualsevol ramader", "Un veterinari especialista en animals exòtics i aus", "Un dentista humà"],
+      "correctIndex": 1,
+      "educationalTip": "Localitza un veterinari d'exòtics prop de casa abans d'una urgència i fes-li revisions anuals."
+    },
+    {
+      "category": "BIRDS",
+      "language": "CA",
+      "statement": "Quines begudes habituals a casa són tòxiques per als ocells de companyia?",
+      "options": ["Aigua filtrada", "Cafè, te, refrescos amb cafeïna i alcohol", "Aigua fresca neta"],
+      "correctIndex": 1,
+      "educationalTip": "La cafeïna i l'alcohol afecten ràpidament el cor i el sistema nerviós de les aus: ofereix només aigua neta."
+    },
+    {
+      "category": "BIRDS",
+      "language": "CA",
+      "statement": "Com mantenen els ocells el bec desgastat de manera natural perquè no creixi en excés?",
+      "options": ["Rosegant fusta dura, ossos de sípia i fregant el bec contra perxes naturals", "El bec no creix mai", "Remullant el bec en aigua"],
+      "correctIndex": 0,
+      "educationalTip": "Un bec excessivament llarg pot indicar problemes hepàtics o nutricionals i l'ha de revisar un veterinari."
+    },
+    {
+      "category": "BIRDS",
+      "language": "CA",
+      "statement": "Quin petit ocell australià emet un suau so semblant a un 'bip-bip' i és molt popular entre principiants?",
+      "options": ["Diamant mandarí", "Lloro gris africà", "Conure del sol"],
+      "correctIndex": 0,
+      "educationalTip": "Els diamants mandarins són molt sociables i han de viure sempre en parella o en grup, mai sols."
+    },
+    {
+      "category": "BIRDS",
+      "language": "CA",
+      "statement": "Què és l'entrenament amb 'target' (punter) en l'educació positiva d'aus?",
+      "options": ["Ensenyar l'ocell a tocar suaument la punta d'un bastonet per rebre un premi", "Llançar joguines a una diana", "Retallar plomes de vol"],
+      "correctIndex": 0,
+      "educationalTip": "El 'target training' permet guiar un ocell tímid cap a la bàscula o el transportí sense estrès."
+    },
+    {
+      "category": "BIRDS",
+      "language": "CA",
+      "statement": "Per què els gats i els gossos suposen un risc greu per als ocells domèstics encara que semblin tranquils?",
+      "options": ["Perquè els ocells tenen al·lèrgia al pèl", "La saliva dels mamífers conté bacteris Pasteurella mortals per a les aus fins i tot en una esgarrapada mínima", "Perquè els ocells espanten els gossos"],
+      "correctIndex": 1,
+      "educationalTip": "Mantén sempre els ocells en una habitació separada i segura quan hi hagi gats o gossos a casa."
+    },
+    {
+      "category": "BIRDS",
+      "language": "CA",
+      "statement": "Quin lloro sud-americà tranquil i robust és conegut pel caràcter assossegat i per emetre un bufec suau quan s'espanta?",
+      "options": ["Lloro Pionus", "Periquito", "Canari"],
+      "correctIndex": 0,
+      "educationalTip": "Els lloros Pionus són apreciats pel seu temperament dolç i equilibrat."
+    },
+    {
+      "category": "BIRDS",
+      "language": "CA",
+      "statement": "Amb quin material convé cobrir la safata inferior de la gàbia d'un ocell?",
+      "options": ["Sorra perfumada per a gats", "Paper de diari llis, paper d'estrassa o paper absorbent per poder vigilar les deposicions cada dia", "Encenalls de cedre o pi aromàtic"],
+      "correctIndex": 1,
+      "educationalTip": "Evita encenalls aromàtics i sorres amb pols, ja que irriten les vies respiratòries dels ocells."
+    },
+    {
+      "category": "BIRDS",
+      "language": "CA",
+      "statement": "Com expressen benestar els ocells a través del plomatge?",
+      "options": ["Arrencant-se les plomes", "Fent una sacsejada suau de tot el plomatge i esponjant-se còmodament a la perxa", "Mantenint les ales obertes i rígides"],
+      "correctIndex": 1,
+      "educationalTip": "Una sacsejada suau de plomes seguida de grinyol de bec indica que el teu ocell se sent plenament segur."
+    },
+    {
+      "category": "BIRDS",
+      "language": "CA",
+      "statement": "Per què adoptar un lloro adult en un refugi d'aus sol ser una opció excel·lent?",
+      "options": ["Perquè els lloros adults viuen poc", "La seva personalitat adulta ja està definida, molts ja són sociables i el refugi t'ajuda a trobar el company ideal", "Perquè no necessiten gàbia"],
+      "correctIndex": 1,
+      "educationalTip": "Milers de lloros afectuosos esperen en santuaris i protectores una llar pacient i responsable."
+    },
+    {
+      "category": "BIRDS",
+      "language": "CA",
+      "statement": "Quin és l'element més important per cuidar qualsevol ocell de companyia?",
+      "options": ["Una gàbia daurada molt cara", "Paciència diària, enriquiment mental, alimentació fresca i companyia respectuosa", "Ensenyar-lo a parlar"],
+      "correctIndex": 1,
+      "educationalTip": "Els ocells són animals d'estol: per al teu ocell de companyia, tu ets el seu estol!"
+    },
+    {
+      "category": "BIRDS",
+      "language": "CA",
+      "statement": "Quina petita cotorra sud-americana afectuosa és coneguda pel seu volum moderat en comparació amb altres conures i la cua granat?",
+      "options": ["Conure de galtes verdes (Pyrrhura molinae)", "Cotorra de la Patagònia", "Conure de cap blau"],
+      "correctIndex": 0,
+      "educationalTip": "Les conures de galtes verdes són juganeres i molt afectuoses, ideals per a pisos."
+    },
+    {
+      "category": "BIRDS",
+      "language": "CA",
+      "statement": "Per què s'han de treure les llavors i pinyols de fruites (com poma, cirera o préssec) abans de donar-les als ocells?",
+      "options": ["Perquè són massa àcids", "Contenen compostos cianogènics que alliberen cianur tòxic en digerir-se", "Perquè taquen les plomes"],
+      "correctIndex": 1,
+      "educationalTip": "Els talls de poma són un premi saludable i cruixent un cop retirades totes les llavors i el cor."
+    },
+    {
+      "category": "BIRDS",
+      "language": "CA",
+      "statement": "Què és l''aloempolainament' (allopreening) entre aus que conviuen juntes?",
+      "options": ["Barallar-se per les perxes", "Netejar-se mútuament amb suavitat les plomes del cap i del coll (on no arriben soles) per reforçar el vincle", "Mudar les plomes de vol"],
+      "correctIndex": 1,
+      "educationalTip": "Quan un lloro acota el cap perquè li rasquis suaument les plomes noves, t'està convidant a empolainar-lo."
+    },
+    {
+      "category": "BIRDS",
+      "language": "CA",
+      "statement": "Per què és perillós adormir-se al llit o al sofà amb un ocell petit fora de la gàbia?",
+      "options": ["Perquè els ocells ronquen fort", "Una persona adormida es pot girar sense voler i aixafar o ofegar l'ocell", "Perquè els ocells roben les mantes"],
+      "correctIndex": 1,
+      "educationalTip": "Torna sempre el teu ocell a la seguretat de la seva gàbia abans de fer una migdiada o anar a dormir."
+    },
+    {
+      "category": "BIRDS",
+      "language": "CA",
+      "statement": "Quina cotorra australiana acolorida es reconeix per la panxa rosada, les ales turquesa i el caràcter pacífic?",
+      "options": ["Periquito de Bourke (Neopsephotus bourkii)", "Guacamai escarlata", "Lloro amazònic de cap groc"],
+      "correctIndex": 0,
+      "educationalTip": "Els periquitos de Bourke són actius a l'alba i al capvespre i emeten un refilet suau i melodiós."
+    },
+    {
+      "category": "BIRDS",
+      "language": "CA",
+      "statement": "Quin és l'objectiu de la 'conversió a pinso' quan s'adopta un ocell alimentat només amb llavors?",
+      "options": ["Canviar el color de la gàbia", "Fer una transició gradual cap a pinso formulat equilibrat i verdures per prevenir el fetge gras", "Ensenyar l'ocell a nedar"],
+      "correctIndex": 1,
+      "educationalTip": "Fes el canvi de dieta a poc a poc durant diverses setmanes controlant el pes i les deposicions."
+    },
+    {
+      "category": "BIRDS",
+      "language": "CA",
+      "statement": "Per què els lloros de vegades es pengen cap per avall del sostre de la gàbia batent les ales amb força?",
+      "options": ["Perquè s'han quedat enganxats", "És una explosió d'alegria, exercici muscular i joc", "Perquè intenten vèncer la gravetat"],
+      "correctIndex": 1,
+      "educationalTip": "Batre les ales exercita la musculatura pectoral i ajuda els ocells d'interior a cremar energia."
+    },
+    {
+      "category": "BIRDS",
+      "language": "CA",
+      "statement": "Quins productes de neteja domèstics NO s'han de fer servir mai prop dels ocells de companyia?",
+      "options": ["Aigua tèbia i vinagre blanc diluït", "Lleixiu, amoníac, netejador de forns i desinfectants en aerosol", "Sabó neutre sense perfum"],
+      "correctIndex": 1,
+      "educationalTip": "Els vapors químics forts poden danyar mortalment els sacs aeris d'un ocell en pocs minuts."
+    },
+    {
+      "category": "BIRDS",
+      "language": "CA",
+      "statement": "Per a què serveix un 'arnès de vol segur' per a aus?",
+      "options": ["Per passejar un ocell sota l'aigua", "Per sortir a l'exterior amb un lloro entrenat perquè prengui el sol i l'aire fresc sense risc que s'escapi volant", "Per evitar que l'ocell mengi"],
+      "correctIndex": 1,
+      "educationalTip": "Acostuma l'ocell gradualment a l'arnès dins de casa amb premis abans de sortir mai al carrer."
+    },
+    {
+      "category": "BIRDS",
+      "language": "CA",
+      "statement": "Per què els ocells tenen un metabolisme molt més ràpid i una temperatura corporal més alta (uns 40–42 °C) que els humans?",
+      "options": ["Perquè tenen un pelatge espès", "El vol requereix una despesa energètica enorme que impulsa un ritme cardíac, respiratori i digestiu accelerat", "Perquè no dormen mai"],
+      "correctIndex": 1,
+      "educationalTip": "Pel seu metabolisme ràpid, els ocells han de tenir aliment fresc disponible durant tot el dia."
+    }
+  ]
+}

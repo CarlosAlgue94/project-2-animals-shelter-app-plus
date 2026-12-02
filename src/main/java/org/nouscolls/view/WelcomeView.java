@@ -43,7 +43,7 @@ public class WelcomeView {
         // Center card
         VBox card = new VBox(16);
         card.getStyleClass().add("card");
-        card.setMaxWidth(520);
+        card.setMaxWidth(560);
         card.setAlignment(Pos.CENTER_LEFT);
 
         Label title = new Label(I18nManager.get("app.title"));
@@ -59,11 +59,12 @@ public class WelcomeView {
         TextField usernameField = new TextField(quizService.getCurrentUsername());
         usernameField.setPromptText(I18nManager.get("welcome.username.prompt"));
 
-        // Category radio buttons
+        // Category radio buttons (5 categories in FlowPane)
         Label catLabel = new Label(I18nManager.get("welcome.category.label"));
         catLabel.getStyleClass().add("section-label");
 
         ToggleGroup catGroup = new ToggleGroup();
+
         RadioButton rbDogs = new RadioButton(I18nManager.get("cat.dogs"));
         rbDogs.setUserData("DOGS");
         rbDogs.setToggleGroup(catGroup);
@@ -76,13 +77,23 @@ public class WelcomeView {
         rbBirds.setUserData("BIRDS");
         rbBirds.setToggleGroup(catGroup);
 
+        RadioButton rbSmallMammals = new RadioButton(I18nManager.get("cat.small_mammals"));
+        rbSmallMammals.setUserData("SMALL_MAMMALS");
+        rbSmallMammals.setToggleGroup(catGroup);
+
+        RadioButton rbReptiles = new RadioButton(I18nManager.get("cat.reptiles_amphibians"));
+        rbReptiles.setUserData("REPTILES_AMPHIBIANS");
+        rbReptiles.setToggleGroup(catGroup);
+
         switch (quizService.getCurrentCategory()) {
             case "CATS" -> rbCats.setSelected(true);
             case "BIRDS" -> rbBirds.setSelected(true);
+            case "SMALL_MAMMALS" -> rbSmallMammals.setSelected(true);
+            case "REPTILES_AMPHIBIANS" -> rbReptiles.setSelected(true);
             default -> rbDogs.setSelected(true);
         }
 
-        HBox catBox = new HBox(20, rbDogs, rbCats, rbBirds);
+        FlowPane catBox = new FlowPane(20, 10, rbDogs, rbCats, rbBirds, rbSmallMammals, rbReptiles);
 
         // Question amount spinner (5 to 20)
         Label amountLabel = new Label(I18nManager.get("welcome.amount.label"));

@@ -1,0 +1,804 @@
+{
+  "questions": [
+    {
+      "category": "SMALL_MAMMALS",
+      "language": "EN",
+      "statement": "What should make up about 80–85% of an adult domestic rabbit's daily diet?",
+      "options": ["Sweet fruit and carrots", "Unlimited grass hay (such as Timothy or orchard hay)", "Dry muesli seed mix"],
+      "correctIndex": 1,
+      "educationalTip": "Unlimited hay wears down a rabbit's continuously growing teeth and keeps their digestive tract moving properly."
+    },
+    {
+      "category": "SMALL_MAMMALS",
+      "language": "EN",
+      "statement": "Which essential vitamin are guinea pigs unable to synthesize on their own, requiring daily supplementation through fresh vegetables?",
+      "options": ["Vitamin C", "Vitamin D", "Vitamin K"],
+      "correctIndex": 0,
+      "educationalTip": "Bell peppers, dark leafy greens, and guinea pig pellets fortified with stabilized Vitamin C prevent scurvy."
+    },
+    {
+      "category": "SMALL_MAMMALS",
+      "language": "EN",
+      "statement": "How do chinchillas keep their ultra-dense fur clean and free of excess oils?",
+      "options": ["By swimming in warm water baths", "By rolling in fine volcanic dust baths several times a week", "By licking themselves like cats"],
+      "correctIndex": 1,
+      "educationalTip": "Never get a chinchilla wet with water—their dense fur traps moisture and can develop severe fungal infections."
+    },
+    {
+      "category": "SMALL_MAMMALS",
+      "language": "EN",
+      "statement": "What is 'GI stasis' (gastrointestinal stasis) in rabbits and guinea pigs?",
+      "options": ["A harmless afternoon nap", "A life-threatening slowdown or stoppage of gut movement requiring immediate veterinary care", "Normal seasonal shedding"],
+      "correctIndex": 1,
+      "educationalTip": "If a rabbit or guinea pig stops eating or producing droppings for more than 8–12 hours, treat it as an emergency."
+    },
+    {
+      "category": "SMALL_MAMMALS",
+      "language": "EN",
+      "statement": "Why must hamsters never be housed together in pairs or groups as adults (especially Syrian hamsters)?",
+      "options": ["They share food too generously", "Syrian hamsters are strictly solitary and will fight violently, often to the death", "They sleep at opposite hours"],
+      "correctIndex": 1,
+      "educationalTip": "Always house Syrian hamsters individually in spacious enclosures with deep burrowing bedding."
+    },
+    {
+      "category": "SMALL_MAMMALS",
+      "language": "EN",
+      "statement": "What does a happy rabbit express when it leaps into the air and twists its body mid-jump (a 'binky')?",
+      "options": ["Pure joy and excitement", "Severe stomach pain", "Aggression toward predators"],
+      "correctIndex": 0,
+      "educationalTip": "Providing non-slip rugs and plenty of floor space encourages rabbits to run and binky safely."
+    },
+    {
+      "category": "SMALL_MAMMALS",
+      "language": "EN",
+      "statement": "Why are exercise wheels with wire mesh or metal rungs dangerous for hamsters, mice, and rats?",
+      "options": ["They squeak too loudly", "Toes and tails can get caught in the gaps, causing fractures or 'bumblefoot'", "Rodents cannot run on metal"],
+      "correctIndex": 1,
+      "educationalTip": "Choose a large, solid-surface running wheel so your pet's spine stays straight while running."
+    },
+    {
+      "category": "SMALL_MAMMALS",
+      "language": "EN",
+      "statement": "What are 'cecotropes' in rabbits and guinea pigs?",
+      "options": ["A type of ear parasite", "Nutrient-rich soft droppings that they re-ingest directly to absorb vital B vitamins and proteins", "Bladder stones"],
+      "correctIndex": 1,
+      "educationalTip": "Eating cecotropes is completely normal and essential for hindgut-fermenting herbivores."
+    },
+    {
+      "category": "SMALL_MAMMALS",
+      "language": "EN",
+      "statement": "Why are cedar and pine wood shavings unsafe as bedding for small mammals?",
+      "options": ["They are too expensive", "Aromatic phenols in softwoods irritate respiratory tracts and can cause liver damage", "Small mammals eat all of it"],
+      "correctIndex": 1,
+      "educationalTip": "Use dust-free paper bedding, aspen shavings, or fleece liners instead."
+    },
+    {
+      "category": "SMALL_MAMMALS",
+      "language": "EN",
+      "statement": "What sound do guinea pigs make when they are excited—such as hearing the fridge door open or crinkling vegetable bags?",
+      "options": ["'Wheek-wheek!' whistling", "Barking", "Hissing"],
+      "correctIndex": 0,
+      "educationalTip": "Guinea pigs are highly social herd animals and should almost always be kept in same-sex or neutered pairs."
+    },
+    {
+      "category": "SMALL_MAMMALS",
+      "language": "EN",
+      "statement": "What is the scientific classification of domestic rabbits?",
+      "options": ["Rodents", "Lagomorphs (order Lagomorpha)", "Marsupials"],
+      "correctIndex": 1,
+      "educationalTip": "Unlike rodents, lagomorphs have two pairs of upper incisors (a smaller pair tucked behind the front pair)."
+    },
+    {
+      "category": "SMALL_MAMMALS",
+      "language": "EN",
+      "statement": "Why must ferrets eat a strict high-protein, high-fat meat-based diet with no plant fiber or sugars?",
+      "options": ["They are obligate carnivores with a very short digestive tract", "They are allergic to water", "Plants turn their fur green"],
+      "correctIndex": 0,
+      "educationalTip": "Never feed fruit, vegetables, grains, or sugary treats to ferrets—they cannot digest complex carbohydrates."
+    },
+    {
+      "category": "SMALL_MAMMALS",
+      "language": "EN",
+      "statement": "Why are plastic 'hamster balls' (enclosed rolling balls) discouraged by modern small-animal welfare experts?",
+      "options": ["They roll too slowly", "Poor ventilation, lack of sensory cues, trapped toes in air slots, and inability to stop or access water cause stress", "Hamsters prefer square balls"],
+      "correctIndex": 1,
+      "educationalTip": "Set up a secure playpen with tunnels and hideouts for safe out-of-cage exploration instead."
+    },
+    {
+      "category": "SMALL_MAMMALS",
+      "language": "EN",
+      "statement": "How long can a well-cared-for indoor domestic rabbit live?",
+      "options": ["1 to 2 years", "8 to 12+ years", "3 to 4 years"],
+      "correctIndex": 1,
+      "educationalTip": "Adopting a rabbit is a decade-long commitment—always house rabbits indoors where they are safe and social."
+    },
+    {
+      "category": "SMALL_MAMMALS",
+      "language": "EN",
+      "statement": "Why is spaying female rabbits especially important for their health?",
+      "options": ["It changes their ear shape", "Unspayed female rabbits have a very high risk (up to 60–80%) of developing uterine cancer by age 4–5", "It makes them nocturnal"],
+      "correctIndex": 1,
+      "educationalTip": "Spaying and neutering also reduces territorial spraying and allows rabbits to bond peacefully with a companion."
+    },
+    {
+      "category": "SMALL_MAMMALS",
+      "language": "EN",
+      "statement": "What is 'popcorning' in guinea pigs?",
+      "options": ["Eating popped corn", "Sudden vertical jumps and twists in the air when feeling happy and playful", "Sneezing repeatedly"],
+      "correctIndex": 1,
+      "educationalTip": "Young guinea pigs popcorn frequently when given fresh hay or clean fleece bedding."
+    },
+    {
+      "category": "SMALL_MAMMALS",
+      "language": "EN",
+      "statement": "Why do rabbits have fragile skeletons compared to their powerful hind-leg muscles?",
+      "options": ["Their bones are made of cartilage", "Lightweight bones aid quick escape from predators, so improper lifting without hindquarter support can injure their spine", "They have no ribs"],
+      "correctIndex": 1,
+      "educationalTip": "Most rabbits dislike being picked up; sit on the floor at their level so they can approach you voluntarily."
+    },
+    {
+      "category": "SMALL_MAMMALS",
+      "language": "EN",
+      "statement": "Which sociable, intelligent rodent is known for bonding closely with humans, learning tricks, and requiring same-sex companions?",
+      "options": ["Fancy rat", "Syrian hamster", "Wild chipmunk"],
+      "correctIndex": 0,
+      "educationalTip": "Pet rats are clean, affectionate, and thrive in multi-level wire cages with hammocks and foraging toys."
+    },
+    {
+      "category": "SMALL_MAMMALS",
+      "language": "EN",
+      "statement": "What temperature range is dangerously hot for chinchillas and rabbits, risking fatal heatstroke?",
+      "options": ["Above 25–27 °C (77–80 °F)", "15 °C (59 °F)", "10 °C (50 °F)"],
+      "correctIndex": 0,
+      "educationalTip": "Chinchillas need cool rooms (15–20 °C); frozen ceramic tiles or marble slabs help small pets stay cool in summer."
+    },
+    {
+      "category": "SMALL_MAMMALS",
+      "language": "EN",
+      "statement": "How deep should burrowing substrate be for hamsters and gerbils?",
+      "options": ["1 centimeter", "At least 15–25 cm (6–10 inches) so they can dig natural tunnels and chambers", "No bedding at all"],
+      "correctIndex": 1,
+      "educationalTip": "Deep paper-and-hay bedding holds burrow shapes and dramatically reduces bar-chewing stress."
+    },
+    {
+      "category": "SMALL_MAMMALS",
+      "language": "EN",
+      "statement": "Why are rabbits unable to vomit?",
+      "options": ["They have no stomach", "A very tight muscular valve (cardiac sphincter) at the stomach entrance prevents reverse flow", "They swallow food whole"],
+      "correctIndex": 1,
+      "educationalTip": "Because rabbits cannot vomit hairballs, daily brushing and unlimited hay are vital to prevent blockages."
+    },
+    {
+      "category": "SMALL_MAMMALS",
+      "language": "EN",
+      "statement": "What does it mean when a rabbit thumps its hind foot loudly on the floor?",
+      "options": ["It wants to dance", "It is signaling alarm, fear, or warning other rabbits of perceived danger", "It is sleepy"],
+      "correctIndex": 1,
+      "educationalTip": "Speak softly and remove unfamiliar scents or loud noises to help a startled rabbit feel safe again."
+    },
+    {
+      "category": "SMALL_MAMMALS",
+      "language": "EN",
+      "statement": "Which small nocturnal mammal has a coat of keratin spines and curls into a tight ball when frightened?",
+      "options": ["African pygmy hedgehog", "Degu", "Sugar glider"],
+      "correctIndex": 0,
+      "educationalTip": "African pygmy hedgehogs require warm ambient temperatures (22–26 °C) so they do not attempt dangerous torpor."
+    },
+    {
+      "category": "SMALL_MAMMALS",
+      "language": "EN",
+      "statement": "Why should sugary yogurt drops and seed-and-honey treat sticks be avoided for rabbits, guinea pigs, and chinchillas?",
+      "options": ["They are too hard to bite", "Excess sugar and starch disrupt gut bacteria and can trigger fatal digestive upset or diabetes", "They turn teeth blue"],
+      "correctIndex": 1,
+      "educationalTip": "Offer dried herbs, dandelion leaves, or a tiny piece of fresh berry as healthy treats instead."
+    },
+    {
+      "category": "SMALL_MAMMALS",
+      "language": "EN",
+      "statement": "What is 'bruxing' (soft tooth-purring) in rats and rabbits?",
+      "options": ["Grinding teeth loudly in agony", "Gentle rhythmic tooth-chattering that signals contentment and relaxation", "Sharpening incisors on metal"],
+      "correctIndex": 1,
+      "educationalTip": "When a rat is super happy, bruxing may even make its eyes vibrate slightly ('boggling')."
+    },
+    {
+      "category": "SMALL_MAMMALS",
+      "language": "EN",
+      "statement": "Why do ferrets perform the 'weasel war dance' (bouncing sideways with an arched back and puffed tail)?",
+      "options": ["They are injured", "They are excited, playful, and inviting interaction", "They are trying to fly"],
+      "correctIndex": 1,
+      "educationalTip": "Ferrets need at least 4 hours daily outside their cage in a ferret-proofed room."
+    },
+    {
+      "category": "SMALL_MAMMALS",
+      "language": "EN",
+      "statement": "Why should iceberg lettuce be avoided for rabbits and guinea pigs?",
+      "options": ["It contains too much protein", "It has almost zero nutritional value and high water content that can cause loose stools", "It is spicy"],
+      "correctIndex": 1,
+      "educationalTip": "Choose dark leafy greens like romaine, green leaf lettuce, cilantro, and parsley instead."
+    },
+    {
+      "category": "SMALL_MAMMALS",
+      "language": "EN",
+      "statement": "Which desert-adapted social rodent from Mongolia has a long tufted tail and loves digging extensive tunnel systems?",
+      "options": ["Mongolian gerbil", "Guinea pig", "Hedgehog"],
+      "correctIndex": 0,
+      "educationalTip": "Gerbils should live in bonded pairs in deep glass tanks filled with cardboard tubes and burrowing substrate."
+    },
+    {
+      "category": "SMALL_MAMMALS",
+      "language": "EN",
+      "statement": "What is 'pododermatitis' (sore hocks) in rabbits and guinea pigs?",
+      "options": ["An ear infection", "Painful inflammation and ulcers on the bottom of the feet caused by wire cage floors or damp bedding", "Overgrown front teeth"],
+      "correctIndex": 1,
+      "educationalTip": "Never house rabbits or guinea pigs on wire-bottom cages—use solid floors with soft mats or litter trays."
+    },
+    {
+      "category": "SMALL_MAMMALS",
+      "language": "EN",
+      "statement": "Why do rabbits have a blind spot directly in front of their nose?",
+      "options": ["Their eyes sit on the sides of their head to give nearly 360-degree predator awareness", "They have no pupils", "Their ears cover their eyes"],
+      "correctIndex": 0,
+      "educationalTip": "Approach a rabbit slightly from the side rather than reaching straight toward its nose."
+    },
+    {
+      "category": "SMALL_MAMMALS",
+      "language": "EN",
+      "statement": "What is 'chinning' in rabbits?",
+      "options": ["Doing pull-ups", "Rubbing their chin on objects and people to deposit scent from submandibular glands as a sign of ownership and familiarity", "Scratching an itch"],
+      "correctIndex": 1,
+      "educationalTip": "If a rabbit chins your hand or shoe, it is claiming you as part of its safe territory!"
+    },
+    {
+      "category": "SMALL_MAMMALS",
+      "language": "EN",
+      "statement": "Which Chilean rodent is diurnal (active during the day), highly social, and prone to diabetes if fed sugary foods?",
+      "options": ["Degu", "Syrian hamster", "Sugar glider"],
+      "correctIndex": 0,
+      "educationalTip": "Degus require a strict low-sugar, high-fiber hay and herb diet plus dust baths like chinchillas."
+    },
+    {
+      "category": "SMALL_MAMMALS",
+      "language": "EN",
+      "statement": "Why is 'trancing' (flipping a rabbit onto its back so it freezes) discouraged by rabbit welfare experts?",
+      "options": ["It makes the rabbit dizzy", "It triggers a fear-induced tonic immobility ('playing dead') response that causes high stress and heart rate spikes", "It stains their back fur"],
+      "correctIndex": 1,
+      "educationalTip": "Keep all four paws supported or hold a rabbit upright against your chest when trimming nails."
+    },
+    {
+      "category": "SMALL_MAMMALS",
+      "language": "EN",
+      "statement": "Can domestic rabbits be litter-box trained like cats?",
+      "options": ["No, never", "Yes—rabbits naturally choose one or two corners to eliminate and easily learn to use a hay-filled litter box", "Only if kept outdoors"],
+      "correctIndex": 1,
+      "educationalTip": "Place a rack of fresh hay right next to or inside the litter box, as rabbits love munching while using the box."
+    },
+    {
+      "category": "SMALL_MAMMALS",
+      "language": "EN",
+      "statement": "Why are pet rats especially prone to respiratory infections if kept on dusty bedding or in poorly ventilated tanks?",
+      "options": ["They have gills", "Most pet rats carry Mycoplasma pulmonis, which flares up when exposed to ammonia buildup or dust", "They breathe through their tails"],
+      "correctIndex": 1,
+      "educationalTip": "House rats in well-ventilated wire cages rather than glass aquariums and clean bedding frequently."
+    },
+    {
+      "category": "SMALL_MAMMALS",
+      "language": "EN",
+      "statement": "What is the purpose of a hamster's large expandable cheek pouches?",
+      "options": ["Storing water for weeks", "Transporting dry seeds, grains, and nesting material back to their underground burrow", "Making louder squeaks"],
+      "correctIndex": 1,
+      "educationalTip": "Avoid sticky treats like peanut butter for hamsters, as they can get stuck inside cheek pouches and cause infection."
+    },
+    {
+      "category": "SMALL_MAMMALS",
+      "language": "EN",
+      "statement": "Why should electrical cords be covered with protective tubing in any room where rabbits, ferrets, or rodents roam?",
+      "options": ["Cords attract dust", "Chewing live wires can cause severe oral burns or fatal electrocution", "Pets trip over them"],
+      "correctIndex": 1,
+      "educationalTip": "Bunny-proofing with plastic cord protectors and baseboards keeps free-roaming pets safe."
+    },
+    {
+      "category": "SMALL_MAMMALS",
+      "language": "EN",
+      "statement": "How long do guinea pigs typically live with proper indoor housing and Vitamin C nutrition?",
+      "options": ["1 to 2 years", "5 to 8 years", "15 to 20 years"],
+      "correctIndex": 1,
+      "educationalTip": "Guinea pigs need spacious flat cages (such as C&C grids) rather than tiny pet-store cages."
+    },
+    {
+      "category": "SMALL_MAMMALS",
+      "language": "EN",
+      "statement": "What should you do if a rabbit or guinea pig's front incisors or cheek teeth become overgrown?",
+      "options": ["Trim them yourself with human nail clippers", "Have an exotic veterinarian safely file or trim them under proper equipment—never clip teeth at home", "Feed only soft banana"],
+      "correctIndex": 1,
+      "educationalTip": "Home clipping can shatter teeth down to the root and cause painful jaw abscesses."
+    },
+    {
+      "category": "SMALL_MAMMALS",
+      "language": "EN",
+      "statement": "What is 'self-anointing' in African pygmy hedgehogs?",
+      "options": ["Taking a shower", "Licking a novel scent until frothy saliva forms and spreading it onto their quills", "Shedding spines"],
+      "correctIndex": 1,
+      "educationalTip": "Self-anointing is a completely normal hedgehog behavior when encountering new smells or tastes."
+    },
+    {
+      "category": "SMALL_MAMMALS",
+      "language": "EN",
+      "statement": "Why do ferrets sleep so deeply that owners sometimes experience the 'ferret dead sleep'?",
+      "options": ["They are hibernating for winter", "Ferrets sleep 14–18 hours a day and enter very deep REM sleep where they may stay limp for a few moments when picked up", "They are sick"],
+      "correctIndex": 1,
+      "educationalTip": "Gently stroke a deeply sleeping ferret and give it a minute to wake up slowly."
+    },
+    {
+      "category": "SMALL_MAMMALS",
+      "language": "EN",
+      "statement": "Why should alfalfa hay be fed mainly to young growing rabbits/guinea pigs rather than healthy adults?",
+      "options": ["Adults dislike the taste", "Alfalfa is a legume high in calcium and protein, which can lead to obesity and bladder sludge in adult pets", "Alfalfa has thorns"],
+      "correctIndex": 1,
+      "educationalTip": "Switch rabbits and guinea pigs from alfalfa to grass hays (Timothy, orchard, meadow) around 6–7 months of age."
+    },
+    {
+      "category": "SMALL_MAMMALS",
+      "language": "EN",
+      "statement": "What kind of veterinarian is best equipped to treat rabbits, guinea pigs, hamsters, and ferrets?",
+      "options": ["An exotic animal veterinarian", "A marine biologist", "A livestock shearer"],
+      "correctIndex": 0,
+      "educationalTip": "Small mammals have unique physiology and drug sensitivities—always use an exotic-savvy vet."
+    },
+    {
+      "category": "SMALL_MAMMALS",
+      "language": "EN",
+      "statement": "What does a 'rabbit flop' (when a rabbit suddenly throws itself onto its side with legs outstretched) indicate?",
+      "options": ["It collapsed from illness", "Total relaxation and trust—it feels completely safe in its environment", "It wants to go outside"],
+      "correctIndex": 1,
+      "educationalTip": "The dramatic 'bunny flop' is one of the highest compliments a rabbit can give its caretaker."
+    },
+    {
+      "category": "SMALL_MAMMALS",
+      "language": "EN",
+      "statement": "Why should you never pick up a gerbil, mouse, rat, or chinchilla by the tip of its tail?",
+      "options": ["Their tails are sticky", "The skin on the tail can tear away ('degloving') as a predator-escape mechanism, causing severe injury", "It makes them sneeze"],
+      "correctIndex": 1,
+      "educationalTip": "Always scoop small rodents gently in cupped hands or let them walk into a cardboard tube."
+    },
+    {
+      "category": "SMALL_MAMMALS",
+      "language": "EN",
+      "statement": "Which infectious viral diseases should domestic rabbits be vaccinated against in Europe and many regions?",
+      "options": ["Canine parvovirus", "Myxomatosis and Rabbit Hemorrhagic Disease (RHDV1 & RHDV2)", "Feline leukemia"],
+      "correctIndex": 1,
+      "educationalTip": "Even indoor rabbits need annual RHDV and myxomatosis vaccines, as viruses can enter on shoes, insects, or fresh hay."
+    },
+    {
+      "category": "SMALL_MAMMALS",
+      "language": "EN",
+      "statement": "Why do guinea pigs need daily floor time in a safe, enclosed play area?",
+      "options": ["To hunt mice", "To get exercise, explore tunnels, prevent obesity, and strengthen their hearts and joints", "To learn to climb trees"],
+      "correctIndex": 1,
+      "educationalTip": "Hide healthy leafy greens inside cardboard tunnels during floor time to encourage natural foraging."
+    },
+    {
+      "category": "SMALL_MAMMALS",
+      "language": "EN",
+      "statement": "What is 'porphyrin' in pet rats when red-brown staining appears around their nose or eyes?",
+      "options": ["Always blood from an injury", "A natural red-tinted secretion from the Harderian gland that increases during stress, allergies, or respiratory illness", "Red food dye"],
+      "correctIndex": 1,
+      "educationalTip": "Occasional tiny specks are normal, but heavy porphyrin staining with sneezing warrants a vet check."
+    },
+    {
+      "category": "SMALL_MAMMALS",
+      "language": "EN",
+      "statement": "Why are 'muesli-style' colorful pellet-and-seed mixes discouraged for rabbits and guinea pigs?",
+      "options": ["They glow in the dark", "Pets selectively eat only the sugary, fatty pieces and leave behind the nutritious pellets, causing dental and gut problems", "They dissolve in air"],
+      "correctIndex": 1,
+      "educationalTip": "Feed plain, uniform timothy-based pellets in small measured portions alongside unlimited hay."
+    },
+    {
+      "category": "SMALL_MAMMALS",
+      "language": "EN",
+      "statement": "Which small nocturnal marsupial from Australia glides between trees using a membrane called a patagium?",
+      "options": ["Sugar glider", "Chinchilla", "Syrian hamster"],
+      "correctIndex": 0,
+      "educationalTip": "Sugar gliders are intensely social nocturnal colony animals with complex nectar/protein diets—research thoroughly before adopting."
+    },
+    {
+      "category": "SMALL_MAMMALS",
+      "language": "EN",
+      "statement": "How do rabbits and guinea pigs regulate body temperature since they cannot sweat or pant effectively?",
+      "options": ["Rabbits dissipate heat through the dense network of blood vessels in their large ears", "By rolling in snow", "By shedding all fur every summer"],
+      "correctIndex": 0,
+      "educationalTip": "Never apply ice directly to a rabbit's ears; offer cool shade, airflow, and chilled ceramic tiles instead."
+    },
+    {
+      "category": "SMALL_MAMMALS",
+      "language": "EN",
+      "statement": "Why do small mammals like hamsters and mice become active primarily at twilight and night?",
+      "options": ["They are crepuscular/nocturnal to avoid daytime predators in the wild", "They dislike daylight colors", "Their wheels only spin at night"],
+      "correctIndex": 0,
+      "educationalTip": "Avoid waking a sleeping hamster abruptly during the day, as startled hamsters may nip defensively."
+    },
+    {
+      "category": "SMALL_MAMMALS",
+      "language": "EN",
+      "statement": "What safe chew materials help wear down the continuously growing incisors of rodents and rabbits?",
+      "options": ["Painted plastic toys", "Untreated apple or willow twigs, cardboard tubes, and woven seagrass mats", "Aluminum foil"],
+      "correctIndex": 1,
+      "educationalTip": "Avoid branches from stone-fruit trees (cherry, peach, plum) as their wood can contain toxic compounds."
+    },
+    {
+      "category": "SMALL_MAMMALS",
+      "language": "EN",
+      "statement": "Why should guinea pigs NOT be housed in the same enclosure with rabbits?",
+      "options": ["Rabbits carry Bordetella bacteria harmlessly that can cause fatal pneumonia in guinea pigs, and rabbits' strong kicks can injure them", "Guinea pigs eat rabbits", "They speak different languages"],
+      "correctIndex": 0,
+      "educationalTip": "Keep rabbits with bonded rabbit companions and guinea pigs with bonded guinea pig companions."
+    },
+    {
+      "category": "SMALL_MAMMALS",
+      "language": "EN",
+      "statement": "What does a soft 'purr' or 'chutting' sound from a guinea pig while being stroked usually mean?",
+      "options": ["A short, low vibrating purr with a relaxed body means contentment (whereas a high-pitched tense rumble signals annoyance)", "It is hungry for meat", "It is about to bite"],
+      "correctIndex": 0,
+      "educationalTip": "Most guinea pigs prefer gentle strokes along their head and back rather than their hindquarters."
+    },
+    {
+      "category": "SMALL_MAMMALS",
+      "language": "EN",
+      "statement": "Why is an open heavy ceramic water bowl often recommended for rabbits alongside or instead of a sipper bottle?",
+      "options": ["Bottles are illegal", "Rabbits drink much more naturally and comfortably from an open bowl, staying better hydrated", "Bowls keep water warm"],
+      "correctIndex": 1,
+      "educationalTip": "A heavy ceramic dish prevents tipping and allows natural neck posture while drinking."
+    },
+    {
+      "category": "SMALL_MAMMALS",
+      "language": "EN",
+      "statement": "What is 'wet tail' (proliferative ileitis) in young hamsters?",
+      "options": ["Sitting in a water dish", "A serious, stress-triggered bacterial intestinal infection causing severe diarrhea that requires urgent veterinary antibiotics", "Normal grooming"],
+      "correctIndex": 1,
+      "educationalTip": "Allow newly adopted hamsters several quiet days to settle in without excessive handling to prevent stress."
+    },
+    {
+      "category": "SMALL_MAMMALS",
+      "language": "EN",
+      "statement": "How do ferrets express curiosity and happiness toward their human family?",
+      "options": ["By clucking softly ('dooking') while hopping around", "By howling at the moon", "By freezing completely still"],
+      "correctIndex": 0,
+      "educationalTip": "Dooking is an adorable soft chuckling sound ferrets make when excited during playtime."
+    },
+    {
+      "category": "SMALL_MAMMALS",
+      "language": "EN",
+      "statement": "Why are rabbits and guinea pigs so good at hiding early signs of pain or illness?",
+      "options": ["They have no pain receptors", "As prey animals, hiding weakness prevents predators from singling them out", "They heal instantly"],
+      "correctIndex": 1,
+      "educationalTip": "Monitor daily appetite, water intake, posture, and the size/quantity of droppings every single day."
+    },
+    {
+      "category": "SMALL_MAMMALS",
+      "language": "EN",
+      "statement": "What is the best bedding setup for a rabbit's litter box?",
+      "options": ["Clumping clay cat litter", "Recycled paper pellets or wood stove pellets topped with a generous layer of fresh hay", "Scented silica crystals"],
+      "correctIndex": 1,
+      "educationalTip": "Never use clumping clay cat litter for rabbits or rodents—if ingested while grooming, it causes fatal blockages."
+    },
+    {
+      "category": "SMALL_MAMMALS",
+      "language": "EN",
+      "statement": "Why do dwarf hamsters (such as Roborovski or Winter White) need sand baths in their enclosure?",
+      "options": ["To build sandcastles", "Rolling in fine, dust-free reptile or chinchilla sand keeps their coat clean and provides natural enrichment", "To eat sand for digestion"],
+      "correctIndex": 1,
+      "educationalTip": "Use fine quartz sand rather than powdery chinchilla dust for dwarf hamsters to protect their airways."
+    },
+    {
+      "category": "SMALL_MAMMALS",
+      "language": "EN",
+      "statement": "What is 'head tilt' (wry neck) in rabbits and rodents?",
+      "options": ["Listening to music", "A neurological or inner-ear balance symptom (often linked to E. cuniculi or ear infection) requiring prompt vet diagnosis", "A cute pose for photos"],
+      "correctIndex": 1,
+      "educationalTip": "With early veterinary treatment and supportive padded housing, many head-tilt rabbits recover well."
+    },
+    {
+      "category": "SMALL_MAMMALS",
+      "language": "EN",
+      "statement": "Why do chinchillas need tall, multi-level cages with solid wooden ledges?",
+      "options": ["They love swimming", "In the Andes mountains they are agile rock-jumpers that need vertical space to leap safely", "They build bird nests"],
+      "correctIndex": 1,
+      "educationalTip": "Avoid plastic shelves in chinchilla cages, as chewing and swallowing plastic causes dangerous intestinal blockages."
+    },
+    {
+      "category": "SMALL_MAMMALS",
+      "language": "EN",
+      "statement": "How should you introduce fresh leafy greens to a rabbit or guinea pig that has never eaten them?",
+      "options": ["Give a giant bowl of ten new vegetables at once", "Introduce one new green at a time in small portions over several days while monitoring droppings", "Boil all vegetables first"],
+      "correctIndex": 1,
+      "educationalTip": "Gradual introduction lets the gut microbiome adapt smoothly without causing gas or soft stools."
+    },
+    {
+      "category": "SMALL_MAMMALS",
+      "language": "EN",
+      "statement": "Which indoor housing option is widely considered ideal for house rabbits?",
+      "options": ["A tiny 60 cm pet-store hutch", "Free-roaming in a bunny-proofed room or a large exercise pen (X-pen) with hiding houses and rugs", "A glass fish tank"],
+      "correctIndex": 1,
+      "educationalTip": "Exercise pens give rabbits room to stretch, hop, and stand on their hind legs comfortably."
+    },
+    {
+      "category": "SMALL_MAMMALS",
+      "language": "EN",
+      "statement": "What does it mean when a rabbit grooms your hand, clothing, or forehead?",
+      "options": ["It thinks you are dirty", "Social grooming is a sign of deep affection, trust, and acceptance into its family group", "It is hungry"],
+      "correctIndex": 1,
+      "educationalTip": "Gently stroking a rabbit's forehead and cheeks returns the social grooming gesture."
+    },
+    {
+      "category": "SMALL_MAMMALS",
+      "language": "EN",
+      "statement": "Why do ferrets need annual veterinary checkups and vaccinations (such as canine distemper and rabies where required)?",
+      "options": ["Ferrets are highly susceptible to canine distemper, which is almost always fatal without vaccination", "To trim their wings", "To change their coat color"],
+      "correctIndex": 0,
+      "educationalTip": "Ferrets can also catch human influenza viruses, so wash hands and avoid close contact if you have the flu."
+    },
+    {
+      "category": "SMALL_MAMMALS",
+      "language": "EN",
+      "statement": "What is a 'hiding house' (or hidey) and why is it essential in every small mammal enclosure?",
+      "options": ["A decoration for humans", "An enclosed shelter with two exits that gives prey animals a safe retreat to lower stress", "A food storage box"],
+      "correctIndex": 1,
+      "educationalTip": "Two exits prevent one pet from feeling trapped by a cage-mate inside the hideout."
+    },
+    {
+      "category": "SMALL_MAMMALS",
+      "language": "EN",
+      "statement": "How often should a rabbit or guinea pig's nails be trimmed?",
+      "options": ["Once every five years", "Every 4 to 6 weeks so overgrown nails do not curl or snag on fabric", "Never"],
+      "correctIndex": 1,
+      "educationalTip": "Shine a small flashlight behind dark nails to spot the pink blood vessel ('quick') before clipping."
+    },
+    {
+      "category": "SMALL_MAMMALS",
+      "language": "EN",
+      "statement": "Why are shelters and rescue organizations great places to adopt rabbits, guinea pigs, and rats?",
+      "options": ["Shelter animals are already health-checked, often neutered/bonded, and staff match you with pets suited to your home", "They are wild-caught", "They require no care"],
+      "correctIndex": 0,
+      "educationalTip": "Rabbits and guinea pigs are among the most surrendered pets after impulse purchases—adopting saves lives!"
+    },
+    {
+      "category": "SMALL_MAMMALS",
+      "language": "EN",
+      "statement": "Which leafy herb is a safe, fragrant favorite treat for rabbits, guinea pigs, and chinchillas?",
+      "options": ["Cilantro (coriander) or basil", "Rhubarb leaves", "Onion tops"],
+      "correctIndex": 0,
+      "educationalTip": "Never feed rhubarb leaves, onion, garlic, or potato greens, as they are toxic to small herbivores."
+    },
+    {
+      "category": "SMALL_MAMMALS",
+      "language": "EN",
+      "statement": "What is 'bar biting' or 'cage chewing' in hamsters, mice, or rabbits usually signaling?",
+      "options": ["They love the taste of metal", "Boredom, an enclosure that is too small, or a need for more foraging and out-of-cage enrichment", "They are teething like puppies"],
+      "correctIndex": 1,
+      "educationalTip": "Upgrading enclosure size and scattering food in bedding encourages natural exploration instead of bar chewing."
+    },
+    {
+      "category": "SMALL_MAMMALS",
+      "language": "EN",
+      "statement": "Why do guinea pigs need larger floor space than many people realize (at least 0.7–1.0 m² for a pair)?",
+      "options": ["They climb vertical walls", "They do not climb vertically, so they rely entirely on flat horizontal space to run laps and exercise", "They dig 2-meter tunnels"],
+      "correctIndex": 1,
+      "educationalTip": "Modular C&C (cubes and coroplast) cages are affordable and easy to customize for guinea pigs."
+    },
+    {
+      "category": "SMALL_MAMMALS",
+      "language": "EN",
+      "statement": "What is 'red urine' in rabbits often caused by?",
+      "options": ["Always severe internal bleeding", "Harmless plant pigments (porphyrins) from foods like dandelion or carrots—though true blood appears as clots or straining", "Drinking too much water"],
+      "correctIndex": 1,
+      "educationalTip": "If red-orange urine has no straining or blood clots, it is usually normal plant pigment; consult a vet if unsure."
+    },
+    {
+      "category": "SMALL_MAMMALS",
+      "language": "EN",
+      "statement": "How do pet rats show trust and affection toward their favorite humans?",
+      "options": ["By grooming your fingers ('rat kisses'), bruxing, and climbing onto your shoulders", "By howling", "By burying themselves for months"],
+      "correctIndex": 0,
+      "educationalTip": "Daily gentle interaction turns pet rats into remarkably loyal, responsive companions."
+    },
+    {
+      "category": "SMALL_MAMMALS",
+      "language": "EN",
+      "statement": "Why should small mammals NEVER be housed outdoors in uninsulated hutches exposed to weather and predators?",
+      "options": ["Outdoor air has no oxygen", "Extreme heat, freezing cold, dampness, flies, and stress from nearby predators pose severe health and safety risks", "They turn nocturnal"],
+      "correctIndex": 1,
+      "educationalTip": "Indoor living protects small pets from extreme temperatures, parasites like flystrike, and predators."
+    },
+    {
+      "category": "SMALL_MAMMALS",
+      "language": "EN",
+      "statement": "What is 'flystrike' (myiasis) in outdoor or soiled rabbits and guinea pigs?",
+      "options": ["Playing with toy flies", "A life-threatening emergency where flies lay eggs on damp fur and maggots damage skin rapidly", "A normal molt"],
+      "correctIndex": 1,
+      "educationalTip": "Keeping litter boxes spotless, housing pets indoors, and checking rear fur daily prevents flystrike."
+    },
+    {
+      "category": "SMALL_MAMMALS",
+      "language": "EN",
+      "statement": "Which small mammal has cheek pouches, a short stubby tail, and loves running up to several kilometers a night on a wheel?",
+      "options": ["Hamster", "Guinea pig", "Rabbit"],
+      "correctIndex": 0,
+      "educationalTip": "A quiet, ball-bearing solid wheel lets your hamster satisfy its natural nocturnal running instinct."
+    },
+    {
+      "category": "SMALL_MAMMALS",
+      "language": "EN",
+      "statement": "Why is patience essential when bonding with a newly adopted rabbit, guinea pig, or hamster?",
+      "options": ["They never recognize humans", "As small prey animals, they need quiet routine and gentle floor-level presence to build trust at their own pace", "They sleep for a whole year"],
+      "correctIndex": 1,
+      "educationalTip": "Sit quietly nearby and offer small herb treats from your hand—letting them come to you builds lasting confidence."
+    },
+    {
+      "category": "SMALL_MAMMALS",
+      "language": "EN",
+      "statement": "What is the golden rule before adopting any small mammal?",
+      "options": ["Buy the smallest cage available", "Research the species' lifespan, enclosure size, social needs, and exotic vet costs first", "Assume they are 'starter pets' needing minimal care"],
+      "correctIndex": 1,
+      "educationalTip": "Small mammals have big personalities and deserve the same thoughtful care as dogs and cats!"
+    },
+    {
+      "category": "SMALL_MAMMALS",
+      "language": "EN",
+      "statement": "Why should carrots and apples be fed to rabbits only in small slice portions rather than whole carrots every day?",
+      "options": ["Carrots are toxic", "Root vegetables and fruits are high in natural sugars, which can cause weight gain and gut imbalance if overfed", "Rabbits cannot bite crunchy food"],
+      "correctIndex": 1,
+      "educationalTip": "Despite cartoon stereotypes, leafy greens and hay—not carrots—are a rabbit's true staple foods."
+    },
+    {
+      "category": "SMALL_MAMMALS",
+      "language": "EN",
+      "statement": "What is 'scatter feeding' for small mammals?",
+      "options": ["Throwing food outside the cage", "Sprinkling pellets and dried herbs throughout hay or bedding so pets forage naturally instead of eating from a bowl", "Only feeding once a week"],
+      "correctIndex": 1,
+      "educationalTip": "Scatter feeding turns mealtime into a stimulating treasure hunt for rabbits, rodents, and guinea pigs."
+    },
+    {
+      "category": "SMALL_MAMMALS",
+      "language": "EN",
+      "statement": "Which small mammal is famous for sleeping curled up in hanging fabric hammocks and sleep sacks?",
+      "options": ["Ferrets and pet rats", "Rabbits", "Hedgehogs"],
+      "correctIndex": 0,
+      "educationalTip": "Wash fleece hammocks regularly with unscented detergent to keep sensitive respiratory tracts healthy."
+    },
+    {
+      "category": "SMALL_MAMMALS",
+      "language": "EN",
+      "statement": "Why do rabbits twitch their noses rapidly when awake and alert?",
+      "options": ["They have a cold", "Rapid nose twitching draws air across scent receptors to sample their surroundings; slowing down means deep relaxation", "They are sneezing"],
+      "correctIndex": 1,
+      "educationalTip": "When a rabbit is deeply asleep, its nose twitching slows almost to a complete stop."
+    },
+    {
+      "category": "SMALL_MAMMALS",
+      "language": "EN",
+      "statement": "What happens to a rabbit's or rodent's incisor teeth throughout its entire life?",
+      "options": ["They fall out at age two", "They grow continuously (elodont teeth), relying on fibrous hay and safe chews to stay worn evenly", "They stop growing at 4 weeks"],
+      "correctIndex": 1,
+      "educationalTip": "A rabbit's upper incisors grow roughly 2–3 mm per week—hay is their natural toothbrush and file."
+    },
+    {
+      "category": "SMALL_MAMMALS",
+      "language": "EN",
+      "statement": "Why should you avoid loud music, barking dogs, or sudden shouting near small mammal enclosures?",
+      "options": ["Small mammals are deaf", "Sensitive hearing and prey instincts mean loud sudden noises cause chronic stress and fear", "They prefer heavy metal"],
+      "correctIndex": 1,
+      "educationalTip": "Place small mammal enclosures in a calm, draft-free room away from predators and loud speakers."
+    },
+    {
+      "category": "SMALL_MAMMALS",
+      "language": "EN",
+      "statement": "What is 'hay fever' or dust irritation in small pets, and how can you reduce it?",
+      "options": ["Giving antihistamines daily", "Shaking out dusty hay outdoors before placing it in the rack and choosing low-dust timothy or orchard hay", "Stopping hay completely"],
+      "correctIndex": 1,
+      "educationalTip": "Never stop feeding hay—simply shake out fine dust or try orchard grass hay if a pet sneezes."
+    },
+    {
+      "category": "SMALL_MAMMALS",
+      "language": "EN",
+      "statement": "Why are rabbits able to rotate each ear independently up to 270 degrees?",
+      "options": ["To fan themselves like wings", "To pinpoint faint sounds from different directions simultaneously and detect approaching predators", "To balance when swimming"],
+      "correctIndex": 1,
+      "educationalTip": "Lop-eared rabbits have folded ears that can trap wax, so check their ears gently during weekly health checks."
+    },
+    {
+      "category": "SMALL_MAMMALS",
+      "language": "EN",
+      "statement": "What is the safest way to transport a small mammal to the exotic veterinarian?",
+      "options": ["In a cardboard shoebox with no air holes", "In a secure, well-ventilated hard-sided pet carrier lined with a non-slip towel and familiar-scented hay", "Loose on the car dashboard"],
+      "correctIndex": 1,
+      "educationalTip": "For bonded pairs (rabbits, guinea pigs, rats), bringing their companion along in the carrier reduces travel stress."
+    },
+    {
+      "category": "SMALL_MAMMALS",
+      "language": "EN",
+      "statement": "Why is adopting a bonded pair of rabbits or guinea pigs often easier than bonding two strangers later?",
+      "options": ["Bonded pairs never eat", "They already love and groom each other, giving instant companionship and reducing loneliness", "They share one small bowl"],
+      "correctIndex": 1,
+      "educationalTip": "Shelters often have already-bonded pairs looking for a loving home together!"
+    },
+    {
+      "category": "SMALL_MAMMALS",
+      "language": "EN",
+      "statement": "What does 'chinning' or rubbing scent glands on objects accomplish for small mammals?",
+      "options": ["It cleans their fur", "Familiar scent markers make their environment feel predictable, secure, and comforting", "It sharpens claws"],
+      "correctIndex": 1,
+      "educationalTip": "When cleaning an enclosure, leave a small piece of familiar bedding or an unwashed toy so the space still smells like home."
+    },
+    {
+      "category": "SMALL_MAMMALS",
+      "language": "EN",
+      "statement": "Which common garden and indoor plants are toxic to rabbits and guinea pigs?",
+      "options": ["Dandelion greens and plantain", "Lilies, ivy, foxglove, and houseplants like pothos or philodendron", "Timothy grass"],
+      "correctIndex": 1,
+      "educationalTip": "Keep all houseplants out of reach when small mammals have free-roam floor time."
+    },
+    {
+      "category": "SMALL_MAMMALS",
+      "language": "EN",
+      "statement": "Why do chinchillas have up to 50–80 hairs growing from a single hair follicle (compared to 1 in humans)?",
+      "options": ["To survive freezing high-altitude Andean winds—and this density also prevents fleas from surviving in their fur", "To float on water", "To change color daily"],
+      "correctIndex": 0,
+      "educationalTip": "Because their fur is so dense, chinchillas overheat easily and must live in cool, dry indoor climates."
+    },
+    {
+      "category": "SMALL_MAMMALS",
+      "language": "EN",
+      "statement": "What is the best reward to build trust during positive training with a rabbit, rat, or guinea pig?",
+      "options": ["Scolding", "Tiny bites of favorite fresh herbs, oats, or pellets paired with a soft voice", "Loud clapping"],
+      "correctIndex": 1,
+      "educationalTip": "Rabbits, rats, and guinea pigs can all learn target training, spinning, and coming when called using positive reinforcement!"
+    },
+    {
+      "category": "SMALL_MAMMALS",
+      "language": "EN",
+      "statement": "Why should rabbits and guinea pigs always have unlimited access to fresh, clean water?",
+      "options": ["Dehydration rapidly slows gut motility and can trigger dangerous GI stasis or urinary sludge", "They only drink once a month", "Water dissolves their teeth"],
+      "correctIndex": 0,
+      "educationalTip": "Check water bowls and bottle sipper balls twice daily to make sure water is flowing freely."
+    },
+    {
+      "category": "SMALL_MAMMALS",
+      "language": "EN",
+      "statement": "What is 'barbering' in guinea pigs, mice, or rabbits?",
+      "options": ["Going to a pet salon", "Excessive chewing of fur (self or cage-mate) often triggered by stress, boredom, overcrowding, or lack of hay fiber", "Shedding winter coat"],
+      "correctIndex": 1,
+      "educationalTip": "Increasing hay availability, space, and hiding spots helps resolve stress-related barbering."
+    },
+    {
+      "category": "SMALL_MAMMALS",
+      "language": "EN",
+      "statement": "How do rabbits communicate anger or annoyance if you reach into their space abruptly?",
+      "options": ["By purring loudly", "By grunting, lunging, or boxing with their front paws to ask for space", "By wagging their ears"],
+      "correctIndex": 1,
+      "educationalTip": "Respecting a rabbit's 'no' by pausing and letting it come to you prevents defensive nipping."
+    },
+    {
+      "category": "SMALL_MAMMALS",
+      "language": "EN",
+      "statement": "Why is fleece bedding popular among guinea pig owners?",
+      "options": ["Guinea pigs eat fleece", "When wicked properly over an absorbent layer, fleece stays dry on top, protects delicate feet, and is reusable", "Fleece never needs washing"],
+      "correctIndex": 1,
+      "educationalTip": "Sweep droppings daily and wash fleece liners with fragrance-free detergent."
+    },
+    {
+      "category": "SMALL_MAMMALS",
+      "language": "EN",
+      "statement": "What is the most rewarding part of sharing your home with a rescued small mammal?",
+      "options": ["They never need cleaning", "Watching a shy prey animal blossom into a curious, affectionate companion that binkies, popcorns, or dooks with joy", "They live in tiny boxes"],
+      "correctIndex": 1,
+      "educationalTip": "Every small life matters—thoughtful care turns small mammals into unforgettable family members!"
+    },
+    {
+      "category": "SMALL_MAMMALS",
+      "language": "EN",
+      "statement": "Why should you always check the bottom of your small pet's feet during weekly health checks?",
+      "options": ["To count their toes", "To catch early redness or hair loss on the hocks/soles before painful bumblefoot develops", "To check their pulse"],
+      "correctIndex": 1,
+      "educationalTip": "Soft flooring, clean litter, and healthy body weight keep small paws pain-free."
+    }
+  ]
+}

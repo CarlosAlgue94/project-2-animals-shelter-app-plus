@@ -1,0 +1,724 @@
+{
+  "questions": [
+    {
+      "category": "BIRDS",
+      "language": "ES",
+      "statement": "¿Qué fruta común contiene un compuesto llamado persina que es altamente tóxico para las aves de compañía?",
+      "options": ["Plátano", "Aguacate", "Arándano"],
+      "correctIndex": 1,
+      "educationalTip": "Nunca des aguacate, chocolate, cafeína ni cebolla a las aves: incluso pequeñas cantidades pueden ser mortales."
+    },
+    {
+      "category": "BIRDS",
+      "language": "ES",
+      "statement": "¿Cómo se llama el órgano vocal ubicado en la base de la tráquea de las aves que permite a los loros imitar el habla humana?",
+      "options": ["Laringe", "Faringe", "Siringe"],
+      "correctIndex": 2,
+      "educationalTip": "Hablar con suavidad a tu ave cada día le aporta enriquecimiento social, imite o no palabras."
+    },
+    {
+      "category": "BIRDS",
+      "language": "ES",
+      "statement": "¿Qué pequeño loro australiano es la especie de ave de compañía más popular del mundo?",
+      "options": ["El periquito común", "La ninfa (carolina)", "El agapornis"],
+      "correctIndex": 0,
+      "educationalTip": "Los periquitos son aves sociales de bandada que viven mucho mejor acompañados y con tiempo de vuelo fuera de la jaula."
+    },
+    {
+      "category": "BIRDS",
+      "language": "ES",
+      "statement": "¿Por qué los vapores de utensilios de cocina antiadherentes sobrecalentados (como el teflón) son mortales para las aves?",
+      "options": ["Paralizan al instante su aparato digestivo", "Las aves tienen un sistema respiratorio muy eficiente que absorbe rápidamente gases tóxicos", "Las partículas cubren sus plumas y causan hipotermia"],
+      "correctIndex": 1,
+      "educationalTip": "Evita sartenes con PTFE/PFOA, aerosoles y velas perfumadas cerca de las aves; usa acero inoxidable o hierro fundido."
+    },
+    {
+      "category": "BIRDS",
+      "language": "ES",
+      "statement": "¿Cómo están dispuestos los dedos de un loro para ayudarle a trepar y sujetar objetos?",
+      "options": ["Tres dedos hacia delante y uno hacia atrás", "Los cuatro dedos hacia delante", "Dos dedos hacia delante y dos hacia atrás (zigodáctilos)"],
+      "correctIndex": 2,
+      "educationalTip": "Ofrece perchas de madera natural de distintos diámetros para ejercitar sus patas zigodáctilas."
+    },
+    {
+      "category": "BIRDS",
+      "language": "ES",
+      "statement": "¿Cómo se llama la estructura carnosa y cerosa situada sobre el pico de periquitos y loros que suele indicar el sexo?",
+      "options": ["Cera (céreo)", "Barbilla", "Cresta"],
+      "correctIndex": 0,
+      "educationalTip": "Los cambios de color o textura en la cera de aves adultas pueden indicar alteraciones hormonales o de salud."
+    },
+    {
+      "category": "BIRDS",
+      "language": "ES",
+      "statement": "¿Qué especie de loro africano es famosa por tener la capacidad cognitiva de un niño pequeño y un vocabulario de cientos de palabras?",
+      "options": ["Loro del Senegal", "Loro gris africano (Yaco)", "Loro de Meyer"],
+      "correctIndex": 1,
+      "educationalTip": "Los loros muy inteligentes necesitan juegos de forrajeo e interacción diaria para evitar el picaje de plumas."
+    },
+    {
+      "category": "BIRDS",
+      "language": "ES",
+      "statement": "¿Cuál es la función principal de un hueso de sepia colocado dentro de la jaula de un ave?",
+      "options": ["Absorber el exceso de humedad de la jaula", "Servir como material para construir el nido", "Aportar calcio y ayudar a mantener el pico limado"],
+      "correctIndex": 2,
+      "educationalTip": "Ofrece siempre un hueso de sepia o bloque mineral para que el ave autorregule su consumo de calcio."
+    },
+    {
+      "category": "BIRDS",
+      "language": "ES",
+      "statement": "¿Cómo se llaman las plumas nuevas en crecimiento envueltas en una funda protectora de queratina?",
+      "options": ["Plumas de cañón (o de sangre)", "Plumón", "Plumas de contorno"],
+      "correctIndex": 0,
+      "educationalTip": "Las plumas en crecimiento son sensibles porque tienen riego sanguíneo; manipula con suavidad a las aves en muda."
+    },
+    {
+      "category": "BIRDS",
+      "language": "ES",
+      "statement": "¿Qué significa generalmente cuando un loro doméstico rechina suavemente el pico antes de irse a dormir?",
+      "options": ["Que sufre un dolor dental severo", "Que se siente seguro, relajado y contento", "Que está a punto de regurgitar por estrés"],
+      "correctIndex": 1,
+      "educationalTip": "El suave rechinar del pico a la hora de dormir es una señal clásica de que el ave se siente protegida."
+    },
+    {
+      "category": "BIRDS",
+      "language": "ES",
+      "statement": "¿Qué pequeño loro con cresta originario de Australia es conocido por silbar melodías y tener mejillas naranja brillante?",
+      "options": ["Cotorra del sol", "Loro Eclectus", "Ninfa (Nymphicus hollandicus)"],
+      "correctIndex": 2,
+      "educationalTip": "Las ninfas pueden vivir entre 15 y 25 años; adoptar un ave es un compromiso a largo plazo."
+    },
+    {
+      "category": "BIRDS",
+      "language": "ES",
+      "statement": "¿Cómo se llama la bolsa muscular cerca de la garganta del ave donde se almacena y ablanda temporalmente el alimento?",
+      "options": ["El buche", "La molleja", "La cloaca"],
+      "correctIndex": 0,
+      "educationalTip": "Cambia el agua fresca al menos una o dos veces al día para evitar proliferación bacteriana en el buche."
+    },
+    {
+      "category": "BIRDS",
+      "language": "ES",
+      "statement": "¿Por qué deben evitarse generalmente los espejos como juguete para aves solitarias como periquitos o ninfas?",
+      "options": ["Porque no ven su reflejo debido a su visión ultravioleta", "Porque el ave puede obsesionarse con su reflejo y sufrir estrés o problemas de conducta", "Porque el cristal daña su retina"],
+      "correctIndex": 1,
+      "educationalTip": "Sustituye los espejos por juguetes de madera, papel para desmenuzar y retos de búsqueda de alimento."
+    },
+    {
+      "category": "BIRDS",
+      "language": "ES",
+      "statement": "¿Qué especie de loro presenta un dimorfismo sexual extremo donde los machos son verde brillante y las hembras rojo y azul intenso?",
+      "options": ["Guacamayo escarlata", "Guacamayo azul y amarillo", "Loro Eclectus"],
+      "correctIndex": 2,
+      "educationalTip": "Los loros Eclectus tienen un tracto digestivo muy largo y requieren abundante fruta y verdura fresca."
+    },
+    {
+      "category": "BIRDS",
+      "language": "ES",
+      "statement": "¿Qué glándula ubicada cerca de la base de la cola produce el aceite que las aves usan para impermeabilizar sus plumas?",
+      "options": ["Glándula uropigial", "Glándula sebácea", "Glándula suprarrenal"],
+      "correctIndex": 0,
+      "educationalTip": "Ofrece bañeras poco profundas o pulverización suave con agua tibia para favorecer el cuidado del plumaje."
+    },
+    {
+      "category": "BIRDS",
+      "language": "ES",
+      "statement": "¿Cuántos años pueden llegar a vivir en cautividad grandes loros como guacamayos o cacatúas con buenos cuidados?",
+      "options": ["De 15 a 20 años", "De 50 a 80 años o más", "De 25 a 30 años"],
+      "correctIndex": 1,
+      "educationalTip": "Dado que viven décadas, los cuidadores responsables planifican su bienestar a muy largo plazo."
+    },
+    {
+      "category": "BIRDS",
+      "language": "ES",
+      "statement": "¿Qué pequeña ave cantora, originaria de las islas Macaronésicas, ha sido criada durante siglos por su capacidad de canto?",
+      "options": ["Diamante mandarín", "Gorrión de Java", "Canario doméstico"],
+      "correctIndex": 2,
+      "educationalTip": "Los canarios necesitan jaulas anchas y horizontales para poder volar entre perchas."
+    },
+    {
+      "category": "BIRDS",
+      "language": "ES",
+      "statement": "¿Cómo se llama el comportamiento de los loros que consiste en dilatar y contraer rápidamente la pupila para expresar emoción o alerta?",
+      "options": ["Flashing ocular (eye pinning)", "Balanceo de cabeza", "Chasquido de pico"],
+      "correctIndex": 0,
+      "educationalTip": "Observar el lenguaje corporal ayuda a respetar los límites y el bienestar del loro."
+    },
+    {
+      "category": "BIRDS",
+      "language": "ES",
+      "statement": "¿Por qué una dieta basada únicamente en semillas resulta poco saludable para la mayoría de loros domésticos?",
+      "options": ["Las semillas contienen toxinas naturales que dañan el hígado", "Es excesivamente rica en grasas y deficiente en vitaminas esenciales como la vitamina A y el calcio", "Los loros no pueden digerir la cáscara de las semillas"],
+      "correctIndex": 1,
+      "educationalTip": "Basa su dieta en pienso extrusionado formulado y verduras frescas, reservando las semillas como premio."
+    },
+    {
+      "category": "BIRDS",
+      "language": "ES",
+      "statement": "¿Qué especie de pequeño loro africano es famosa por formar vínculos de pareja muy estrechos y afectuosos?",
+      "options": ["Agapornis (inseparable)", "Cotorra argentina", "Lori"],
+      "correctIndex": 0,
+      "educationalTip": "Los agapornis son muy activos y curiosos; proporciónales juguetes seguros para roer y tiempo de vuelo supervisado."
+    },
+    {
+      "category": "BIRDS",
+      "language": "ES",
+      "statement": "¿Cómo se llama el estómago muscular de las aves que tritura alimentos duros como las semillas?",
+      "options": ["El buche", "La molleja (ventrículo)", "El esófago"],
+      "correctIndex": 1,
+      "educationalTip": "Los loros pelan las semillas antes de tragarlas, por lo que normalmente no necesitan arenilla insoluble (grit)."
+    },
+    {
+      "category": "BIRDS",
+      "language": "ES",
+      "statement": "¿Por qué las aves suelen ocultar los síntomas de enfermedad hasta que esta está bastante avanzada?",
+      "options": ["Porque no sienten dolor", "Como animales presa en la naturaleza, mostrar debilidad las convierte en blanco fácil para los depredadores", "Porque su sistema inmunitario lo cura todo por la noche"],
+      "correctIndex": 1,
+      "educationalTip": "Pesar a tu ave semanalmente en una báscula digital de precisión ayuda a detectar enfermedades a tiempo."
+    },
+    {
+      "category": "BIRDS",
+      "language": "ES",
+      "statement": "¿Cómo se llaman los anillos de piel desnuda alrededor de los ojos de muchos loros que pueden enrojecerse al emocionarse?",
+      "options": ["Anillos perioftálmicos", "Lore", "Coberteras auriculares"],
+      "correctIndex": 0,
+      "educationalTip": "Los guacamayos se ruborizan en la piel facial desnuda cuando están contentos o entusiasmados."
+    },
+    {
+      "category": "BIRDS",
+      "language": "ES",
+      "statement": "¿Por qué se desaconsejan generalmente las jaulas redondas para las aves de compañía?",
+      "options": ["Porque se oxidan más rápido", "La falta de esquinas les genera inseguridad y los barrotes estrechos arriba pueden atrapar dedos o picos", "Porque se marean volando en círculos"],
+      "correctIndex": 1,
+      "educationalTip": "Elige una jaula rectangular espaciosa con separación de barrotes segura para la especie de tu ave."
+    },
+    {
+      "category": "BIRDS",
+      "language": "ES",
+      "statement": "¿Qué tipo de luz es esencial para que las aves sinteticen vitamina D3 y absorban correctamente el calcio?",
+      "options": ["Lámparas rojas de calor", "Luz UVB de espectro completo (o luz solar directa segura)", "Luces nocturnas azules"],
+      "correctIndex": 1,
+      "educationalTip": "El cristal de las ventanas filtra los rayos UVB, por eso las aves de interior se benefician de iluminación UVB específica."
+    },
+    {
+      "category": "BIRDS",
+      "language": "ES",
+      "statement": "¿Para qué sirve palpar el hueso de la quilla (esternón) en un ave de compañía?",
+      "options": ["Para saber su edad exacta", "Para evaluar la condición corporal y la masa muscular (si está delgada, sana o con sobrepeso)", "Para medir la envergadura de las alas"],
+      "correctIndex": 1,
+      "educationalTip": "Una quilla muy afilada y prominente con músculos hundidos indica pérdida de peso y requiere visita veterinaria."
+    },
+    {
+      "category": "BIRDS",
+      "language": "ES",
+      "statement": "¿Qué cacatúa australiana se reconoce al instante por su plumaje blanco y su cresta amarilla brillante?",
+      "options": ["Cacatúa de cresta amarilla (galerita)", "Cacatúa galah (rosada)", "Cacatúa de las Molucas"],
+      "correctIndex": 0,
+      "educationalTip": "Las cacatúas son muy cariñosas, producen polvo de pluma ('powder down') y necesitan mucho enriquecimiento diario."
+    },
+    {
+      "category": "BIRDS",
+      "language": "ES",
+      "statement": "¿Qué es el 'polvo de pluma' (powder down) que producen las cacatúas, ninfas y loros grises africanos?",
+      "options": ["Una infección por hongos", "Plumas especializadas que se deshacen en un polvo blanco fino para impermeabilizar y acondicionar el plumaje", "Caspa por aire seco"],
+      "correctIndex": 1,
+      "educationalTip": "Los purificadores de aire HEPA y los baños frecuentes ayudan a mantener el ambiente limpio con estas especies."
+    },
+    {
+      "category": "BIRDS",
+      "language": "ES",
+      "statement": "¿Cuántas horas de sueño ininterrumpido, a oscuras y en silencio necesitan la mayoría de loros cada noche?",
+      "options": ["De 4 a 5 horas", "De 10 a 12 horas", "De 16 a 18 horas"],
+      "correctIndex": 1,
+      "educationalTip": "Un buen descanso nocturno evita irritabilidad, conductas hormonales y bajadas de defensas."
+    },
+    {
+      "category": "BIRDS",
+      "language": "ES",
+      "statement": "¿Por qué NO debe acariciarse nunca a un loro por la espalda, bajo las alas ni cerca de la cola?",
+      "options": ["Porque estropea las plumas de vuelo", "Esas zonas son estímulos hormonales de apareamiento que generan frustración y agresividad", "Porque tienen cosquillas ahí"],
+      "correctIndex": 1,
+      "educationalTip": "Limita las caricias suaves estrictamente a la cabeza, las mejillas y el cuello del loro."
+    },
+    {
+      "category": "BIRDS",
+      "language": "ES",
+      "statement": "¿Qué especie de loro sudamericano es famosa por construir grandes nidos comunales de ramas en lugar de anidar en cavidades?",
+      "options": ["Cotorra argentina (Myiopsitta monachus)", "Guacamayo jacinto", "Loro amazónico"],
+      "correctIndex": 0,
+      "educationalTip": "A las cotorras argentinas les encanta entrelazar ramitas y tiras de papel para construir."
+    },
+    {
+      "category": "BIRDS",
+      "language": "ES",
+      "statement": "¿Qué son las 'barras de estrés' en las plumas de un ave?",
+      "options": ["Rayas decorativas naturales", "Líneas horizontales débiles y translúcidas causadas por enfermedad, mala nutrición o estrés mientras crecía la pluma", "Signos de vejez"],
+      "correctIndex": 1,
+      "educationalTip": "Una dieta equilibrada de pienso extrusionado y verduras ricas en betacarotenos fortalece las plumas nuevas."
+    },
+    {
+      "category": "BIRDS",
+      "language": "ES",
+      "statement": "¿Qué loros coloridos de Australasia que se alimentan de néctar tienen la punta de la lengua en forma de pincel?",
+      "options": ["Loris y loriquitos", "Periquitos", "Caiques"],
+      "correctIndex": 0,
+      "educationalTip": "Los loris requieren dietas especializadas de néctar y fruta fresca en lugar de mezclas de semillas secas."
+    },
+    {
+      "category": "BIRDS",
+      "language": "ES",
+      "statement": "¿Por qué deben evitarse las fundas de papel de lija para las perchas de las jaulas?",
+      "options": ["Porque las aves se comen el papel", "El grano abrasivo hiere la piel delicada de la planta de las patas y provoca pododermatitis (bumblefoot)", "Porque manchan las plumas"],
+      "correctIndex": 1,
+      "educationalTip": "Usa ramas naturales no tóxicas (como manzano, sauce o manzanita) en lugar de perchas de papel de lija."
+    },
+    {
+      "category": "BIRDS",
+      "language": "ES",
+      "statement": "¿Qué es la 'pododermatitis' (bumblefoot) en las aves de compañía?",
+      "options": ["Un paso de baile", "Inflamación y llagas dolorosas en la planta de las patas causadas por perchas uniformes, obesidad o falta de vitamina A", "Uñas demasiado largas"],
+      "correctIndex": 1,
+      "educationalTip": "Variar el grosor y la textura de las perchas reparte la presión de forma saludable en las patas."
+    },
+    {
+      "category": "BIRDS",
+      "language": "ES",
+      "statement": "¿En qué se diferencia el sistema respiratorio de las aves del de los mamíferos?",
+      "options": ["Las aves respiran por la piel", "Tienen pulmones rígidos conectados a varios sacos aéreos que permiten un flujo de aire unidireccional continuo", "Solo tienen un pulmón"],
+      "correctIndex": 1,
+      "educationalTip": "Como el aire pasa por los pulmones y sacos aéreos, son extraordinariamente sensibles a humos y productos químicos."
+    },
+    {
+      "category": "BIRDS",
+      "language": "ES",
+      "statement": "¿Qué pequeño loro sudamericano es conocido como el 'payaso del mundo de los loros' por saltar y arrastrarse jugando sobre toallas?",
+      "options": ["Caique", "Pionus", "Brotogeris"],
+      "correctIndex": 0,
+      "educationalTip": "Los loros juguetones como los caiques necesitan juguetes de pata, cuerdas y ratos de juego supervisado."
+    },
+    {
+      "category": "BIRDS",
+      "language": "ES",
+      "statement": "¿Qué significa que un ave descanse sobre una sola pata?",
+      "options": ["Que tiene la otra pata rota", "Que está totalmente relajada, cómoda y conservando el calor corporal", "Que se prepara para atacar"],
+      "correctIndex": 1,
+      "educationalTip": "Esconder una pata entre las plumas esponjadas de la barriga es la señal máxima de bienestar."
+    },
+    {
+      "category": "BIRDS",
+      "language": "ES",
+      "statement": "¿Qué metales pesados presentes en pinturas antiguas, bisutería barata o alambre galvanizado pueden intoxicar a las aves?",
+      "options": ["Plomo y zinc", "Calcio y magnesio", "Hierro y potasio"],
+      "correctIndex": 0,
+      "educationalTip": "Elige siempre jaulas de acero inoxidable o con recubrimiento en polvo libre de plomo y zinc."
+    },
+    {
+      "category": "BIRDS",
+      "language": "ES",
+      "statement": "¿Por qué las aves de compañía necesitan objetos seguros para roer y desmenuzar cada día?",
+      "options": ["Para afilar sus dientes (no tienen dientes)", "Roer mantiene su pico de queratina en crecimiento continuo bien acondicionado y evita el aburrimiento", "Para hacer túneles subterráneos"],
+      "correctIndex": 1,
+      "educationalTip": "Ofrece madera de pino sin tratar, balsa, hojas de palma y cartón como juguetes destructibles seguros."
+    },
+    {
+      "category": "BIRDS",
+      "language": "ES",
+      "statement": "¿Qué es un 'susto nocturno' (night fright) en aves como las ninfas y los periquitos?",
+      "options": ["Negarse a cenar", "Un episodio repentino de pánico en oscuridad total por sombras o ruidos que hace que el ave bata las alas contra la jaula", "Cantar a medianoche"],
+      "correctIndex": 1,
+      "educationalTip": "Una luz tenue de compañía cerca de la jaula ayuda a que vean las perchas si se asustan de noche."
+    },
+    {
+      "category": "BIRDS",
+      "language": "ES",
+      "statement": "¿Qué espectro de luz pueden ver las aves que los humanos no percibimos?",
+      "options": ["Solo infrarrojo", "Luz ultravioleta (UV)", "Rayos X"],
+      "correctIndex": 1,
+      "educationalTip": "La visión tetracromática UV les ayuda a identificar frutos maduros y detalles del plumaje invisibles para nosotros."
+    },
+    {
+      "category": "BIRDS",
+      "language": "ES",
+      "statement": "¿Qué es la orden 'sube' (step-up) en la educación de aves de compañía?",
+      "options": ["Enseñar al ave a subir escaleras", "Pedir al ave que suba tranquilamente a la mano o a una percha manual mediante refuerzo positivo", "Subir el volumen de la radio"],
+      "correctIndex": 1,
+      "educationalTip": "El entrenamiento con 'target' y el 'step-up' construyen confianza sin tener que coger nunca al ave por la fuerza."
+    },
+    {
+      "category": "BIRDS",
+      "language": "ES",
+      "statement": "¿Qué loros neotropicales son famosos por su plumaje verde vibrante, canto musical y personalidad expresiva?",
+      "options": ["Loros amazónicos", "Diamantes de Gould", "Tórtolas diamante"],
+      "correctIndex": 0,
+      "educationalTip": "Los amazónicos tienden a ganar peso con dietas ricas en pipas; las verduras frescas y el vuelo son clave."
+    },
+    {
+      "category": "BIRDS",
+      "language": "ES",
+      "statement": "¿Por qué deben apagarse SIEMPRE los ventiladores de techo antes de dejar salir un ave de su jaula?",
+      "options": ["Porque el aire les reseca los ojos", "Las aspas en movimiento suponen un peligro mortal de colisión para un ave volando", "Porque hacen demasiado ruido"],
+      "correctIndex": 1,
+      "educationalTip": "Cierra también ventanas, tapa espejos grandes al principio y baja la tapa del inodoro durante el vuelo libre."
+    },
+    {
+      "category": "BIRDS",
+      "language": "ES",
+      "statement": "¿Qué es el 'forrajeo' (foraging) para un ave que vive en casa?",
+      "options": ["Volar en la calle sin supervisión", "Buscar, desenvolver o esforzarse por sacar comida escondida, imitando cómo las aves silvestres pasan el día", "Dormir en el suelo de la jaula"],
+      "correctIndex": 1,
+      "educationalTip": "Envolver premios en papel o esconder pienso en juguetes interactivos mantiene al ave activa y feliz."
+    },
+    {
+      "category": "BIRDS",
+      "language": "ES",
+      "statement": "¿Qué pequeña ave australiana es famosa por su cabeza negra, roja o amarilla y su plumaje de colores intensos?",
+      "options": ["Diamante de Gould", "Canario", "Gorrión común"],
+      "correctIndex": 0,
+      "educationalTip": "Los diamantes son aves de observación que prosperan en voladeras espaciosas con otros compañeros de su especie."
+    },
+    {
+      "category": "BIRDS",
+      "language": "ES",
+      "statement": "¿Qué es la 'regurgitación' cuando un loro mueve la cabeza arriba y abajo y ofrece alimento a su persona favorita o juguete?",
+      "options": ["Siempre un signo de intoxicación", "Un gesto afectuoso de vinculación o cortejo (mientras que el vómito con sacudidas bruscas indica enfermedad)", "Una forma de limpiarse el pico"],
+      "correctIndex": 1,
+      "educationalTip": "Si tu loro regurgita hacia ti, redirígelo con calma hacia un juguete para no fomentar conductas hormonales."
+    },
+    {
+      "category": "BIRDS",
+      "language": "ES",
+      "statement": "¿Cómo mantienen las aves sus plumas limpias y bien alineadas?",
+      "options": ["Revolcándose en el barro", "Acicalándose: entrelazando las bárbulas de las plumas con el pico y bañándose regularmente", "Mudando todas las plumas cada semana"],
+      "correctIndex": 1,
+      "educationalTip": "A la mayoría de loros les encanta pulverizarse con agua tibia o bañarse en un plato poco profundo."
+    },
+    {
+      "category": "BIRDS",
+      "language": "ES",
+      "statement": "¿Cuál es la especie de loro volador más grande del mundo, famosa por su plumaje azul cobalto y sus anillos amarillos en los ojos?",
+      "options": ["Guacamayo jacinto", "Periquito común", "Ninfa"],
+      "correctIndex": 0,
+      "educationalTip": "Los guacamayos jacintos silvestres son vulnerables por la pérdida de hábitat; apoya siempre la adopción responsable."
+    },
+    {
+      "category": "BIRDS",
+      "language": "ES",
+      "statement": "¿Por qué los huesos huecos (neumáticos) son ventajosos para las aves voladoras?",
+      "options": ["Porque almacenan agua extra", "Los refuerzos internos los hacen muy resistentes a la vez que mantienen el esqueleto ligero para volar", "Les ayudan a nadar bajo el agua"],
+      "correctIndex": 1,
+      "educationalTip": "Manipula las aves con suavidad sin presionar nunca el pecho, ya que no tienen diafragma y necesitan mover el tórax para respirar."
+    },
+    {
+      "category": "BIRDS",
+      "language": "ES",
+      "statement": "¿Qué ave doméstica pacífica y tranquila emite un suave arrullo y vive feliz en pareja o pequeños grupos?",
+      "options": ["Tórtola turca doméstica (Streptopelia risoria)", "Guacamayo escarlata", "Cacatúa"],
+      "correctIndex": 0,
+      "educationalTip": "Las tórtolas buscan alimento en el suelo y agradecen plataformas planas y jaulas anchas."
+    },
+    {
+      "category": "BIRDS",
+      "language": "ES",
+      "statement": "¿Qué significa que un ave esté 'embolada' (plumas muy infladas) con letargo, ojos cerrados y en el fondo de la jaula?",
+      "options": ["Que tiene ganas de jugar", "Que probablemente está enferma e intenta conservar calor: acude al veterinario de exóticos enseguida", "Que se prepara para cantar"],
+      "correctIndex": 1,
+      "educationalTip": "Un ave inflada y quieta en el suelo de la jaula es un signo clásico de urgencia veterinaria."
+    },
+    {
+      "category": "BIRDS",
+      "language": "ES",
+      "statement": "¿Qué deficiencia vitamínica es la más habitual en aves alimentadas solo con semillas, causando infecciones respiratorias?",
+      "options": ["Falta de vitamina A", "Falta de vitamina C", "Falta de vitamina K"],
+      "correctIndex": 0,
+      "educationalTip": "Alimentos ricos en betacarotenos como zanahoria, boniato, pimiento rojo y hojas verdes aportan vitamina A de forma segura."
+    },
+    {
+      "category": "BIRDS",
+      "language": "ES",
+      "statement": "¿Qué suele significar una sacudida rápida y lateral de la cola en un loro?",
+      "options": ["Lo mismo que en un perro enfadado", "Alegría, entusiasmo o recolocación de las plumas tras acicalarse", "Que no puede mover la cola"],
+      "correctIndex": 1,
+      "educationalTip": "Un loro contento suele hacer una pequeña sacudida de cola cuando te saluda o disfruta de un premio."
+    },
+    {
+      "category": "BIRDS",
+      "language": "ES",
+      "statement": "¿Por qué NO debe colocarse la jaula de un ave en la cocina ni delante de una ventana con corrientes de aire?",
+      "options": ["Porque a las aves no les gusta la luz", "En la cocina hay vapores tóxicos y cambios bruscos de temperatura, y las corrientes enfrían a las aves", "Porque mirarían demasiado la televisión"],
+      "correctIndex": 1,
+      "educationalTip": "Sitúa la jaula apoyada contra una pared en una sala luminosa y social para que se sienta protegida y acompañada."
+    },
+    {
+      "category": "BIRDS",
+      "language": "ES",
+      "statement": "¿Qué cotorra asiática es famosa porque los machos desarrollan un collar negro y rosado en el cuello entre los 18 y 36 meses?",
+      "options": ["Cotorra de Kramer (Psittacula krameri)", "Periquito común", "Agapornis"],
+      "correctIndex": 0,
+      "educationalTip": "Las cotorras de Kramer son grandes imitadoras vocales que disfrutan con el adiestramiento en positivo diario."
+    },
+    {
+      "category": "BIRDS",
+      "language": "ES",
+      "statement": "¿Por qué muchos veterinarios de exóticos recomiendan mantener las plumas de vuelo enteras siempre que el entorno sea seguro?",
+      "options": ["Para ahorrar tijeras", "Volar favorece la salud cardiovascular, el tono muscular y la confianza psicológica del ave", "Porque las plumas no vuelven a crecer"],
+      "correctIndex": 1,
+      "educationalTip": "Volar es el ejercicio natural de las aves: adaptar una habitación segura permite que ejerciten sus alas."
+    },
+    {
+      "category": "BIRDS",
+      "language": "ES",
+      "statement": "¿Qué es la 'muda' en las aves?",
+      "options": ["Una enfermedad bacteriana de la piel", "La renovación natural y periódica de las plumas viejas por plumas nuevas", "Un estado de hibernación invernal"],
+      "correctIndex": 1,
+      "educationalTip": "Durante la muda, una buena proteína, baños frecuentes y caricias suaves en la cabeza alivian el picor de las plumas nuevas."
+    },
+    {
+      "category": "BIRDS",
+      "language": "ES",
+      "statement": "¿Cómo se llama la abertura posterior única de las aves donde desembocan los aparatos digestivo, urinario y reproductor?",
+      "options": ["El buche", "La cloaca", "La siringe"],
+      "correctIndex": 1,
+      "educationalTip": "Observar a diario las deposiciones (heces, uratos blancos y orina transparente) ayuda a vigilar su salud."
+    },
+    {
+      "category": "BIRDS",
+      "language": "ES",
+      "statement": "¿Por qué las cuerdas de algodón deshilachadas o refugios de tela pueden ser peligrosos si un ave los roe?",
+      "options": ["Porque pierden color", "Los hilos sueltos pueden enredarse en los dedos o tragarse y causar obstrucciones graves en el buche", "Porque a las aves no les gustan los tejidos blandos"],
+      "correctIndex": 1,
+      "educationalTip": "Revisa los juguetes de cuerda a menudo y recorta los hilos sueltos, o elige madera natural, esparto y cuero."
+    },
+    {
+      "category": "BIRDS",
+      "language": "ES",
+      "statement": "¿Qué cotorra sudamericana destaca por su plumaje amarillo y naranja brillante y por sus llamadas de bandada potentes y entusiastas?",
+      "options": ["Cotorra del sol (Aratinga solstitialis)", "Cotorra de mejillas verdes", "Periquito común"],
+      "correctIndex": 0,
+      "educationalTip": "Infórmate siempre del volumen vocal natural de una especie antes de adoptarla, especialmente si vives en un piso."
+    },
+    {
+      "category": "BIRDS",
+      "language": "ES",
+      "statement": "¿Cómo alimentan los padres a los polluelos recién nacidos en especies nidícolas como loros y pinzones?",
+      "options": ["Dándoles semillas enteras y duras", "Regurgitando alimento ablandado y nutritivo desde el buche directamente al pico del polluelo", "Los polluelos comen pienso sólido desde el primer día"],
+      "correctIndex": 1,
+      "educationalTip": "La cría a mano requiere formación especializada para evitar quemaduras en el buche o aspiraciones."
+    },
+    {
+      "category": "BIRDS",
+      "language": "ES",
+      "statement": "¿Qué indica una cacatúa o una ninfa cuando levanta bien erguida su cresta de plumas?",
+      "options": ["Que está dormida", "Que está alerta, sorprendida, curiosa o emocionada", "Que tiene infección de oído"],
+      "correctIndex": 1,
+      "educationalTip": "Una cresta relajada y ligeramente inclinada hacia atrás indica tranquilidad y comodidad."
+    },
+    {
+      "category": "BIRDS",
+      "language": "ES",
+      "statement": "¿Por qué deben retirarse las frutas y verduras frescas de la jaula al cabo de unas horas?",
+      "options": ["Porque las aves solo comen de noche", "Los alimentos frescos húmedos se estropean rápido a temperatura ambiente y generan bacterias o moho", "Porque pierden el color"],
+      "correctIndex": 1,
+      "educationalTip": "Sirve la verdura fresca por la mañana y retira los restos al cabo de 2 a 4 horas."
+    },
+    {
+      "category": "BIRDS",
+      "language": "ES",
+      "statement": "¿Qué sentido suele estar MENOS desarrollado en la mayoría de loros en comparación con los mamíferos?",
+      "options": ["La visión en color", "El sentido del olfato", "El oído"],
+      "correctIndex": 1,
+      "educationalTip": "Las aves se guían principalmente por una vista y un oído extraordinarios."
+    },
+    {
+      "category": "BIRDS",
+      "language": "ES",
+      "statement": "¿Qué es el 'picaje de plumas' (arrancarse las plumas) en loros en cautividad?",
+      "options": ["La muda estacional normal", "Una conducta de estrés, aburrimiento, problema médico o falta de enriquecimiento que lleva al ave a dañarse el plumaje", "Preparar el nido"],
+      "correctIndex": 1,
+      "educationalTip": "Hay que descartar primero parásitos, infecciones o carencias nutricionales con un veterinario de exóticos."
+    },
+    {
+      "category": "BIRDS",
+      "language": "ES",
+      "statement": "¿Qué loro africano tranquilo y cariñoso se reconoce por su cabeza gris oscura, barriga amarilla brillante y carácter sosegado?",
+      "options": ["Loro del Senegal", "Guacamayo", "Cacatúa de cresta amarilla"],
+      "correctIndex": 0,
+      "educationalTip": "Los loros del género Poicephalus (como el del Senegal) son buenos compañeros de piso por su volumen vocal moderado."
+    },
+    {
+      "category": "BIRDS",
+      "language": "ES",
+      "statement": "¿Por qué las aves mueven la cabeza arriba y abajo (head bobbing)?",
+      "options": ["Porque tienen hipo", "Para calcular distancias (percepción de profundidad), expresar alegría o pedir atención social", "Para estirar las alas"],
+      "correctIndex": 1,
+      "educationalTip": "Como tienen los ojos a los lados de la cabeza, moverla les ayuda a medir distancias antes de saltar o volar."
+    },
+    {
+      "category": "BIRDS",
+      "language": "ES",
+      "statement": "¿Qué especialista veterinario es el más indicado para atender aves de compañía?",
+      "options": ["Cualquier ganadero", "Un veterinario especialista en animales exóticos y aves", "Un dentista humano"],
+      "correctIndex": 1,
+      "educationalTip": "Localiza un veterinario de exóticos cerca de casa antes de una urgencia y hazle revisiones anuales."
+    },
+    {
+      "category": "BIRDS",
+      "language": "ES",
+      "statement": "¿Qué bebidas habituales en casa son tóxicas para las aves de compañía?",
+      "options": ["Agua filtrada", "Café, té, refrescos con cafeína y alcohol", "Agua fresca limpia"],
+      "correctIndex": 1,
+      "educationalTip": "La cafeína y el alcohol afectan rápidamente al corazón y sistema nervioso de las aves: ofrece solo agua limpia."
+    },
+    {
+      "category": "BIRDS",
+      "language": "ES",
+      "statement": "¿Cómo mantienen las aves el pico desgastado de forma natural para que no crezca en exceso?",
+      "options": ["Royendo madera dura, huesos de sepia y frotando el pico contra perchas naturales", "El pico no crece nunca", "Remojando el pico en agua"],
+      "correctIndex": 0,
+      "educationalTip": "Un pico excesivamente largo puede indicar problemas hepáticos o nutricionales y debe revisarlo un veterinario."
+    },
+    {
+      "category": "BIRDS",
+      "language": "ES",
+      "statement": "¿Qué pequeña ave australiana emite un suave sonido similar a un 'bip-bip' y es muy popular entre principiantes?",
+      "options": ["Diamante mandarín", "Loro gris africano", "Cotorra del sol"],
+      "correctIndex": 0,
+      "educationalTip": "Los diamantes mandarines son muy sociables y deben vivir siempre en pareja o en grupo, nunca solos."
+    },
+    {
+      "category": "BIRDS",
+      "language": "ES",
+      "statement": "¿Qué es el entrenamiento con 'target' (puntero) en la educación positiva de aves?",
+      "options": ["Enseñar al ave a tocar suavemente la punta de un palito para recibir un premio", "Lanzar juguetes a una diana", "Recortar plumas de vuelo"],
+      "correctIndex": 0,
+      "educationalTip": "El 'target training' permite guiar a un ave tímida hacia la báscula o el transportín sin estrés."
+    },
+    {
+      "category": "BIRDS",
+      "language": "ES",
+      "statement": "¿Por qué los gatos y los perros suponen un riesgo grave para las aves domésticas aunque parezcan tranquilos?",
+      "options": ["Porque las aves tienen alergia al pelo", "La saliva de los mamíferos contiene bacterias Pasteurella mortales para las aves incluso en un arañazo mínimo", "Porque las aves asustan a los perros"],
+      "correctIndex": 1,
+      "educationalTip": "Mantén siempre a las aves en una habitación separada y segura cuando haya gatos o perros en casa."
+    },
+    {
+      "category": "BIRDS",
+      "language": "ES",
+      "statement": "¿Qué loro sudamericano tranquilo y robusto es conocido por su carácter sosegado y por emitir un bufido suave cuando se asusta?",
+      "options": ["Loro Pionus", "Periquito", "Canario"],
+      "correctIndex": 0,
+      "educationalTip": "Los loros Pionus son apreciados por su temperamento dulce y equilibrado."
+    },
+    {
+      "category": "BIRDS",
+      "language": "ES",
+      "statement": "¿Con qué material conviene cubrir la bandeja inferior de la jaula de un ave?",
+      "options": ["Arena perfumada para gatos", "Papel de periódico liso, papel de estraza o papel absorbente para poder vigilar las deposiciones a diario", "Virutas de cedro o pino aromático"],
+      "correctIndex": 1,
+      "educationalTip": "Evita virutas aromáticas y arenas con polvo, ya que irritan las vías respiratorias de las aves."
+    },
+    {
+      "category": "BIRDS",
+      "language": "ES",
+      "statement": "¿Cómo expresan bienestar las aves a través del plumaje?",
+      "options": ["Arrancándose las plumas", "Dando una sacudida suave de todo el plumaje y esponjándose cómodamente en la percha", "Manteniendo las alas abiertas y rígidas"],
+      "correctIndex": 1,
+      "educationalTip": "Una sacudida suave de plumas seguida de rechinar de pico indica que tu ave se siente plenamente segura."
+    },
+    {
+      "category": "BIRDS",
+      "language": "ES",
+      "statement": "¿Por qué adoptar un loro adulto en un refugio de aves suele ser una opción excelente?",
+      "options": ["Porque los loros adultos viven poco", "Su personalidad adulta ya está definida, muchos ya son sociables y el refugio te ayuda a encontrar al compañero ideal", "Porque no necesitan jaula"],
+      "correctIndex": 1,
+      "educationalTip": "Miles de loros afectuosos esperan en santuarios y protectoras un hogar paciente y responsable."
+    },
+    {
+      "category": "BIRDS",
+      "language": "ES",
+      "statement": "¿Cuál es el elemento más importante para cuidar cualquier ave de compañía?",
+      "options": ["Una jaula dorada muy cara", "Paciencia diaria, enriquecimiento mental, alimentación fresca y compañía respetuosa", "Enseñarle a hablar"],
+      "correctIndex": 1,
+      "educationalTip": "Las aves son animales de bandada: ¡para tu ave de compañía, tú eres su bandada!"
+    },
+    {
+      "category": "BIRDS",
+      "language": "ES",
+      "statement": "¿Qué pequeña cotorra sudamericana cariñosa es conocida por su volumen moderado en comparación con otras conuras y su cola granate?",
+      "options": ["Cotorra de mejillas verdes (Pyrrhura molinae)", "Cotorra de la Patagonia", "Conura de cabeza azul"],
+      "correctIndex": 0,
+      "educationalTip": "Las cotorras de mejillas verdes son juguetonas y muy afectuosas, ideales para pisos."
+    },
+    {
+      "category": "BIRDS",
+      "language": "ES",
+      "statement": "¿Por qué deben retirarse las semillas y huesos de frutas (como manzana, cereza o melocotón) antes de dárselas a las aves?",
+      "options": ["Porque son demasiado ácidos", "Contienen compuestos cianogénicos que liberan cianuro tóxico al digerirse", "Porque manchan las plumas"],
+      "correctIndex": 1,
+      "educationalTip": "Los gajos de manzana son un premio saludable y crujiente una vez retiradas todas las semillas y el corazón."
+    },
+    {
+      "category": "BIRDS",
+      "language": "ES",
+      "statement": "¿Qué es el 'aloacicalamiento' (allopreening) entre aves que conviven juntas?",
+      "options": ["Pelearse por las perchas", "Limpiarse mutuamente con suavidad las plumas de la cabeza y el cuello (donde no llegan solas) para reforzar el vínculo", "Mudar las plumas de vuelo"],
+      "correctIndex": 1,
+      "educationalTip": "Cuando un loro agacha la cabeza para que le rasques suavemente las plumas nuevas, te está invitando a acicalarlo."
+    },
+    {
+      "category": "BIRDS",
+      "language": "ES",
+      "statement": "¿Por qué es peligroso quedarse dormido en la cama o el sofá con un ave pequeña fuera de su jaula?",
+      "options": ["Porque las aves roncan fuerte", "Una persona dormida puede darse la vuelta sin querer y aplastar o asfixiar al ave", "Porque las aves roban las mantas"],
+      "correctIndex": 1,
+      "educationalTip": "Devuelve siempre a tu ave a la seguridad de su jaula antes de echar una siesta o irte a dormir."
+    },
+    {
+      "category": "BIRDS",
+      "language": "ES",
+      "statement": "¿Qué cotorra australiana colorida se reconoce por su barriga rosada, sus alas turquesa y su carácter pacífico?",
+      "options": ["Periquito de Bourke (Neopsephotus bourkii)", "Guacamayo escarlata", "Loro amazónico de cabeza amarilla"],
+      "correctIndex": 0,
+      "educationalTip": "Los periquitos de Bourke son activos al amanecer y al anochecer y emiten un gorjeo suave y melodioso."
+    },
+    {
+      "category": "BIRDS",
+      "language": "ES",
+      "statement": "¿Cuál es el objetivo de la 'conversión a pienso' cuando se adopta un ave alimentada solo con semillas?",
+      "options": ["Cambiar el color de la jaula", "Hacer una transición gradual hacia pienso formulado equilibrado y verduras para prevenir el hígado graso", "Enseñar al ave a nadar"],
+      "correctIndex": 1,
+      "educationalTip": "Haz el cambio de dieta poco a poco durante varias semanas controlando el peso y las deposiciones."
+    },
+    {
+      "category": "BIRDS",
+      "language": "ES",
+      "statement": "¿Por qué los loros a veces se cuelgan boca abajo del techo de la jaula batiendo las alas con fuerza?",
+      "options": ["Porque se han quedado enganchados", "Es una explosión de alegría, ejercicio muscular y juego", "Porque intentan vencer la gravedad"],
+      "correctIndex": 1,
+      "educationalTip": "Batir las alas ejercita la musculatura pectoral y ayuda a las aves de interior a quemar energía."
+    },
+    {
+      "category": "BIRDS",
+      "language": "ES",
+      "statement": "¿Qué productos de limpieza domésticos NO deben usarse nunca cerca de las aves de compañía?",
+      "options": ["Agua tibia y vinagre blanco diluido", "Lejía, amoníaco, limpiadores de hornos y desinfectantes en aerosol", "Jabón neutro sin perfume"],
+      "correctIndex": 1,
+      "educationalTip": "Los vapores químicos fuertes pueden dañar mortalmente los sacos aéreos de un ave en pocos minutos."
+    },
+    {
+      "category": "BIRDS",
+      "language": "ES",
+      "statement": "¿Para qué sirve un 'arnés de vuelo seguro' para aves?",
+      "options": ["Para pasear un ave bajo el agua", "Para salir al exterior con un loro entrenado para que tome el sol y el aire fresco sin riesgo de que escape volando", "Para evitar que el ave coma"],
+      "correctIndex": 1,
+      "educationalTip": "Acostumbra al ave gradualmente al arnés dentro de casa con premios antes de salir nunca a la calle."
+    },
+    {
+      "category": "BIRDS",
+      "language": "ES",
+      "statement": "¿Por qué las aves tienen un metabolismo mucho más rápido y una temperatura corporal más alta (unos 40–42 °C) que los humanos?",
+      "options": ["Porque tienen un pelaje espeso", "El vuelo requiere un gasto energético enorme que impulsa un ritmo cardíaco, respiratorio y digestivo acelerado", "Porque no duermen nunca"],
+      "correctIndex": 1,
+      "educationalTip": "Por su metabolismo rápido, las aves deben tener alimento fresco disponible durante todo el día."
+    }
+  ]
+}
