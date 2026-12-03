@@ -37,10 +37,10 @@ public class WelcomeView {
     }
 
     private void buildUI() {
-        root.setPadding(new Insets(20, 40, 18, 40));
+        root.setPadding(new Insets(16, 40, 18, 40));
 
-        // --- TOP BRAND HEADER (idéntico a HistoryView, QuizView y SummaryView) ---
-        root.setTop(buildTopBrandBar());
+        // --- TOP BRAND HEADER ---
+        root.setTop(new BrandHeaderBar(app::showWelcomeView));
 
         // --- RESPONSIVE BREAKPOINTS ---
         DoubleBinding containerWidth = Bindings.createDoubleBinding(
@@ -48,7 +48,7 @@ public class WelcomeView {
                 root.widthProperty()
         );
         DoubleBinding cardHeightBinding = Bindings.createDoubleBinding(
-                () -> Math.min(Math.max(root.getHeight() - 165, 440), 560),
+                () -> Math.min(Math.max(root.getHeight() - 205, 420), 540),
                 root.heightProperty()
         );
 
@@ -174,37 +174,6 @@ public class WelcomeView {
 
         // --- SUBTLE FOOTER ---
         root.setBottom(buildFooterBar());
-    }
-
-    private HBox buildTopBrandBar() {
-        Label pawIcon = new Label("🐾");
-        pawIcon.setStyle("-fx-font-size: 20px; -fx-text-fill: #8A9A86;");
-
-        Label brandTitle = new Label("Nous Colls");
-        brandTitle.setStyle("-fx-font-family: 'Patrick Hand', 'Lato', sans-serif; -fx-font-size: 20px; -fx-font-weight: bold; -fx-text-fill: #25211E;");
-
-        Label brandSub = new Label(I18nManager.get("brand.shelter"));
-        brandSub.setStyle("-fx-font-size: 8.5px; -fx-font-weight: bold; -fx-text-fill: #25211E;");
-
-        VBox brandTexts = new VBox(0, brandTitle, brandSub);
-        HBox brandBox = new HBox(8, pawIcon, brandTexts);
-        brandBox.setAlignment(Pos.CENTER_LEFT);
-
-        Region spacer = new Region();
-        HBox.setHgrow(spacer, Priority.ALWAYS);
-
-        Label mottoLabel = new Label(I18nManager.get("brand.motto"));
-        mottoLabel.setStyle("-fx-font-family: 'Patrick Hand', 'Lato', sans-serif; -fx-font-size: 14px; -fx-text-fill: #25211E;");
-
-        LanguageBar languageBar = new LanguageBar(app::showWelcomeView);
-
-        HBox rightHeader = new HBox(18, mottoLabel, languageBar);
-        rightHeader.setAlignment(Pos.CENTER_RIGHT);
-
-        HBox header = new HBox(brandBox, spacer, rightHeader);
-        header.setAlignment(Pos.CENTER);
-        header.setPadding(new Insets(0, 0, 14, 0));
-        return header;
     }
 
     private HBox buildFooterBar() {

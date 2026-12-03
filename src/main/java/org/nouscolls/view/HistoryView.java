@@ -37,7 +37,7 @@ public class HistoryView {
 
     @SuppressWarnings("unchecked")
     private void buildUI() {
-        root.setPadding(new Insets(20, 40, 18, 40));
+        root.setPadding(new Insets(16, 40, 18, 40));
 
         DoubleBinding contentWidthBinding = Bindings.createDoubleBinding(
                 () -> Math.min(Math.max(root.getWidth() - 120, 620), 940),
@@ -54,7 +54,7 @@ public class HistoryView {
         });
 
         // --- TOP BRAND HEADER ---
-        root.setTop(buildTopBrandBar());
+        root.setTop(new BrandHeaderBar(app::showHistoryView));
 
         // --- HERO TITLE SECTION ---
         Label kickerLabel = new Label(I18nManager.get("history.kicker"));
@@ -109,7 +109,6 @@ public class HistoryView {
         table.setMinHeight(240);
         table.setPlaceholder(new Label(I18nManager.get("history.empty")));
 
-        // Clip inner table rows cleanly so they never overlap the outer rounded border
         Rectangle tableClip = new Rectangle();
         tableClip.setArcWidth(29);
         tableClip.setArcHeight(29);
@@ -281,37 +280,6 @@ public class HistoryView {
 
         // --- SUBTLE FOOTER ---
         root.setBottom(buildFooterBar());
-    }
-
-    private HBox buildTopBrandBar() {
-        Label pawIcon = new Label("🐾");
-        pawIcon.setStyle("-fx-font-size: 20px; -fx-text-fill: #8A9A86;");
-
-        Label brandTitle = new Label("Nous Colls");
-        brandTitle.setStyle("-fx-font-family: 'Patrick Hand', 'Lato', sans-serif; -fx-font-size: 20px; -fx-font-weight: bold; -fx-text-fill: #25211E;");
-
-        Label brandSub = new Label(I18nManager.get("brand.shelter"));
-        brandSub.setStyle("-fx-font-size: 8.5px; -fx-font-weight: bold; -fx-text-fill: #25211E;");
-
-        VBox brandTexts = new VBox(0, brandTitle, brandSub);
-        HBox brandBox = new HBox(8, pawIcon, brandTexts);
-        brandBox.setAlignment(Pos.CENTER_LEFT);
-
-        Region spacer = new Region();
-        HBox.setHgrow(spacer, Priority.ALWAYS);
-
-        Label mottoLabel = new Label(I18nManager.get("brand.motto"));
-        mottoLabel.setStyle("-fx-font-family: 'Patrick Hand', 'Lato', sans-serif; -fx-font-size: 14px; -fx-text-fill: #25211E;");
-
-        LanguageBar languageBar = new LanguageBar(app::showHistoryView);
-
-        HBox rightHeader = new HBox(18, mottoLabel, languageBar);
-        rightHeader.setAlignment(Pos.CENTER_RIGHT);
-
-        HBox header = new HBox(brandBox, spacer, rightHeader);
-        header.setAlignment(Pos.CENTER);
-        header.setPadding(new Insets(0, 0, 14, 0));
-        return header;
     }
 
     private HBox buildFooterBar() {

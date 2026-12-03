@@ -34,7 +34,7 @@ public class QuizView {
     }
 
     private void renderCurrentQuestion() {
-        root.setPadding(new Insets(20, 40, 18, 40));
+        root.setPadding(new Insets(16, 40, 18, 40));
 
         // Responsive column width matching Figma proportions
         DoubleBinding contentWidthBinding = Bindings.createDoubleBinding(
@@ -51,8 +51,11 @@ public class QuizView {
             }
         });
 
-        // --- TOP BRAND HEADER (Nous Colls + Slogan + LanguageBar) ---
-        root.setTop(buildTopBrandBar());
+        // --- TOP BRAND HEADER ---
+        root.setTop(new BrandHeaderBar(() -> {
+            quizService.switchSessionLanguage(I18nManager.getCurrentLanguageCode());
+            renderCurrentQuestion();
+        }));
 
         Question q = quizService.getCurrentQuestion();
         int currentNum = quizService.getCurrentQuestionNumber();
@@ -199,40 +202,6 @@ public class QuizView {
         root.setBottom(buildFooterBar());
 
         Platform.runLater(root::requestFocus);
-    }
-
-    private HBox buildTopBrandBar() {
-        Label pawIcon = new Label("🐾");
-        pawIcon.setStyle("-fx-font-size: 20px; -fx-text-fill: #8A9A86;");
-
-        Label brandTitle = new Label("Nous Colls");
-        brandTitle.setStyle("-fx-font-family: 'Patrick Hand', 'Lato', sans-serif; -fx-font-size: 20px; -fx-font-weight: bold; -fx-text-fill: #25211E;");
-
-        Label brandSub = new Label(I18nManager.get("brand.shelter"));
-        brandSub.setStyle("-fx-font-size: 8.5px; -fx-font-weight: bold; -fx-text-fill: #25211E;");
-
-        VBox brandTexts = new VBox(0, brandTitle, brandSub);
-        HBox brandBox = new HBox(8, pawIcon, brandTexts);
-        brandBox.setAlignment(Pos.CENTER_LEFT);
-
-        Region spacer = new Region();
-        HBox.setHgrow(spacer, Priority.ALWAYS);
-
-        Label mottoLabel = new Label(I18nManager.get("brand.motto"));
-        mottoLabel.setStyle("-fx-font-family: 'Patrick Hand', 'Lato', sans-serif; -fx-font-size: 14px; -fx-text-fill: #25211E;");
-
-        LanguageBar languageBar = new LanguageBar(() -> {
-            quizService.switchSessionLanguage(I18nManager.getCurrentLanguageCode());
-            renderCurrentQuestion();
-        });
-
-        HBox rightHeader = new HBox(18, mottoLabel, languageBar);
-        rightHeader.setAlignment(Pos.CENTER_RIGHT);
-
-        HBox header = new HBox(brandBox, spacer, rightHeader);
-        header.setAlignment(Pos.CENTER);
-        header.setPadding(new Insets(0, 0, 14, 0));
-        return header;
     }
 
     private HBox buildFooterBar() {

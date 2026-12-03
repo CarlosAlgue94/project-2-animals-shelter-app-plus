@@ -35,17 +35,15 @@ public class SummaryView {
     }
 
     private void buildUI() {
-        root.setPadding(new Insets(20, 40, 18, 40));
+        root.setPadding(new Insets(16, 40, 18, 40));
 
         DoubleBinding cardWidthBinding = Bindings.createDoubleBinding(
                 () -> Math.min(Math.max(root.getWidth() - 120, 480), 740),
                 root.widthProperty()
         );
 
-        // Limita la altura máxima de la tarjeta para que sus 4 esquinas redondeadas
-        // siempre sean visibles entre la cabecera y el pie de página
         DoubleBinding maxCardHeightBinding = Bindings.createDoubleBinding(
-                () -> Math.max(root.getHeight() - 165, 380),
+                () -> Math.max(root.getHeight() - 185, 420),
                 root.heightProperty()
         );
 
@@ -59,20 +57,31 @@ public class SummaryView {
         });
 
         // --- TOP BRAND HEADER ---
-        root.setTop(buildTopBrandBar());
+        root.setTop(new BrandHeaderBar(() -> {
+            quizService.switchSessionLanguage(I18nManager.getCurrentLanguageCode());
+            app.showSummaryView();
+        }));
 
-        // --- OUTER SUMMARY CARD (mantiene borde redondeado y sombra intactos) ---
+        List<FailedQuestionAttempt> failed = quizService.getFailedAttempts();
+        boolean hasFailures = !failed.isEmpty();
+
+        // --- OUTER SUMMARY CARD ---
         VBox summaryCard = new VBox();
         summaryCard.getStyleClass().add("summary-card");
         summaryCard.prefWidthProperty().bind(cardWidthBinding);
         summaryCard.maxWidthProperty().bind(cardWidthBinding);
-        summaryCard.maxHeightProperty().bind(maxCardHeightBinding);
         summaryCard.setAlignment(Pos.CENTER);
 
-        // --- INNER SCROLLABLE CONTENT ---
-        VBox cardContent = new VBox(16);
+        if (hasFailures) {
+            summaryCard.maxHeightProperty().bind(maxCardHeightBinding);
+        } else {
+            summaryCard.setMaxHeight(Region.USE_PREF_SIZE);
+        }
+
+        // --- INNER CONTENT ---
+        VBox cardContent = new VBox(15);
         cardContent.setAlignment(Pos.CENTER);
-        cardContent.setPadding(new Insets(2, 8, 2, 2));
+        cardContent.setPadding(new Insets(2, hasFailures ? 8 : 2, 2, 2));
 
         Label kickerLabel = new Label(I18nManager.get("summary.kicker"));
         kickerLabel.getStyleClass().add("summary-kicker");
@@ -134,8 +143,7 @@ public class SummaryView {
         cardContent.getChildren().addAll(headerTexts, scoreRing, pillsRow, buttonsRow);
 
         // --- MISSED QUESTIONS REVIEW ---
-        List<FailedQuestionAttempt> failed = quizService.getFailedAttempts();
-        if (!failed.isEmpty()) {
+        if (hasFailures) {
             Separator sep = new Separator();
             VBox.setMargin(sep, new Insets(4, 0, 0, 0));
 
@@ -175,15 +183,17 @@ public class SummaryView {
         kindNote.setStyle("-fx-font-size: 11.5px; -fx-text-fill: #F7F4EF;");
         cardContent.getChildren().add(kindNote);
 
-        // ScrollPane interno dentro del padding de .summary-card
-        ScrollPane innerScroll = new ScrollPane(cardContent);
-        innerScroll.setFitToWidth(true);
-        innerScroll.setHbarPolicy(ScrollPane.ScrollBarPolicy.NEVER);
-        innerScroll.setVbarPolicy(ScrollPane.ScrollBarPolicy.AS_NEEDED);
-        innerScroll.setStyle("-fx-background-color: transparent; -fx-background: transparent; -fx-padding: 0;");
-        VBox.setVgrow(innerScroll, Priority.ALWAYS);
-
-        summaryCard.getChildren().add(innerScroll);
+        if (hasFailures) {
+            ScrollPane innerScroll = new ScrollPane(cardContent);
+            innerScroll.setFitToWidth(true);
+            innerScroll.setHbarPolicy(ScrollPane.ScrollBarPolicy.NEVER);
+            innerScroll.setVbarPolicy(ScrollPane.ScrollBarPolicy.AS_NEEDED);
+            innerScroll.setStyle("-fx-background-color: transparent; -fx-background: transparent; -fx-padding: 0;");
+            VBox.setVgrow(innerScroll, Priority.ALWAYS);
+            summaryCard.getChildren().add(innerScroll);
+        } else {
+            summaryCard.getChildren().add(cardContent);
+        }
 
         VBox centerWrapper = new VBox(summaryCard);
         centerWrapper.setAlignment(Pos.CENTER);
@@ -207,13 +217,11 @@ public class SummaryView {
 
         double center = boxSize / 2.0;
 
-        // Background track circle filled with Sorra (#F7F4EF) for crisp contrast on Sage Green
         Circle trackCircle = new Circle(center, center, radius);
         trackCircle.setFill(Color.web("#F7F4EF"));
         trackCircle.setStroke(Color.web("#D8CFC2"));
         trackCircle.setStrokeWidth(strokeWidth);
 
-        // Foreground progress arc in Peach Orange (#F4A261)
         Arc progressArc = new Arc(center, center, radius, radius, 90, -(percentage / 100.0) * 360.0);
         progressArc.setType(ArcType.OPEN);
         progressArc.setFill(Color.TRANSPARENT);
@@ -237,40 +245,6 @@ public class SummaryView {
         ringContainer.setMinSize(boxSize, boxSize);
         ringContainer.setMaxSize(boxSize, boxSize);
         return ringContainer;
-    }
-
-    private HBox buildTopBrandBar() {
-        Label pawIcon = new Label("🐾");
-        pawIcon.setStyle("-fx-font-size: 20px; -fx-text-fill: #8A9A86;");
-
-        Label brandTitle = new Label("Nous Colls");
-        brandTitle.setStyle("-fx-font-family: 'Patrick Hand', 'Lato', sans-serif; -fx-font-size: 20px; -fx-font-weight: bold; -fx-text-fill: #25211E;");
-
-        Label brandSub = new Label(I18nManager.get("brand.shelter"));
-        brandSub.setStyle("-fx-font-size: 8.5px; -fx-font-weight: bold; -fx-text-fill: #25211E;");
-
-        VBox brandTexts = new VBox(0, brandTitle, brandSub);
-        HBox brandBox = new HBox(8, pawIcon, brandTexts);
-        brandBox.setAlignment(Pos.CENTER_LEFT);
-
-        Region spacer = new Region();
-        HBox.setHgrow(spacer, Priority.ALWAYS);
-
-        Label mottoLabel = new Label(I18nManager.get("brand.motto"));
-        mottoLabel.setStyle("-fx-font-family: 'Patrick Hand', 'Lato', sans-serif; -fx-font-size: 14px; -fx-text-fill: #25211E;");
-
-        LanguageBar languageBar = new LanguageBar(() -> {
-            quizService.switchSessionLanguage(I18nManager.getCurrentLanguageCode());
-            app.showSummaryView();
-        });
-
-        HBox rightHeader = new HBox(18, mottoLabel, languageBar);
-        rightHeader.setAlignment(Pos.CENTER_RIGHT);
-
-        HBox header = new HBox(brandBox, spacer, rightHeader);
-        header.setAlignment(Pos.CENTER);
-        header.setPadding(new Insets(0, 0, 14, 0));
-        return header;
     }
 
     private HBox buildFooterBar() {

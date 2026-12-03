@@ -1,8 +1,9 @@
 package org.nouscolls;
 
 import javafx.application.Application;
-import javafx.scene.text.Font;
 import javafx.scene.Scene;
+import javafx.scene.image.Image;
+import javafx.scene.text.Font;
 import javafx.stage.Stage;
 import org.nouscolls.repository.DataRepository;
 import org.nouscolls.repository.DatabaseSeeder;
@@ -15,6 +16,7 @@ import org.nouscolls.view.QuizView;
 import org.nouscolls.view.SummaryView;
 import org.nouscolls.view.WelcomeView;
 
+import java.io.InputStream;
 import java.util.Objects;
 
 public class MainApp extends Application {
@@ -25,6 +27,11 @@ public class MainApp extends Application {
     @Override
     public void start(Stage stage) {
         this.primaryStage = stage;
+
+        InputStream iconStream = getClass().getResourceAsStream("/images/favicon.png");
+        if (iconStream != null) {
+            stage.getIcons().add(new Image(iconStream));
+        }
 
         DataRepository repository = new MongoDataRepository();
         DatabaseSeeder.seedIfEmpty(repository);
