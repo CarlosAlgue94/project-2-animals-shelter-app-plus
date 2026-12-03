@@ -174,12 +174,9 @@ public class QuizView {
             }
         });
 
-        // --- BOTTOM ACTION BAR (Centered Next CTA + Subtle Quit Button) ---
-        Button quitBtn = new Button(I18nManager.get("quiz.quit"));
-        quitBtn.setStyle(
-                "-fx-background-color: transparent; -fx-text-fill: #25211E; -fx-font-size: 13px; " +
-                        "-fx-font-weight: bold; -fx-cursor: hand; -fx-underline: true;"
-        );
+        // --- BOTTOM ACTION BAR (Centered Next CTA + Ghost Back Button) ---
+        Button quitBtn = new Button("←   " + I18nManager.get("quiz.quit"));
+        quitBtn.getStyleClass().add("quiz-quit-btn");
         quitBtn.setOnAction(e -> confirmQuit());
 
         StackPane bottomActionPane = new StackPane();

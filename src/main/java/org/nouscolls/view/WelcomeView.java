@@ -37,18 +37,18 @@ public class WelcomeView {
     }
 
     private void buildUI() {
-        LanguageBar languageBar = new LanguageBar(app::showWelcomeView);
-        BorderPane.setMargin(languageBar, new Insets(0, 0, 16, 0));
-        root.setTop(languageBar);
-        root.setPadding(new Insets(18, 36, 24, 36));
+        root.setPadding(new Insets(20, 40, 18, 40));
+
+        // --- TOP BRAND HEADER (idéntico a HistoryView, QuizView y SummaryView) ---
+        root.setTop(buildTopBrandBar());
 
         // --- RESPONSIVE BREAKPOINTS ---
         DoubleBinding containerWidth = Bindings.createDoubleBinding(
-                () -> Math.min(Math.max(root.getWidth() - 72, 680), 1240),
+                () -> Math.min(Math.max(root.getWidth() - 80, 680), 1240),
                 root.widthProperty()
         );
         DoubleBinding cardHeightBinding = Bindings.createDoubleBinding(
-                () -> Math.min(Math.max(root.getHeight() - 120, 460), 570),
+                () -> Math.min(Math.max(root.getHeight() - 165, 440), 560),
                 root.heightProperty()
         );
 
@@ -171,6 +171,55 @@ public class WelcomeView {
         VBox centerWrapper = new VBox(splitLayout);
         centerWrapper.setAlignment(Pos.CENTER);
         root.setCenter(centerWrapper);
+
+        // --- SUBTLE FOOTER ---
+        root.setBottom(buildFooterBar());
+    }
+
+    private HBox buildTopBrandBar() {
+        Label pawIcon = new Label("🐾");
+        pawIcon.setStyle("-fx-font-size: 20px; -fx-text-fill: #8A9A86;");
+
+        Label brandTitle = new Label("Nous Colls");
+        brandTitle.setStyle("-fx-font-family: 'Patrick Hand', 'Lato', sans-serif; -fx-font-size: 20px; -fx-font-weight: bold; -fx-text-fill: #25211E;");
+
+        Label brandSub = new Label(I18nManager.get("brand.shelter"));
+        brandSub.setStyle("-fx-font-size: 8.5px; -fx-font-weight: bold; -fx-text-fill: #25211E;");
+
+        VBox brandTexts = new VBox(0, brandTitle, brandSub);
+        HBox brandBox = new HBox(8, pawIcon, brandTexts);
+        brandBox.setAlignment(Pos.CENTER_LEFT);
+
+        Region spacer = new Region();
+        HBox.setHgrow(spacer, Priority.ALWAYS);
+
+        Label mottoLabel = new Label(I18nManager.get("brand.motto"));
+        mottoLabel.setStyle("-fx-font-family: 'Patrick Hand', 'Lato', sans-serif; -fx-font-size: 14px; -fx-text-fill: #25211E;");
+
+        LanguageBar languageBar = new LanguageBar(app::showWelcomeView);
+
+        HBox rightHeader = new HBox(18, mottoLabel, languageBar);
+        rightHeader.setAlignment(Pos.CENTER_RIGHT);
+
+        HBox header = new HBox(brandBox, spacer, rightHeader);
+        header.setAlignment(Pos.CENTER);
+        header.setPadding(new Insets(0, 0, 14, 0));
+        return header;
+    }
+
+    private HBox buildFooterBar() {
+        Label leftFooter = new Label(I18nManager.get("brand.footer.left"));
+        leftFooter.setStyle("-fx-font-size: 11px; -fx-text-fill: #25211E;");
+
+        Region spacer = new Region();
+        HBox.setHgrow(spacer, Priority.ALWAYS);
+
+        Label rightFooter = new Label(I18nManager.get("brand.footer.right"));
+        rightFooter.setStyle("-fx-font-size: 11px; -fx-text-fill: #25211E;");
+
+        HBox footer = new HBox(leftFooter, spacer, rightFooter);
+        footer.setPadding(new Insets(12, 0, 0, 0));
+        return footer;
     }
 
     private TitledPane buildCategoryAccordion(ObjectProperty<CategoryItem> selectedCategory) {

@@ -395,6 +395,24 @@
     -fx-text-fill: rgba(37, 33, 30, 0.50);
     -fx-opacity: 1.0;
 }
+.quiz-quit-btn {
+    -fx-background-color: transparent;
+    -fx-border-color: rgba(110, 93, 79, 0.55);
+    -fx-border-width: 1.3px;
+    -fx-border-radius: 10px;
+    -fx-background-radius: 10px;
+    -fx-text-fill: #25211E;
+    -fx-font-family: "Lato", sans-serif;
+    -fx-font-size: 13.5px;
+    -fx-font-weight: bold;
+    -fx-padding: 10px 18px;
+    -fx-cursor: hand;
+}
+
+.quiz-quit-btn:hover {
+    -fx-background-color: #EFEAE1;
+    -fx-border-color: #6E5D4F;
+}
 
 /* ==========================================================================
    SUMMARY VIEW — PALETA CORPORATIVA "CALIDESA NATURAL" (60/30/10)

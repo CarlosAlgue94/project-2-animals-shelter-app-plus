@@ -42,6 +42,13 @@ public class SummaryView {
                 root.widthProperty()
         );
 
+        // Limita la altura máxima de la tarjeta para que sus 4 esquinas redondeadas
+        // siempre sean visibles entre la cabecera y el pie de página
+        DoubleBinding maxCardHeightBinding = Bindings.createDoubleBinding(
+                () -> Math.max(root.getHeight() - 165, 380),
+                root.heightProperty()
+        );
+
         root.widthProperty().addListener((obs, oldV, newV) -> {
             boolean isCompact = newV.doubleValue() < 900 || root.getHeight() < 650;
             if (isCompact) {
@@ -54,13 +61,18 @@ public class SummaryView {
         // --- TOP BRAND HEADER ---
         root.setTop(buildTopBrandBar());
 
-        // --- SUMMARY CARD ---
-        VBox summaryCard = new VBox(16);
+        // --- OUTER SUMMARY CARD (mantiene borde redondeado y sombra intactos) ---
+        VBox summaryCard = new VBox();
         summaryCard.getStyleClass().add("summary-card");
         summaryCard.prefWidthProperty().bind(cardWidthBinding);
         summaryCard.maxWidthProperty().bind(cardWidthBinding);
-        summaryCard.setMaxHeight(Region.USE_PREF_SIZE);
+        summaryCard.maxHeightProperty().bind(maxCardHeightBinding);
         summaryCard.setAlignment(Pos.CENTER);
+
+        // --- INNER SCROLLABLE CONTENT ---
+        VBox cardContent = new VBox(16);
+        cardContent.setAlignment(Pos.CENTER);
+        cardContent.setPadding(new Insets(2, 8, 2, 2));
 
         Label kickerLabel = new Label(I18nManager.get("summary.kicker"));
         kickerLabel.getStyleClass().add("summary-kicker");
@@ -119,7 +131,7 @@ public class SummaryView {
         buttonsRow.setAlignment(Pos.CENTER);
         VBox.setMargin(buttonsRow, new Insets(4, 0, 0, 0));
 
-        summaryCard.getChildren().addAll(headerTexts, scoreRing, pillsRow, buttonsRow);
+        cardContent.getChildren().addAll(headerTexts, scoreRing, pillsRow, buttonsRow);
 
         // --- MISSED QUESTIONS REVIEW ---
         List<FailedQuestionAttempt> failed = quizService.getFailedAttempts();
@@ -156,25 +168,28 @@ public class SummaryView {
                 missedList.getChildren().add(itemBox);
             }
 
-            summaryCard.getChildren().addAll(sep, failedHeader, missedList);
+            cardContent.getChildren().addAll(sep, failedHeader, missedList);
         }
 
         Label kindNote = new Label(I18nManager.get("summary.kind.note"));
         kindNote.setStyle("-fx-font-size: 11.5px; -fx-text-fill: #F7F4EF;");
-        summaryCard.getChildren().add(kindNote);
+        cardContent.getChildren().add(kindNote);
+
+        // ScrollPane interno dentro del padding de .summary-card
+        ScrollPane innerScroll = new ScrollPane(cardContent);
+        innerScroll.setFitToWidth(true);
+        innerScroll.setHbarPolicy(ScrollPane.ScrollBarPolicy.NEVER);
+        innerScroll.setVbarPolicy(ScrollPane.ScrollBarPolicy.AS_NEEDED);
+        innerScroll.setStyle("-fx-background-color: transparent; -fx-background: transparent; -fx-padding: 0;");
+        VBox.setVgrow(innerScroll, Priority.ALWAYS);
+
+        summaryCard.getChildren().add(innerScroll);
 
         VBox centerWrapper = new VBox(summaryCard);
         centerWrapper.setAlignment(Pos.CENTER);
         centerWrapper.setPadding(new Insets(4, 0, 8, 0));
 
-        ScrollPane outerScroll = new ScrollPane(centerWrapper);
-        outerScroll.setFitToWidth(true);
-        outerScroll.setFitToHeight(true);
-        outerScroll.setHbarPolicy(ScrollPane.ScrollBarPolicy.NEVER);
-        outerScroll.setVbarPolicy(ScrollPane.ScrollBarPolicy.AS_NEEDED);
-        outerScroll.setStyle("-fx-background-color: transparent; -fx-background: transparent; -fx-padding: 0;");
-
-        root.setCenter(outerScroll);
+        root.setCenter(centerWrapper);
 
         // --- SUBTLE FOOTER ---
         root.setBottom(buildFooterBar());
