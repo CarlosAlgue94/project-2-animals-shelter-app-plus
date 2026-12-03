@@ -1,8 +1,9 @@
-# Compiled class files
+# Compiled class files & Packaging
 *.class
 target/
 build/
 out/
+dist/
 
 # IntelliJ IDEA
 .idea/
