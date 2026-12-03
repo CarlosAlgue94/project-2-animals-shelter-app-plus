@@ -9,6 +9,7 @@ dist/
 .idea/
 *.iml
 *.iws
+dependency-reduced-pom.xml
 
 # Eclipse / VS Code
 .classpath
