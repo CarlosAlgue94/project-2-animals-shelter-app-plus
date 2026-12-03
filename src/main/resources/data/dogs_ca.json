@@ -4,7 +4,11 @@
       "category": "DOGS",
       "language": "CA",
       "statement": "Quina és l'única part del cos on els gossos tenen glàndules sudorípares funcionals per regular la temperatura?",
-      "options": ["A la llengua i el musell", "Als coixinets de les potes", "Darrere les orelles"],
+      "options": [
+        "A la llengua i el musell",
+        "Als coixinets de les potes",
+        "Darrere les orelles"
+      ],
       "correctIndex": 1,
       "educationalTip": "Els gossos es refreden principalment panteixant i suant lleugerament només pels coixinets de les potes."
     },
@@ -12,31 +16,47 @@
       "category": "DOGS",
       "language": "CA",
       "statement": "Quina gamma de colors poden percebre principalment els gossos a causa de la seva visió dicromàtica?",
-      "options": ["Tons de blau i groc", "Tons de vermell i verd", "Només escala de grisos"],
-      "correctIndex": 0,
+      "options": [
+        "Tons de vermell i verd",
+        "Tons de blau i groc",
+        "Només escala de grisos"
+      ],
+      "correctIndex": 1,
       "educationalTip": "Tria joguines blaves o grogues en lloc de vermelles perquè el teu gos les vegi fàcilment sobre l'herba verda."
     },
     {
       "category": "DOGS",
       "language": "CA",
       "statement": "Quin compost present a la xocolata és altament tòxic per als gossos?",
-      "options": ["Lactosa", "Fructosa", "Teobromina"],
-      "correctIndex": 2,
+      "options": [
+        "Lactosa",
+        "Teobromina",
+        "Fructosa"
+      ],
+      "correctIndex": 1,
       "educationalTip": "No donis mai xocolata ni cacau als gossos; la xocolata negra conté els nivells més alts de teobromina."
     },
     {
       "category": "DOGS",
       "language": "CA",
       "statement": "Quantes dents permanents té en total un gos adult sa?",
-      "options": ["32 dents", "42 dents", "48 dents"],
-      "correctIndex": 1,
+      "options": [
+        "42 dents",
+        "32 dents",
+        "48 dents"
+      ],
+      "correctIndex": 0,
       "educationalTip": "Raspallar-li les dents regularment ajuda a prevenir la tosca a les seves 42 dents d'adult."
     },
     {
       "category": "DOGS",
       "language": "CA",
       "statement": "Quina raça de gos és coneguda per no bordar de manera convencional i emetre en canvi un so semblant al cant tirolès?",
-      "options": ["Basenji", "Shiba Inu", "Whippet"],
+      "options": [
+        "Basenji",
+        "Shiba Inu",
+        "Whippet"
+      ],
       "correctIndex": 0,
       "educationalTip": "Cada raça es comunica a la seva manera; aprendre el llenguatge del teu gos enforteix el vincle."
     },
@@ -44,15 +64,23 @@
       "category": "DOGS",
       "language": "CA",
       "statement": "Quina és la temperatura corporal normal en repòs d'un gos adult?",
-      "options": ["Entre 36,0 °C i 37,2 °C", "Entre 38,0 °C i 39,2 °C", "Entre 40,0 °C i 41,0 °C"],
-      "correctIndex": 1,
+      "options": [
+        "Entre 36,0 °C i 37,2 °C",
+        "Entre 40,0 °C i 41,0 °C",
+        "Entre 38,0 °C i 39,2 °C"
+      ],
+      "correctIndex": 2,
       "educationalTip": "La temperatura normal d'un gos és més alta que la humana; per sobre de 39,5 °C cal anar al veterinari."
     },
     {
       "category": "DOGS",
       "language": "CA",
       "statement": "Quina funció té l'òrgan vomeronasal (o òrgan de Jacobson) situat al paladar dels gossos?",
-      "options": ["Regular la producció de saliva", "Detectar feromones i senyals químics", "Equilibrar la pressió interna de l'oïda"],
+      "options": [
+        "Regular la producció de saliva",
+        "Detectar feromones i senyals químics",
+        "Equilibrar la pressió interna de l'oïda"
+      ],
       "correctIndex": 1,
       "educationalTip": "Deixar que el teu gos ensumi durant els passejos li aporta una estimulació mental essencial."
     },
@@ -60,23 +88,35 @@
       "category": "DOGS",
       "language": "CA",
       "statement": "Quin tret físic distingeix el Chow Chow i el Shar Pei de la gran majoria de races de gossos?",
-      "options": ["No tenen ungles retràctils a les potes del darrere", "Tenen la llengua de color blau fosc o negre", "Tenen una doble filera d'incisius"],
-      "correctIndex": 1,
+      "options": [
+        "Tenen la llengua de color blau fosc o negre",
+        "No tenen ungles retràctils a les potes del darrere",
+        "Tenen una doble filera d'incisius"
+      ],
+      "correctIndex": 0,
       "educationalTip": "Aquest pigment és natural en aquestes races, però qualsevol taca fosca nova l'ha de revisar un veterinari."
     },
     {
       "category": "DOGS",
       "language": "CA",
       "statement": "Com es deia la gossa de carrer soviètica que es va convertir en el primer ésser viu a orbitar la Terra el 1957?",
-      "options": ["Belka", "Strelka", "Laika"],
-      "correctIndex": 2,
+      "options": [
+        "Belka",
+        "Laika",
+        "Strelka"
+      ],
+      "correctIndex": 1,
       "educationalTip": "Laika va ser rescatada dels carrers de Moscou; adoptar gossos de refugi dona una nova vida als animals abandonats."
     },
     {
       "category": "DOGS",
       "language": "CA",
       "statement": "Quina estructura ocular permet als gossos veure-hi molt millor que els humans en condicions de poca llum?",
-      "options": ["El tapetum lucidum", "La fòvea central", "El cos ciliar"],
+      "options": [
+        "El tapetum lucidum",
+        "La fòvea central",
+        "El cos ciliar"
+      ],
       "correctIndex": 0,
       "educationalTip": "Tot i la seva bona visió nocturna, fes servir sempre collars reflectors o LED als passejos nocturns."
     },
@@ -84,7 +124,11 @@
       "category": "DOGS",
       "language": "CA",
       "statement": "Quant dura aproximadament el període de gestació d'una gossa?",
-      "options": ["Uns 45 dies", "Uns 63 dies", "Uns 90 dies"],
+      "options": [
+        "Uns 45 dies",
+        "Uns 63 dies",
+        "Uns 90 dies"
+      ],
       "correctIndex": 1,
       "educationalTip": "L'esterilització ajuda a prevenir camades no desitjades i redueix la superpoblació als refugis."
     },
@@ -92,15 +136,23 @@
       "category": "DOGS",
       "language": "CA",
       "statement": "Què indica generalment el badall d'un gos quan no té son ni s'acaba de despertar?",
-      "options": ["Un senyal de calma davant l'estrès o la incomoditat", "Una invitació directa a jugar o córrer", "Manca d'oxigen per sobreescalfament"],
-      "correctIndex": 0,
+      "options": [
+        "Una invitació directa a jugar o córrer",
+        "Un senyal de calma davant l'estrès o la incomoditat",
+        "Manca d'oxigen per sobreescalfament"
+      ],
+      "correctIndex": 1,
       "educationalTip": "Reconèixer senyals de calma subtils com badallar o llepar-se el musell t'ajuda a mantenir el teu gos tranquil."
     },
     {
       "category": "DOGS",
       "language": "CA",
       "statement": "Quina raça està reconeguda com la més ràpida del món, capaç d'assolir velocitats d'uns 72 km/h?",
-      "options": ["Llebrer anglès (Greyhound)", "Brac de Weimar", "Dòberman"],
+      "options": [
+        "Llebrer anglès (Greyhound)",
+        "Brac de Weimar",
+        "Dòberman"
+      ],
       "correctIndex": 0,
       "educationalTip": "Tot i la seva velocitat, els llebrers retirats són famosos per ser tranquil·líssims i afectuosos a casa."
     },
@@ -108,39 +160,59 @@
       "category": "DOGS",
       "language": "CA",
       "statement": "Quin tret físic únic de cada gos equival a l'empremta dactilar humana?",
-      "options": ["El patró de taques al paladar", "El patró de solcs i plecs de la seva trufa (nas)", "La forma exacta dels plecs de les orelles"],
-      "correctIndex": 1,
+      "options": [
+        "El patró de solcs i plecs de la seva trufa (nas)",
+        "El patró de taques al paladar",
+        "La forma exacta dels plecs de les orelles"
+      ],
+      "correctIndex": 0,
       "educationalTip": "Tot i que la trufa és única, el microxip continua sent el mètode més segur per recuperar un gos perdut."
     },
     {
       "category": "DOGS",
       "language": "CA",
       "statement": "Quina raça gegant originària de Suïssa és històricament famosa per rescatar persones perdudes a la neu dels Alps?",
-      "options": ["Terranova", "Sant Bernat", "Gran Danès"],
-      "correctIndex": 1,
+      "options": [
+        "Terranova",
+        "Gran Danès",
+        "Sant Bernat"
+      ],
+      "correctIndex": 2,
       "educationalTip": "Les races gegants requereixen cura articular, alimentació adaptada i molt espai per viure bé."
     },
     {
       "category": "DOGS",
       "language": "CA",
       "statement": "Per què els cadells neixen amb els ulls i els canals auditius completament tancats?",
-      "options": ["Per evitar infeccions pel líquid amniòtic", "Perquè el seu sistema nerviós encara és immadur i s'acaba de desenvolupar després de néixer", "Perquè el crani encara no té espai per als globus oculars"],
-      "correctIndex": 1,
+      "options": [
+        "Per evitar infeccions pel líquid amniòtic",
+        "Perquè el crani encara no té espai per als globus oculars",
+        "Perquè el seu sistema nerviós encara és immadur i s'acaba de desenvolupar després de néixer"
+      ],
+      "correctIndex": 2,
       "educationalTip": "Els cadells han de quedar-se amb la mare i els germans almenys 8 setmanes per a un bon desenvolupament social."
     },
     {
       "category": "DOGS",
       "language": "CA",
       "statement": "Quina raça mexicana gairebé no té pèl a causa d'una mutació genètica dominant?",
-      "options": ["Chihuahua", "Xoloitzcuintle", "Rhodesian Ridgeback"],
-      "correctIndex": 1,
+      "options": [
+        "Xoloitzcuintle",
+        "Chihuahua",
+        "Rhodesian Ridgeback"
+      ],
+      "correctIndex": 0,
       "educationalTip": "Els gossos sense pèl necessiten protector solar apte per a mascotes a l'estiu i abric a l'hivern."
     },
     {
       "category": "DOGS",
       "language": "CA",
       "statement": "Quina funció tenen les vibrisses (bigotis) situades al musell i sobre els ulls d'un gos?",
-      "options": ["Protegir la pell de les cremades solars", "Actuar com a sensors tàctils que detecten corrents d'aire i objectes propers", "Filtrar la pols abans que entri als narius"],
+      "options": [
+        "Protegir la pell de les cremades solars",
+        "Actuar com a sensors tàctils que detecten corrents d'aire i objectes propers",
+        "Filtrar la pols abans que entri als narius"
+      ],
       "correctIndex": 1,
       "educationalTip": "No retallis ni arrenquis mai els bigotis d'un gos, ja que els necessita per orientar-se."
     },
@@ -148,39 +220,59 @@
       "category": "DOGS",
       "language": "CA",
       "statement": "De quina espècie silvestre descendeixen directament tots els gossos domèstics actuals?",
-      "options": ["Del xacal daurat eurasiàtic", "D'una població extinta de llop gris", "De la guineu roja comuna"],
-      "correctIndex": 1,
+      "options": [
+        "Del xacal daurat eurasiàtic",
+        "De la guineu roja comuna",
+        "D'una població extinta de llop gris"
+      ],
+      "correctIndex": 2,
       "educationalTip": "Milers d'anys de domesticació han fet que els gossos prosperin amb la companyia humana i el reforç positiu."
     },
     {
       "category": "DOGS",
       "language": "CA",
       "statement": "Per què els gossos solen donar voltes en cercle abans d'estirar-se a dormir?",
-      "options": ["Per estimular la circulació sanguínia a les potes", "És un instint heretat per aixafar l'herba i comprovar que no hi hagi perills", "Per alinear el cos amb el camp magnètic terrestre"],
-      "correctIndex": 1,
+      "options": [
+        "És un instint heretat per aixafar l'herba i comprovar que no hi hagi perills",
+        "Per estimular la circulació sanguínia a les potes",
+        "Per alinear el cos amb el camp magnètic terrestre"
+      ],
+      "correctIndex": 0,
       "educationalTip": "Oferir-li un llit tou i tranquil en un racó sense corrents d'aire satisfà el seu instint natural."
     },
     {
       "category": "DOGS",
       "language": "CA",
       "statement": "Quina fruita habitual NO s'ha de donar mai als gossos perquè pot provocar una insuficiència renal aguda?",
-      "options": ["Nabius", "Raïm i panses", "Síndria sense llavors"],
-      "correctIndex": 1,
+      "options": [
+        "Nabius",
+        "Síndria sense llavors",
+        "Raïm i panses"
+      ],
+      "correctIndex": 2,
       "educationalTip": "Mantén el raïm, les panses i els aliments que en continguin lluny del seu abast, ja que fins i tot poca quantitat és tòxica."
     },
     {
       "category": "DOGS",
       "language": "CA",
       "statement": "Quin edulcorant artificial present en xiclets sense sucre i mantegues de cacauet és extremadament perillós per als gossos?",
-      "options": ["Xilitol (sucre de bedoll)", "Estèvia", "Sucralosa"],
-      "correctIndex": 0,
+      "options": [
+        "Estèvia",
+        "Xilitol (sucre de bedoll)",
+        "Sucralosa"
+      ],
+      "correctIndex": 1,
       "educationalTip": "Revisa sempre l'etiqueta de la mantega de cacauet abans de donar-la al teu gos per assegurar-te que no porta xilitol."
     },
     {
       "category": "DOGS",
       "language": "CA",
       "statement": "Quin és el propòsit principal de posar un microxip a un gos?",
-      "options": ["Rastrejar la seva ubicació GPS en temps real", "Proporcionar una identificació permanent vinculada a les dades de contacte del responsable", "Monitorar el ritme cardíac i la temperatura corporal"],
+      "options": [
+        "Rastrejar la seva ubicació GPS en temps real",
+        "Proporcionar una identificació permanent vinculada a les dades de contacte del responsable",
+        "Monitorar el ritme cardíac i la temperatura corporal"
+      ],
       "correctIndex": 1,
       "educationalTip": "Recorda actualitzar el telèfon i l'adreça al registre del microxip sempre que et mudis o canviïs de número."
     },
@@ -188,23 +280,35 @@
       "category": "DOGS",
       "language": "CA",
       "statement": "Quantes parpelles té un gos a cada ull?",
-      "options": ["Dues", "Tres", "Quatre"],
-      "correctIndex": 1,
+      "options": [
+        "Dues",
+        "Quatre",
+        "Tres"
+      ],
+      "correctIndex": 2,
       "educationalTip": "Els gossos tenen parpella superior, inferior i una tercera parpella (membrana nictitant) que protegeix i lubrica l'ull."
     },
     {
       "category": "DOGS",
       "language": "CA",
       "statement": "Quin sentit és el més desenvolupat en els gossos, estimat entre 10.000 i 100.000 vegades més agut que en els humans?",
-      "options": ["Oïda", "Olfacte", "Vista"],
-      "correctIndex": 1,
+      "options": [
+        "Oïda",
+        "Vista",
+        "Olfacte"
+      ],
+      "correctIndex": 2,
       "educationalTip": "Els jocs d'olfacte i les catifes ensumadores estimulen el seu sentit principal i redueixen l'avorriment."
     },
     {
       "category": "DOGS",
       "language": "CA",
       "statement": "Què és la 'regla del 3-3-3' que se sol aplicar quan s'adopta un gos d'un refugi?",
-      "options": ["3 àpats, 3 passejos i 3 migdiades al dia", "3 dies per descomprimir-se, 3 setmanes per aprendre la rutina i 3 mesos per sentir-se com a casa", "3 vacunes, 3 visites al veterinari i 3 classes d'ensinistrament"],
+      "options": [
+        "3 àpats, 3 passejos i 3 migdiades al dia",
+        "3 dies per descomprimir-se, 3 setmanes per aprendre la rutina i 3 mesos per sentir-se com a casa",
+        "3 vacunes, 3 visites al veterinari i 3 classes d'ensinistrament"
+      ],
       "correctIndex": 1,
       "educationalTip": "La paciència durant els primers tres mesos ajuda els gossos acabats d'adoptar a construir confiança i seguretat."
     },
@@ -212,7 +316,11 @@
       "category": "DOGS",
       "language": "CA",
       "statement": "Quina raça petita està reconeguda oficialment com la més petita del món per pes i alçada?",
-      "options": ["Pomerània", "Chihuahua", "Yorkshire Terrier"],
+      "options": [
+        "Pomerània",
+        "Chihuahua",
+        "Yorkshire Terrier"
+      ],
       "correctIndex": 1,
       "educationalTip": "Les races mini tenen ossos i tràquea delicats; fes servir un arnès encoixinat en lloc de collar al coll."
     },
@@ -220,7 +328,11 @@
       "category": "DOGS",
       "language": "CA",
       "statement": "Què és l''ull de balena' (whale eye) en el llenguatge corporal caní?",
-      "options": ["Quan el gos obre molt els ulls d'emoció pel menjar", "Quan es veu el blanc dels ulls perquè està estressat, incòmode o ansiós", "Una opacitat inofensiva del cristal·lí per l'edat"],
+      "options": [
+        "Quan el gos obre molt els ulls d'emoció pel menjar",
+        "Quan es veu el blanc dels ulls perquè està estressat, incòmode o ansiós",
+        "Una opacitat inofensiva del cristal·lí per l'edat"
+      ],
       "correctIndex": 1,
       "educationalTip": "Quan un gos mostra l'ull de balena, dona-li espai immediatament per evitar que augmenti la seva incomoditat."
     },
@@ -228,39 +340,59 @@
       "category": "DOGS",
       "language": "CA",
       "statement": "Quina raça amant de l'aigua originària del Canadà té membranes interdigitals i un doble mantell impermeable?",
-      "options": ["Labrador Retriever", "Bòxer", "Dàlmata"],
-      "correctIndex": 0,
+      "options": [
+        "Bòxer",
+        "Labrador Retriever",
+        "Dàlmata"
+      ],
+      "correctIndex": 1,
       "educationalTip": "Eixuga bé les orelles del teu gos després de nedar per prevenir otitis per humitat."
     },
     {
       "category": "DOGS",
       "language": "CA",
       "statement": "Quina afecció greu i mortal pot patir un gos deixat dins d'un cotxe aparcat fins i tot en un dia suau de 22 °C?",
-      "options": ["Hipotèrmia", "Cop de calor", "Artritis"],
-      "correctIndex": 1,
+      "options": [
+        "Hipotèrmia",
+        "Artritis",
+        "Cop de calor"
+      ],
+      "correctIndex": 2,
       "educationalTip": "L'interior d'un vehicle s'escalfa en pocs minuts fins i tot amb les finestres abaixades; no deixis mai un gos sol al cotxe."
     },
     {
       "category": "DOGS",
       "language": "CA",
       "statement": "Quantes dents de llet tenen els cadells abans que els surtin les dents definitives?",
-      "options": ["20 dents", "28 dents", "36 dents"],
-      "correctIndex": 1,
+      "options": [
+        "20 dents",
+        "36 dents",
+        "28 dents"
+      ],
+      "correctIndex": 2,
       "educationalTip": "Ofereix mossegadors de cautxú segurs durant el canvi de dents (entre els 3 i els 6 mesos) per calmar les genives."
     },
     {
       "category": "DOGS",
       "language": "CA",
       "statement": "Quina és la manera més segura de saludar un gos desconegut?",
-      "options": ["Allargar la mà directament per sobre del seu cap", "Demanar permís al responsable, posar-se de costat i deixar que el gos s'acosti a ensumar", "Mirar-lo fixament als ulls ajupint-se molt a prop"],
-      "correctIndex": 1,
+      "options": [
+        "Allargar la mà directament per sobre del seu cap",
+        "Mirar-lo fixament als ulls ajupint-se molt a prop",
+        "Demanar permís al responsable, posar-se de costat i deixar que el gos s'acosti a ensumar"
+      ],
+      "correctIndex": 2,
       "educationalTip": "Respectar l'espai personal del gos evita reaccions per por i afavoreix interaccions positives."
     },
     {
       "category": "DOGS",
       "language": "CA",
       "statement": "Quina malaltia parasitària transmesa per mosquits afecta el cor i les artèries pulmonars del gos?",
-      "options": ["Malaltia de Lyme", "Filariosi (cuc del cor)", "Parvovirus"],
+      "options": [
+        "Malaltia de Lyme",
+        "Filariosi (cuc del cor)",
+        "Parvovirus"
+      ],
       "correctIndex": 1,
       "educationalTip": "La prevenció mensual receptada pel veterinari protegeix els gossos davant el cuc del cor."
     },
@@ -268,47 +400,71 @@
       "category": "DOGS",
       "language": "CA",
       "statement": "Què indica sempre el moviment de la cua en un gos?",
-      "options": ["Felicitat pura i ganes de jugar", "Activació emocional, que pot ser entusiasme, ansietat o estat d'alerta", "Por submisa"],
-      "correctIndex": 1,
+      "options": [
+        "Felicitat pura i ganes de jugar",
+        "Por submisa",
+        "Activació emocional, que pot ser entusiasme, ansietat o estat d'alerta"
+      ],
+      "correctIndex": 2,
       "educationalTip": "Llegeix sempre tot el cos —alçada i velocitat de la cua, orelles i postura— i no només el moviment de la cua."
     },
     {
       "category": "DOGS",
       "language": "CA",
       "statement": "Quines hortalisses de la família Allium poden danyar els glòbuls vermells del gos i causar anèmia hemolítica?",
-      "options": ["Pastanagues i mongetes tendres", "Cebes, alls i cibulet", "Carbassa i moniato"],
-      "correctIndex": 1,
+      "options": [
+        "Cebes, alls i cibulet",
+        "Pastanagues i mongetes tendres",
+        "Carbassa i moniato"
+      ],
+      "correctIndex": 0,
       "educationalTip": "Evita donar restes de menjar condimentades amb ceba o all en pols als gossos."
     },
     {
       "category": "DOGS",
       "language": "CA",
       "statement": "Què és l'esperó (dewclaw) a la pota d'un gos?",
-      "options": ["Un dit vestigial semblant a un polze situat més amunt a la cara interna de la pota", "Una glàndula odorífera prop del turmell", "Un coixinet extra per saltar"],
-      "correctIndex": 0,
+      "options": [
+        "Un coixinet extra per saltar",
+        "Una glàndula odorífera prop del turmell",
+        "Un dit vestigial semblant a un polze situat més amunt a la cara interna de la pota"
+      ],
+      "correctIndex": 2,
       "educationalTip": "Com que els esperons no toquen a terra per desgastar-se, talla'ls regularment perquè no s'enrotllin ni s'enganxin."
     },
     {
       "category": "DOGS",
       "language": "CA",
       "statement": "Quina raça de pasturatge escocesa és considerada àmpliament una de les més intel·ligents del món?",
-      "options": ["Border Collie", "Basset Hound", "Bulldog anglès"],
-      "correctIndex": 0,
+      "options": [
+        "Bulldog anglès",
+        "Basset Hound",
+        "Border Collie"
+      ],
+      "correctIndex": 2,
       "educationalTip": "Les races de treball molt actives necessiten tant exercici físic com reptes mentals diaris."
     },
     {
       "category": "DOGS",
       "language": "CA",
       "statement": "Per què es recomana l'ensinistrament en positiu per sobre dels mètodes basats en el càstig?",
-      "options": ["Perquè no requereix premis ni elogis", "Perquè construeix confiança, accelera l'aprenentatge i evita la por o l'agressivitat", "Perquè només funciona en cadells"],
-      "correctIndex": 1,
+      "options": [
+        "Perquè construeix confiança, accelera l'aprenentatge i evita la por o l'agressivitat",
+        "Perquè no requereix premis ni elogis",
+        "Perquè només funciona en cadells"
+      ],
+      "correctIndex": 0,
       "educationalTip": "Premiar les conductes desitjades a l'instant amb menjar, joc o carícies crea una comunicació clara."
     },
     {
       "category": "DOGS",
       "language": "CA",
       "statement": "Què és la torsió gàstrica (dilatació-vòlvul gàstric), una urgència veterinària freqüent en races de tòrax profund?",
-      "options": ["Una al·lèrgia cutània lleu a l'herba", "Un gir potencialment mortal de l'estómac dilatat per gasos", "Una infecció d'oïda causada per àcars"],
+      "options": [
+        "Una al·lèrgia cutània lleu a l'herba",
+        "Un gir potencialment mortal de l'estómac dilatat per gasos",
+        "Una infecció d'oïda causada per àcars"
+      ],
       "correctIndex": 1,
       "educationalTip": "Utilitzar menjadores antivoracitat i evitar l'exercici intens just després de menjar ajuda a reduir-ne el risc."
     },
@@ -316,15 +472,23 @@
       "category": "DOGS",
       "language": "CA",
       "statement": "A quina edat solen començar els cadells la seva pauta de vacunació bàsica?",
-      "options": ["A la primera setmana de vida", "Entre les 6 i les 8 setmanes", "Als 6 mesos"],
-      "correctIndex": 1,
+      "options": [
+        "A la primera setmana de vida",
+        "Als 6 mesos",
+        "Entre les 6 i les 8 setmanes"
+      ],
+      "correctIndex": 2,
       "educationalTip": "Segueix el calendari de vacunació del veterinari abans de portar un cadell a parcs canins molt concorreguts."
     },
     {
       "category": "DOGS",
       "language": "CA",
       "statement": "Què és la 'reverència de joc' (play bow) en els gossos?",
-      "options": ["Ajupir les potes davanteres i aixecar la part posterior per convidar a jugar", "Tombar-se panxa enlaire amb les orelles enganxades", "Quedar-se rígid amb el pèl del llom eriçat"],
+      "options": [
+        "Ajupir les potes davanteres i aixecar la part posterior per convidar a jugar",
+        "Tombar-se panxa enlaire amb les orelles enganxades",
+        "Quedar-se rígid amb el pèl del llom eriçat"
+      ],
       "correctIndex": 0,
       "educationalTip": "La reverència de joc indica que les persecucions o lluites següents són pura diversió amistosa."
     },
@@ -332,31 +496,47 @@
       "category": "DOGS",
       "language": "CA",
       "statement": "Quin nutrient ha d'estar sempre a lliure disposició d'un gos les 24 hores del dia?",
-      "options": ["Llet de vaca", "Aigua fresca i neta", "Brou d'ossos"],
-      "correctIndex": 1,
+      "options": [
+        "Llet de vaca",
+        "Brou d'ossos",
+        "Aigua fresca i neta"
+      ],
+      "correctIndex": 2,
       "educationalTip": "Renta l'abeurador del teu gos cada dia amb aigua i sabó per evitar la proliferació de bacteris."
     },
     {
       "category": "DOGS",
       "language": "CA",
       "statement": "Per què les races braquicèfales (de musell xato) com el Carlí o el Bulldog francès necessiten especial cura amb la calor?",
-      "options": ["El seu pelatge absorbeix el doble de radiació solar", "Les seves vies respiratòries escurçades fan que el panteix sigui menys eficient per refredar-se", "No tenen coixinets a les potes"],
-      "correctIndex": 1,
+      "options": [
+        "Les seves vies respiratòries escurçades fan que el panteix sigui menys eficient per refredar-se",
+        "El seu pelatge absorbeix el doble de radiació solar",
+        "No tenen coixinets a les potes"
+      ],
+      "correctIndex": 0,
       "educationalTip": "Passeja els gossos braquicèfals a primera hora del matí o al vespre a l'estiu i fes servir sempre arnès."
     },
     {
       "category": "DOGS",
       "language": "CA",
       "statement": "Com s'anomena la taca blanca en forma de medalló o mitja lluna al pit de molts gossos mestissos i negres?",
-      "options": ["Llista", "Medalló (o taca irlandesa)", "Sella"],
-      "correctIndex": 1,
+      "options": [
+        "Medalló (o taca irlandesa)",
+        "Llista",
+        "Sella"
+      ],
+      "correctIndex": 0,
       "educationalTip": "Els gossos mestissos combinen trets únics i solen gaudir de vigor híbrid amb menys malalties hereditàries."
     },
     {
       "category": "DOGS",
       "language": "CA",
       "statement": "Com es compara l'oïda d'un gos amb la humana pel que fa als sons d'alta freqüència?",
-      "options": ["Els gossos senten freqüències molt més altes (fins a uns 45.000–65.000 Hz)", "Els gossos no senten sons aguts", "Gossos i humans senten exactament el mateix rang"],
+      "options": [
+        "Els gossos senten freqüències molt més altes (fins a uns 45.000–65.000 Hz)",
+        "Els gossos no senten sons aguts",
+        "Gossos i humans senten exactament el mateix rang"
+      ],
       "correctIndex": 0,
       "educationalTip": "Com que tenen una oïda tan sensible, els petards i les tempestes els poden atabalar: prepara'ls un refugi tranquil a casa."
     },
@@ -364,31 +544,47 @@
       "category": "DOGS",
       "language": "CA",
       "statement": "Què has de comprovar els dies calorosos d'estiu abans de passejar el teu gos sobre asfalt o ciment?",
-      "options": ["L'índex UV al mòbil", "Posar el dors de la mà sobre el paviment durant 7 segons per verificar que no cremi els coixinets", "La direcció del vent"],
-      "correctIndex": 1,
+      "options": [
+        "Posar el dors de la mà sobre el paviment durant 7 segons per verificar que no cremi els coixinets",
+        "L'índex UV al mòbil",
+        "La direcció del vent"
+      ],
+      "correctIndex": 0,
       "educationalTip": "Si el terra crema a la mà, passeja per zones d'herba amb ombra o espera al capvespre."
     },
     {
       "category": "DOGS",
       "language": "CA",
       "statement": "Quina malaltia vírica contagiosa provoca vòmits i diarrees greus en cadells no vacunats i es prevé amb vacuna?",
-      "options": ["Parvovirus caní", "Tinya", "Displàsia de maluc"],
-      "correctIndex": 0,
+      "options": [
+        "Tinya",
+        "Parvovirus caní",
+        "Displàsia de maluc"
+      ],
+      "correctIndex": 1,
       "educationalTip": "El parvovirus és molt resistent a l'ambient; vacunar els cadells a temps salva vides."
     },
     {
       "category": "DOGS",
       "language": "CA",
       "statement": "Què és la 'protecció de recursos' en els gossos?",
-      "options": ["Vigilar la casa d'intrusos", "Grunyir, posar-se rígid o marcar per allunyar altres del menjar, joguines o lloc de descans", "Enterrar ossos al jardí"],
-      "correctIndex": 1,
+      "options": [
+        "Grunyir, posar-se rígid o marcar per allunyar altres del menjar, joguines o lloc de descans",
+        "Vigilar la casa d'intrusos",
+        "Enterrar ossos al jardí"
+      ],
+      "correctIndex": 0,
       "educationalTip": "No castiguis mai un grunyit; consulta un educador respectuós i practica jocs d'intercanvi positiu."
     },
     {
       "category": "DOGS",
       "language": "CA",
       "statement": "Quina raça àrtica de trineu és famosa per la seva resistència i va ser clau en la cursa del sèrum de 1925 a Nome, Alaska?",
-      "options": ["Husky siberià", "Cocker Spaniel", "Bichon Frisé"],
+      "options": [
+        "Husky siberià",
+        "Cocker Spaniel",
+        "Bichon Frisé"
+      ],
       "correctIndex": 0,
       "educationalTip": "Les races nòrdiques tenen un doble mantell dens que no s'ha de rapar mai, ja que aïlla tant del fred com de la calor."
     },
@@ -396,31 +592,47 @@
       "category": "DOGS",
       "language": "CA",
       "statement": "Com és el 'somriure submís' d'un gos?",
-      "options": ["Ensenyar les dents amb cos rígid i mirada fixa", "Retreure els llavis mostrant les dents davanteres mentre acluca els ulls, abaixa les orelles i mou la cua suaument", "Badallar repetidament"],
-      "correctIndex": 1,
+      "options": [
+        "Ensenyar les dents amb cos rígid i mirada fixa",
+        "Badallar repetidament",
+        "Retreure els llavis mostrant les dents davanteres mentre acluca els ulls, abaixa les orelles i mou la cua suaument"
+      ],
+      "correctIndex": 2,
       "educationalTip": "El context és clau: el somriure submís va acompanyat d'un cos relaxat i moviment suau, no de tensió."
     },
     {
       "category": "DOGS",
       "language": "CA",
       "statement": "Amb quina freqüència haurien d'anar al veterinari els gossos adults sans per a una revisió general?",
-      "options": ["Un cop cada 5 anys", "Com a mínim un cop l'any (i dos cops l'any en gossos sèniors)", "Només quan deixen de menjar"],
-      "correctIndex": 1,
+      "options": [
+        "Un cop cada 5 anys",
+        "Només quan deixen de menjar",
+        "Com a mínim un cop l'any (i dos cops l'any en gossos sèniors)"
+      ],
+      "correctIndex": 2,
       "educationalTip": "Les revisions anuals detecten canvis subtils de pes, dentadura o articulacions abans que causin dolor."
     },
     {
       "category": "DOGS",
       "language": "CA",
       "statement": "Quina funció tenen les glàndules anals d'un gos?",
-      "options": ["Produir enzims digestius", "Alliberar marcadors olfactius individuals per comunicar-se amb altres gossos", "Regular la hidratació corporal"],
-      "correctIndex": 1,
+      "options": [
+        "Produir enzims digestius",
+        "Regular la hidratació corporal",
+        "Alliberar marcadors olfactius individuals per comunicar-se amb altres gossos"
+      ],
+      "correctIndex": 2,
       "educationalTip": "Arrossegar el darrere per terra o llepar-se en excés la zona sol indicar que les glàndules necessiten revisió veterinària."
     },
     {
       "category": "DOGS",
       "language": "CA",
       "statement": "Quina raça alemanya va ser desenvolupada originalment per un recaptador d'impostos com a gos lleial de protecció personal?",
-      "options": ["Dòberman", "Caniche", "Beagle"],
+      "options": [
+        "Dòberman",
+        "Caniche",
+        "Beagle"
+      ],
       "correctIndex": 0,
       "educationalTip": "Una socialització primerenca i amable amb persones, sons i entorns diversos forma gossos equilibrats."
     },
@@ -428,15 +640,23 @@
       "category": "DOGS",
       "language": "CA",
       "statement": "Per què els gossos inclinen el cap cap a un costat quan escolten parlar els humans?",
-      "options": ["Perquè tenen otitis", "Per localitzar millor l'origen del so i veure més clarament l'expressió facial humana", "Per estirar els músculs del coll"],
-      "correctIndex": 1,
+      "options": [
+        "Per localitzar millor l'origen del so i veure més clarament l'expressió facial humana",
+        "Perquè tenen otitis",
+        "Per estirar els músculs del coll"
+      ],
+      "correctIndex": 0,
       "educationalTip": "Els gossos observen amb atenció les nostres expressions facials i el to de veu per entendre les nostres emocions."
     },
     {
       "category": "DOGS",
       "language": "CA",
       "statement": "Quin paràsit extern pot transmetre la malaltia de Lyme i l'ehrlichiosi als gossos?",
-      "options": ["Puces", "Paparres", "Àcars de l'oïda"],
+      "options": [
+        "Puces",
+        "Paparres",
+        "Àcars de l'oïda"
+      ],
       "correctIndex": 1,
       "educationalTip": "Revisa el pelatge del teu gos després de passejar per zones boscoses i fes servir antiparasitaris recomanats pel veterinari."
     },
@@ -444,7 +664,11 @@
       "category": "DOGS",
       "language": "CA",
       "statement": "Què és l''ansietat per separació' en els gossos?",
-      "options": ["Gaudir d'una estona tranquil·la sol", "Conductes d'angoixa com udolar, caminar sense parar o destrossar objectes en quedar-se sol", "Negar-se a sortir quan plou"],
+      "options": [
+        "Gaudir d'una estona tranquil·la sol",
+        "Conductes d'angoixa com udolar, caminar sense parar o destrossar objectes en quedar-se sol",
+        "Negar-se a sortir quan plou"
+      ],
       "correctIndex": 1,
       "educationalTip": "La habituació gradual a quedar-se sol i les joguines interactives ajuden el gos a sentir-se segur a casa."
     },
@@ -452,7 +676,11 @@
       "category": "DOGS",
       "language": "CA",
       "statement": "Quina raça de gos és famosa per néixer completament blanca i desenvolupar les seves taques negres o fetge a mesura que creix?",
-      "options": ["Dàlmata", "Pastor australià", "Jack Russell Terrier"],
+      "options": [
+        "Dàlmata",
+        "Pastor australià",
+        "Jack Russell Terrier"
+      ],
       "correctIndex": 0,
       "educationalTip": "Els dàlmates tenen un metabolisme particular de l'àcid úric i es beneficien de dietes baixes en purines i molta aigua."
     },
@@ -460,7 +688,11 @@
       "category": "DOGS",
       "language": "CA",
       "statement": "Quina és la 'finestra de socialització' en els primers mesos de vida d'un cadell?",
-      "options": ["Entre les 3 i les 14 setmanes d'edat", "Entre 1 i 2 anys d'edat", "A partir dels 5 anys"],
+      "options": [
+        "Entre les 3 i les 14 setmanes d'edat",
+        "Entre 1 i 2 anys d'edat",
+        "A partir dels 5 anys"
+      ],
       "correctIndex": 0,
       "educationalTip": "L'exposició positiva i tranquil·la a estímuls, sons i persones amables en aquesta etapa forja la seva confiança futura."
     },
@@ -468,47 +700,71 @@
       "category": "DOGS",
       "language": "CA",
       "statement": "Per què NO s'han de donar mai ossos cuinats de pollastre o porc als gossos?",
-      "options": ["Perquè no tenen gust", "Perquè en coure's es tornen trencadissos i s'estellen, podent causar asfíxia o perforacions internes", "Perquè provoquen càries immediates"],
-      "correctIndex": 1,
+      "options": [
+        "Perquè en coure's es tornen trencadissos i s'estellen, podent causar asfíxia o perforacions internes",
+        "Perquè no tenen gust",
+        "Perquè provoquen càries immediates"
+      ],
+      "correctIndex": 0,
       "educationalTip": "Tria mossegadors digeribles o joguines de cautxú resistents en lloc d'ossos cuinats."
     },
     {
       "category": "DOGS",
       "language": "CA",
       "statement": "Què significa que a un gos se li erici el pèl del coll i el llom (piloerecció)?",
-      "options": ["Que té fred", "Una resposta involuntària del sistema nerviós davant l'excitació, la por o la sorpresa", "Que està mudant el pelatge d'hivern"],
-      "correctIndex": 1,
+      "options": [
+        "Una resposta involuntària del sistema nerviós davant l'excitació, la por o la sorpresa",
+        "Que té fred",
+        "Que està mudant el pelatge d'hivern"
+      ],
+      "correctIndex": 0,
       "educationalTip": "Que se li erici el pèl és com la pell de gallina en humans: una reacció automàtica d'activació, no sempre agressivitat."
     },
     {
       "category": "DOGS",
       "language": "CA",
       "statement": "Quina raça de pasturatge gal·lesa es reconeix per les potes curtes, el cos allargat i la cara semblant a la d'una guineu?",
-      "options": ["Corgi gal·lès de Pembroke", "Pastor de Shetland", "Cairn Terrier"],
-      "correctIndex": 0,
+      "options": [
+        "Pastor de Shetland",
+        "Corgi gal·lès de Pembroke",
+        "Cairn Terrier"
+      ],
+      "correctIndex": 1,
       "educationalTip": "Els gossos d'esquena llarga i potes curtes agraeixen rampes per pujar al sofà o al llit i protegir la columna."
     },
     {
       "category": "DOGS",
       "language": "CA",
       "statement": "Com pots saber si un gos està en un pes corporal saludable?",
-      "options": ["Les costelles sobresurten molt a simple vista des de lluny", "Es poden palpar fàcilment les costelles sense prémer fort i es nota cintura vista des de dalt", "La panxa penja molt avall en caminar"],
-      "correctIndex": 1,
+      "options": [
+        "Es poden palpar fàcilment les costelles sense prémer fort i es nota cintura vista des de dalt",
+        "Les costelles sobresurten molt a simple vista des de lluny",
+        "La panxa penja molt avall en caminar"
+      ],
+      "correctIndex": 0,
       "educationalTip": "Mantenir un gos en el seu pes ideal pot allargar-li l'esperança de vida fins a dos anys i cuidar les articulacions."
     },
     {
       "category": "DOGS",
       "language": "CA",
       "statement": "Quines plantes de bulb habituals als jardins són tòxiques per als gossos si les desenterren i se les mengen?",
-      "options": ["Narcisos i tulipes", "Gira-sols i calèndules", "Dents de lleó"],
-      "correctIndex": 0,
+      "options": [
+        "Dents de lleó",
+        "Gira-sols i calèndules",
+        "Narcisos i tulipes"
+      ],
+      "correctIndex": 2,
       "educationalTip": "Supervisa els gossos als jardins on hi hagi bulbs plantats, ja que concentren la major quantitat de toxines."
     },
     {
       "category": "DOGS",
       "language": "CA",
       "statement": "Què és el 'contracondicionament' en l'educació canina?",
-      "options": ["Ensenyar un gos a no pujar als taulells de la cuina", "Canviar la resposta emocional d'un gos davant un estímul de por cap a una associació positiva amb premis", "Exercitar el gos en una cinta de córrer"],
+      "options": [
+        "Ensenyar un gos a no pujar als taulells de la cuina",
+        "Canviar la resposta emocional d'un gos davant un estímul de por cap a una associació positiva amb premis",
+        "Exercitar el gos en una cinta de córrer"
+      ],
       "correctIndex": 1,
       "educationalTip": "Associar estímuls que fan respecte, com el tallaungles, amb premis molt saborosos crea emocions positives."
     },
@@ -516,7 +772,11 @@
       "category": "DOGS",
       "language": "CA",
       "statement": "Quina raça gegant originària del Canadà té membranes interdigitals i un fort instint de rescat aquàtic?",
-      "options": ["Terranova", "Llebrer irlandès", "Mastí"],
+      "options": [
+        "Terranova",
+        "Llebrer irlandès",
+        "Mastí"
+      ],
       "correctIndex": 0,
       "educationalTip": "El raspallat regular evita nusos en races de doble mantell abundant com el Terranova."
     },
@@ -524,55 +784,83 @@
       "category": "DOGS",
       "language": "CA",
       "statement": "Per què els gossos graten el terra amb les potes del darrere després d'orinar o defecar?",
-      "options": ["Per enterrar els excrements com els gats", "Per escampar feromones de les glàndules de les potes i deixar una marca visual i olfactiva", "Per netejar-se el fang de les ungles"],
-      "correctIndex": 1,
+      "options": [
+        "Per enterrar els excrements com els gats",
+        "Per netejar-se el fang de les ungles",
+        "Per escampar feromones de les glàndules de les potes i deixar una marca visual i olfactiva"
+      ],
+      "correctIndex": 2,
       "educationalTip": "Gratar el terra després de fer les seves necessitats és una conducta natural de comunicació olfactiva."
     },
     {
       "category": "DOGS",
       "language": "CA",
       "statement": "Quin és un dels principals beneficis d'esterilitzar una gossa?",
-      "options": ["Fa que creixi el doble", "Redueix dràsticament el risc de tumors mamaris i evita infeccions uterines greus (piòmetra)", "Canvia el color del pelatge"],
-      "correctIndex": 1,
+      "options": [
+        "Fa que creixi el doble",
+        "Canvia el color del pelatge",
+        "Redueix dràsticament el risc de tumors mamaris i evita infeccions uterines greus (piòmetra)"
+      ],
+      "correctIndex": 2,
       "educationalTip": "Consulta amb el veterinari el moment més adequat per esterilitzar segons la raça i mida del teu gos."
     },
     {
       "category": "DOGS",
       "language": "CA",
       "statement": "Quina raça petita de rastreig és famosa pel seu caràcter alegre, pelatge tricolor i potent olfacte?",
-      "options": ["Beagle", "Schnauzer miniatura", "Boston Terrier"],
-      "correctIndex": 0,
+      "options": [
+        "Schnauzer miniatura",
+        "Beagle",
+        "Boston Terrier"
+      ],
+      "correctIndex": 1,
       "educationalTip": "Els gossos de rastreig poden seguir un rastre interessant durant quilòmetres; porta'ls sempre amb corretja en zones obertes."
     },
     {
       "category": "DOGS",
       "language": "CA",
       "statement": "Què és la 'tos de les gosseres' (traqueobronquitis infecciosa canina)?",
-      "options": ["Una infecció respiratòria contagiosa que provoca una tos seca i sonora", "Una al·lèrgia als llits de gos", "Un símptoma d'insuficiència cardíaca"],
-      "correctIndex": 0,
+      "options": [
+        "Una al·lèrgia als llits de gos",
+        "Una infecció respiratòria contagiosa que provoca una tos seca i sonora",
+        "Un símptoma d'insuficiència cardíaca"
+      ],
+      "correctIndex": 1,
       "educationalTip": "La vacuna contra la Bordetella ajuda a protegir gossos que freqüenten parcs, perruqueries o residències."
     },
     {
       "category": "DOGS",
       "language": "CA",
       "statement": "Què sol significar que un gos es sacsegi tot el cos (com si es tragués aigua) estant completament sec?",
-      "options": ["Que té fred", "Una conducta d'alliberament d'estrès per reiniciar-se després d'un moment tens o intens", "Que té puces"],
-      "correctIndex": 1,
+      "options": [
+        "Que té fred",
+        "Que té puces",
+        "Una conducta d'alliberament d'estrès per reiniciar-se després d'un moment tens o intens"
+      ],
+      "correctIndex": 2,
       "educationalTip": "Una sacsejada completa després d'una exploració veterinària o una estona de joc indica que allibera tensió."
     },
     {
       "category": "DOGS",
       "language": "CA",
       "statement": "Quina raça té un pelatge arrissat que creix de manera contínua en lloc de mudar estacionalment?",
-      "options": ["Caniche (Poodle)", "Pastor alemany", "Golden Retriever"],
-      "correctIndex": 0,
+      "options": [
+        "Pastor alemany",
+        "Caniche (Poodle)",
+        "Golden Retriever"
+      ],
+      "correctIndex": 1,
       "educationalTip": "Els pelatges que no muden necessiten raspallat cada pocs dies i perruqueria periòdica per evitar nusos."
     },
     {
       "category": "DOGS",
       "language": "CA",
       "statement": "Quina és la manera més segura perquè un gos viatgi dins d'un cotxe?",
-      "options": ["Assegut a la falda del conductor", "Subjecte dins d'un transportí homologat o amb arnès de seguretat ancorat al cinturó als seients del darrere", "Solt al seient del copilot"],
+      "options": [
+        "Assegut a la falda del conductor",
+        "Subjecte dins d'un transportí homologat o amb arnès de seguretat ancorat al cinturó als seients del darrere",
+        "Solt al seient del copilot"
+      ],
       "correctIndex": 1,
       "educationalTip": "Assegurar el gos al seient posterior protegeix tant l'animal com els passatgers davant qualsevol frenada."
     },
@@ -580,15 +868,23 @@
       "category": "DOGS",
       "language": "CA",
       "statement": "Quin sentit és l'ÚLTIM a desenvolupar-se en els cadells acabats de néixer?",
-      "options": ["Tacte", "Gust", "Vista i oïda"],
-      "correctIndex": 2,
+      "options": [
+        "Tacte",
+        "Vista i oïda",
+        "Gust"
+      ],
+      "correctIndex": 1,
       "educationalTip": "Durant les dues primeres setmanes els cadells es guien per l'escalfor, el tacte i l'olfacte."
     },
     {
       "category": "DOGS",
       "language": "CA",
       "statement": "Què significa que un gos pressioni el cap amb força contra una paret o superfície dura repetidament?",
-      "options": ["Que juga a fet i amagar", "Un símptoma neurològic greu que requereix atenció veterinària immediata", "Que vol un massatge al cap"],
+      "options": [
+        "Que juga a fet i amagar",
+        "Un símptoma neurològic greu que requereix atenció veterinària immediata",
+        "Que vol un massatge al cap"
+      ],
       "correctIndex": 1,
       "educationalTip": "Pressionar el cap contra la paret (head-pressing) és un senyal d'alerta mèdica urgent tant en gossos com en gats."
     },
@@ -596,39 +892,59 @@
       "category": "DOGS",
       "language": "CA",
       "statement": "Quina raça guardiana de ramats originària dels Pirineus és coneguda pel seu espès pelatge blanc i alerta nocturna?",
-      "options": ["Gos de muntanya dels Pirineus", "Vizsla", "Llebrer italià"],
-      "correctIndex": 0,
+      "options": [
+        "Vizsla",
+        "Gos de muntanya dels Pirineus",
+        "Llebrer italià"
+      ],
+      "correctIndex": 1,
       "educationalTip": "Els gossos guardians de ramat són pensadors independents criats per prendre decisions per si mateixos."
     },
     {
       "category": "DOGS",
       "language": "CA",
       "statement": "Quantes hores al dia passa dormint o descansant un gos adult de mitjana?",
-      "options": ["De 4 a 6 hores", "De 12 a 14 hores", "De 20 a 22 hores"],
-      "correctIndex": 1,
+      "options": [
+        "De 4 a 6 hores",
+        "De 20 a 22 hores",
+        "De 12 a 14 hores"
+      ],
+      "correctIndex": 2,
       "educationalTip": "Els cadells i els gossos sèniors poden dormir fins a 18 hores al dia per afavorir el creixement o el descans."
     },
     {
       "category": "DOGS",
       "language": "CA",
       "statement": "Què és la 'coprofàgia' en els gossos?",
-      "options": ["Por dels sorolls forts", "La conducta d'ingerir excrements", "Beure aigua en excés"],
-      "correctIndex": 1,
+      "options": [
+        "La conducta d'ingerir excrements",
+        "Por dels sorolls forts",
+        "Beure aigua en excés"
+      ],
+      "correctIndex": 0,
       "educationalTip": "Recollir de seguida les deposicions i assegurar una dieta equilibrada ajuda a corregir aquest hàbit."
     },
     {
       "category": "DOGS",
       "language": "CA",
       "statement": "Quin nutrient constitueix el component principal del teixit muscular magre d'un gos?",
-      "options": ["Proteïna", "Sucres simples", "Fibra"],
-      "correctIndex": 0,
+      "options": [
+        "Sucres simples",
+        "Proteïna",
+        "Fibra"
+      ],
+      "correctIndex": 1,
       "educationalTip": "Tria un aliment complet i equilibrat adaptat a l'etapa vital del teu gos (cadell, adult o sènior)."
     },
     {
       "category": "DOGS",
       "language": "CA",
       "statement": "Per què els gossos tenen el nas humit?",
-      "options": ["Perquè suen exclusivament pels narius", "Una fina capa de mucositat ajuda a atrapar partícules oloroses i millora l'olfacte", "Indica que tenen febre"],
+      "options": [
+        "Perquè suen exclusivament pels narius",
+        "Una fina capa de mucositat ajuda a atrapar partícules oloroses i millora l'olfacte",
+        "Indica que tenen febre"
+      ],
       "correctIndex": 1,
       "educationalTip": "Un nas sec o calent per si sol no indica malaltia; fixa't en l'energia, la gana i el color de les genives."
     },
@@ -636,15 +952,23 @@
       "category": "DOGS",
       "language": "CA",
       "statement": "De quin color han de ser normalment les genives d'un gos sa (tret que tinguin pigmentació fosca natural)?",
-      "options": ["Blanc pàl·lid", "Rosa rosat i humides", "Groc brillant o blavós"],
-      "correctIndex": 1,
+      "options": [
+        "Blanc pàl·lid",
+        "Groc brillant o blavós",
+        "Rosa rosat i humides"
+      ],
+      "correctIndex": 2,
       "educationalTip": "Unes genives pàl·lides, blanques, blavoses o grogues són signe d'urgència veterinària."
     },
     {
       "category": "DOGS",
       "language": "CA",
       "statement": "Quina raça de pasturatge és coneguda pel seu pelatge merle i per tenir sovint un ull de cada color (heterocromia)?",
-      "options": ["Pastor australià", "Carlí", "Shar Pei"],
+      "options": [
+        "Pastor australià",
+        "Carlí",
+        "Shar Pei"
+      ],
       "correctIndex": 0,
       "educationalTip": "Mai s'han de creuar dos gossos merle entre si, ja que el gen doble merle pot causar sordesa i ceguesa."
     },
@@ -652,15 +976,23 @@
       "category": "DOGS",
       "language": "CA",
       "statement": "Què és l''enriquiment ambiental' per a un gos de companyia?",
-      "options": ["Donar-li menjar gourmet humà car", "Activitats que estimulen conductes naturals com ensumar, rosegar, cercar menjar i resoldre reptes", "Comprar-li roba de disseny"],
-      "correctIndex": 1,
+      "options": [
+        "Donar-li menjar gourmet humà car",
+        "Comprar-li roba de disseny",
+        "Activitats que estimulen conductes naturals com ensumar, rosegar, cercar menjar i resoldre reptes"
+      ],
+      "correctIndex": 2,
       "educationalTip": "Escampar pinso per l'herba perquè el busqui cansa mentalment un gos tant com un passeig llarg."
     },
     {
       "category": "DOGS",
       "language": "CA",
       "statement": "Quina malaltia vírica transmesa per la saliva és gairebé sempre mortal un cop apareixen símptomes, fent-ne obligatòria la vacuna?",
-      "options": ["Ràbia", "Grip canina", "Giàrdia"],
+      "options": [
+        "Ràbia",
+        "Grip canina",
+        "Giàrdia"
+      ],
       "correctIndex": 0,
       "educationalTip": "Mantenir al dia la vacunació antiràbica protegeix el teu gos, la teva família i la salut pública."
     },
@@ -668,31 +1000,47 @@
       "category": "DOGS",
       "language": "CA",
       "statement": "Quina és la manera més segura de tallar les ungles d'un gos?",
-      "options": ["Tallar recte arran de la base de l'ungla", "Tallar només les puntes a poc a poc evitant el vas sanguini intern de color rosat", "Fer servir tisores escolars de paper"],
-      "correctIndex": 1,
+      "options": [
+        "Tallar recte arran de la base de l'ungla",
+        "Fer servir tisores escolars de paper",
+        "Tallar només les puntes a poc a poc evitant el vas sanguini intern de color rosat"
+      ],
+      "correctIndex": 2,
       "educationalTip": "Tingues pols hemostàtica a mà quan tallis ungles per si fregues accidentalment la vena interna."
     },
     {
       "category": "DOGS",
       "language": "CA",
       "statement": "Quina raça japonesa es va fer mundialment famosa per en Hachiko, que va esperar el seu company humà a l'estació durant nou anys?",
-      "options": ["Akita Inu", "Papillon", "Samoiede"],
-      "correctIndex": 0,
+      "options": [
+        "Samoiede",
+        "Papillon",
+        "Akita Inu"
+      ],
+      "correctIndex": 2,
       "educationalTip": "Els Akita són gossos profundament lleials i serens que prosperen amb una guia tranquil·la i coherent."
     },
     {
       "category": "DOGS",
       "language": "CA",
       "statement": "Què sol significar que un gos es llepi ràpidament el musell amb la llengua quan no hi ha menjar davant?",
-      "options": ["Que té gana", "Un senyal subtil d'apaivagament o incomoditat demanant una mica d'espai", "Que li pica el nas"],
-      "correctIndex": 1,
+      "options": [
+        "Que té gana",
+        "Que li pica el nas",
+        "Un senyal subtil d'apaivagament o incomoditat demanant una mica d'espai"
+      ],
+      "correctIndex": 2,
       "educationalTip": "Notar aquest gest quan l'abracem o ens hi inclinem a sobre ens ajuda a respectar la seva comoditat."
     },
     {
       "category": "DOGS",
       "language": "CA",
       "statement": "Quina raça hongaresa de pelatge daurat rogenc és coneguda com a 'gos velcro' pel seu gran aferrament a la família?",
-      "options": ["Brac hongarès (Vizsla)", "Malamute d'Alaska", "Chow Chow"],
+      "options": [
+        "Brac hongarès (Vizsla)",
+        "Malamute d'Alaska",
+        "Chow Chow"
+      ],
       "correctIndex": 0,
       "educationalTip": "Els gossos molt afectuosos com el Vizsla s'adapten millor a llars on no passin moltes hores sols."
     },
@@ -700,23 +1048,35 @@
       "category": "DOGS",
       "language": "CA",
       "statement": "Per què els gossos no haurien de beure de bassals d'aigua estancada al carrer?",
-      "options": ["Perquè l'aigua de pluja no té minerals", "Perquè poden contenir bacteris com la Leptospira, paràsits com la Giàrdia o restes d'anticongelant", "Perquè l'aigua freda provoca singlot"],
-      "correctIndex": 1,
+      "options": [
+        "Perquè poden contenir bacteris com la Leptospira, paràsits com la Giàrdia o restes d'anticongelant",
+        "Perquè l'aigua de pluja no té minerals",
+        "Perquè l'aigua freda provoca singlot"
+      ],
+      "correctIndex": 0,
       "educationalTip": "Porta sempre un abeurador plegable i aigua fresca a les excursions perquè no begui de bassals."
     },
     {
       "category": "DOGS",
       "language": "CA",
       "statement": "Què és la 'displàsia de maluc' en els gossos?",
-      "options": ["Una rampa muscular passatgera", "Una malformació en el desenvolupament de l'articulació del maluc que provoca inestabilitat i artrosi", "Una al·lèrgia al pollastre"],
-      "correctIndex": 1,
+      "options": [
+        "Una malformació en el desenvolupament de l'articulació del maluc que provoca inestabilitat i artrosi",
+        "Una rampa muscular passatgera",
+        "Una al·lèrgia al pollastre"
+      ],
+      "correctIndex": 0,
       "educationalTip": "Mantenir un pes saludable i fer exercici de baix impacte com nedar ajuda molt els gossos amb displàsia."
     },
     {
       "category": "DOGS",
       "language": "CA",
       "statement": "Quina petita raça terrier va ser criada originalment a Yorkshire, Anglaterra, per caçar rates a les fàbriques tèxtils?",
-      "options": ["Yorkshire Terrier", "Bichon Maltès", "Pequinès"],
+      "options": [
+        "Yorkshire Terrier",
+        "Bichon Maltès",
+        "Pequinès"
+      ],
       "correctIndex": 0,
       "educationalTip": "Tot i la seva mida reduïda, els terriers conserven un caràcter valent i actiu i gaudeixen dels jocs interactius."
     },
@@ -724,39 +1084,59 @@
       "category": "DOGS",
       "language": "CA",
       "statement": "Què significa 'dessensibilització' quan s'ajuda un gos a superar la por dels trons o de l'aspiradora?",
-      "options": ["Exposar el gos al volum màxim de cop", "Exposar el gos al so a un nivell molt baix que no li faci por i augmentar-ne la intensitat gradualment", "Ignorar el gos completament"],
-      "correctIndex": 1,
+      "options": [
+        "Exposar el gos al volum màxim de cop",
+        "Ignorar el gos completament",
+        "Exposar el gos al so a un nivell molt baix que no li faci por i augmentar-ne la intensitat gradualment"
+      ],
+      "correctIndex": 2,
       "educationalTip": "Mantén el gos per sota del seu llindar de por perquè estigui tranquil mentre aprèn que el so és inofensiu."
     },
     {
       "category": "DOGS",
       "language": "CA",
       "statement": "Quina antiga raça de llebrer és coneguda per la seva constitució esvelta, orelles alçades i gran agilitat?",
-      "options": ["Llebrer dels faraons (Pharaoh Hound)", "Rottweiler", "Bover de Berna"],
-      "correctIndex": 0,
+      "options": [
+        "Rottweiler",
+        "Llebrer dels faraons (Pharaoh Hound)",
+        "Bover de Berna"
+      ],
+      "correctIndex": 1,
       "educationalTip": "Els llebrers tenen la pell fina i poc greix corporal, per la qual cosa agraeixen un abric a l'hivern."
     },
     {
       "category": "DOGS",
       "language": "CA",
       "statement": "Quin és el material més segur i higiènic per a les menjadores i abeuradors d'un gos?",
-      "options": ["Acer inoxidable o ceràmica sense plom", "Plàstic tou que es ratlla fàcilment", "Cartró"],
-      "correctIndex": 0,
+      "options": [
+        "Cartró",
+        "Plàstic tou que es ratlla fàcilment",
+        "Acer inoxidable o ceràmica sense plom"
+      ],
+      "correctIndex": 2,
       "educationalTip": "Els bols de plàstic ratllats acumulen bacteris i poden provocar irritació o acne a la barbeta del gos."
     },
     {
       "category": "DOGS",
       "language": "CA",
       "statement": "Per què els gossos sèniors solen desenvolupar una lleugera boira blavosa als ulls anomenada 'esclerosi lenticular'?",
-      "options": ["Enduriment normal de les fibres del cristal·lí per l'edat que rarament causa ceguesa", "Una infecció ocular contagiosa", "Un signe de manca de vitamines"],
-      "correctIndex": 0,
+      "options": [
+        "Un signe de manca de vitamines",
+        "Una infecció ocular contagiosa",
+        "Enduriment normal de les fibres del cristal·lí per l'edat que rarament causa ceguesa"
+      ],
+      "correctIndex": 2,
       "educationalTip": "Demana al veterinari que distingeixi l'esclerosi lenticular pròpia de l'edat de les cataractes."
     },
     {
       "category": "DOGS",
       "language": "CA",
       "statement": "Quin és un dels grans avantatges d'adoptar un gos sènior d'un refugi?",
-      "options": ["Els gossos sèniors no poden aprendre res nou", "Solen estar ja educats per fer les necessitats fora, són més tranquils i s'adapten amb molta dolçor", "Mai necessiten sortir a passejar"],
+      "options": [
+        "Els gossos sèniors no poden aprendre res nou",
+        "Solen estar ja educats per fer les necessitats fora, són més tranquils i s'adapten amb molta dolçor",
+        "Mai necessiten sortir a passejar"
+      ],
       "correctIndex": 1,
       "educationalTip": "Adoptar un gos gran ofereix confort, companyia i afecte a un animal tranquil en els seus anys daurats."
     },
@@ -764,31 +1144,47 @@
       "category": "DOGS",
       "language": "CA",
       "statement": "Quina substància present a l'anticongelant d'automòbils té un gust dolç per als gossos però causa insuficiència renal mortal?",
-      "options": ["Etilenglicol", "Sèrum fisiològic", "Oli mineral"],
-      "correctIndex": 0,
+      "options": [
+        "Oli mineral",
+        "Sèrum fisiològic",
+        "Etilenglicol"
+      ],
+      "correctIndex": 2,
       "educationalTip": "Neteja de seguida qualsevol vessament al garatge i guarda els productes d'automoció ben tancats."
     },
     {
       "category": "DOGS",
       "language": "CA",
       "statement": "Què comunica l''esternut de joc' d'un gos (bufecs curts i secs mentre juga a lluitar)?",
-      "options": ["Que té al·lèrgia a l'altre gos", "Que està indicant que el joc mogut és purament amistós i sense agressivitat", "Que està refredat"],
-      "correctIndex": 1,
+      "options": [
+        "Que està indicant que el joc mogut és purament amistós i sense agressivitat",
+        "Que té al·lèrgia a l'altre gos",
+        "Que està refredat"
+      ],
+      "correctIndex": 0,
       "educationalTip": "Els esternuts de joc són un dels senyals més clars que dos gossos s'ho estan passant bé junts."
     },
     {
       "category": "DOGS",
       "language": "CA",
       "statement": "Quina raça francesa és famosa per les orelles dretes semblants a les d'un ratpenat, cos compacte i caràcter afectuós?",
-      "options": ["Bulldog francès", "Setter irlandès", "Llebrer afganès"],
-      "correctIndex": 0,
+      "options": [
+        "Setter irlandès",
+        "Bulldog francès",
+        "Llebrer afganès"
+      ],
+      "correctIndex": 1,
       "educationalTip": "Neteja suaument els plecs facials amb un drap humit i eixuga'ls bé per evitar irritacions."
     },
     {
       "category": "DOGS",
       "language": "CA",
       "statement": "Per què s'han de portar sempre bosses i recollir les deposicions del gos als passejos?",
-      "options": ["Preveu el contagi de paràsits intestinals i manté els espais públics nets i agradables per a tothom", "Els excrements fertilitzen l'asfalt", "Redueix la caiguda de pèl"],
+      "options": [
+        "Preveu el contagi de paràsits intestinals i manté els espais públics nets i agradables per a tothom",
+        "Els excrements fertilitzen l'asfalt",
+        "Redueix la caiguda de pèl"
+      ],
       "correctIndex": 0,
       "educationalTip": "La recollida responsable protegeix altres animals del barri, la fauna urbana i la convivència ciutadana."
     },
@@ -796,89 +1192,13 @@
       "category": "DOGS",
       "language": "CA",
       "statement": "Quin és el factor més important a l'hora d'escollir un gos per adoptar?",
-      "options": ["Adaptar el nivell d'energia, temperament i necessitats del gos al teu estil de vida diari", "Triar només pel color del pelatge", "Escollir la raça de moda a les xarxes socials"],
-      "correctIndex": 0,
+      "options": [
+        "Escollir la raça de moda a les xarxes socials",
+        "Triar només pel color del pelatge",
+        "Adaptar el nivell d'energia, temperament i necessitats del gos al teu estil de vida diari"
+      ],
+      "correctIndex": 2,
       "educationalTip": "L'equip del refugi coneix molt bé el caràcter de cada gos: demana'ls consell per trobar el company ideal!"
-    },
-    {
-      "category": "DOGS",
-      "language": "CA",
-      "statement": "Quina raça de pasturatge originària de Bèlgica s'utilitza àmpliament en rescat, policia i detecció per la seva agilitat i energia?",
-      "options": ["Pastor belga Malinois", "Basset Hound", "Cavalier King Charles Spaniel"],
-      "correctIndex": 0,
-      "educationalTip": "Els gossos de treball amb molta energia necessiten guies experimentats i estimulació física i mental diària."
-    },
-    {
-      "category": "DOGS",
-      "language": "CA",
-      "statement": "Què és l''esternut invers' (reverse sneezing) en els gossos?",
-      "options": ["Un atac de cor mortal", "Un espasme inofensiu del paladar tou que provoca inhalacions ràpides i sonores per excitació o pol·len", "Un símptoma de ràbia"],
-      "correctIndex": 1,
-      "educationalTip": "Acariciar suaument la gola del gos i parlar-li amb calma ajuda a tallar l'episodi en pocs segons."
-    },
-    {
-      "category": "DOGS",
-      "language": "CA",
-      "statement": "Quin premi natural deshidratat se sol fer servir en trossets petits com a reforç d'alt valor en l'ensinistrament?",
-      "options": ["Fetge de vedella liofilitzat", "Mongetes vermelles crues", "Bacó salat"],
-      "correctIndex": 0,
-      "educationalTip": "Els premis no han de superar el 10% de les calories diàries del gos per mantenir un pes saludable."
-    },
-    {
-      "category": "DOGS",
-      "language": "CA",
-      "statement": "Per què els gossos s'enrotllen en bola tapant-se el nas amb la cua quan dormen?",
-      "options": ["Perquè estan enfadats", "Per conservar l'escalfor corporal i protegir els òrgans vitals de l'abdomen", "Perquè tenen mal d'oïda"],
-      "correctIndex": 1,
-      "educationalTip": "Si el teu gos dorm molt arrupit, pot agrair una manta suau o un llit amb vores encoixinades."
-    },
-    {
-      "category": "DOGS",
-      "language": "CA",
-      "statement": "Quina petita raça de companyia originària de l'illa mediterrània de Malta és coneguda pel seu mantell blanc sedós?",
-      "options": ["Bichon Maltès", "Terrier escocès", "Brac de Weimar"],
-      "correctIndex": 0,
-      "educationalTip": "Pentinar-los suaument cada dia evita nusos darrere les orelles i a les potes."
-    },
-    {
-      "category": "DOGS",
-      "language": "CA",
-      "statement": "Què has de fer si trobes una paparra enganxada a la pell del teu gos?",
-      "options": ["Cremar-la amb un llumí", "Agafar-la arran de la pell amb unes pinces fines o ganxo llevapaparres i estirar cap amunt de manera constant", "Cobrir-la amb esmalt d'ungles"],
-      "correctIndex": 1,
-      "educationalTip": "Desinfecta la zona de la picada després de treure-la i renta't bé les mans."
-    },
-    {
-      "category": "DOGS",
-      "language": "CA",
-      "statement": "Quina raça de gos és famosa per tenir una cresta de pèl que creix en direcció oposada al llarg de l'esquena?",
-      "options": ["Rhodesian Ridgeback", "Bòxer", "Golden Retriever"],
-      "correctIndex": 0,
-      "educationalTip": "Originari del sud d'Àfrica, és un gos atlètic i lleial que es mostra molt tranquil a casa si fa exercici."
-    },
-    {
-      "category": "DOGS",
-      "language": "CA",
-      "statement": "Què significa entrenar la 'crida' (recall) en un gos?",
-      "options": ["Ensenyar-li a bordar quan se li demana", "Ensenyar-li a tornar de manera fiable i alegre cada vegada que el cridem", "Ensenyar-li a portar el diari"],
-      "correctIndex": 1,
-      "educationalTip": "No renyis mai un gos quan finalment acudeix a la teva crida, o aprendrà a evitar acostar-se."
-    },
-    {
-      "category": "DOGS",
-      "language": "CA",
-      "statement": "Per què són beneficioses les catifes per llepar (lick mats) i els puzles interactius per als gossos?",
-      "options": ["Substitueixen completament els passejos diaris", "Llepar i resoldre reptes allibera endorfines relaxants i ajuda els gossos golafres a menjar més a poc a poc", "Blanquegen el pelatge"],
-      "correctIndex": 1,
-      "educationalTip": "Una catifa per llepar amb carbassa cuita o iogurt natural sense sucre és ideal per a dies de pluja."
-    },
-    {
-      "category": "DOGS",
-      "language": "CA",
-      "statement": "Quina raça de llebrer originària de l'Orient Mitjà és una de les races domèstiques més antigues de la història?",
-      "options": ["Saluki", "Boston Terrier", "Labradoodle"],
-      "correctIndex": 0,
-      "educationalTip": "Els llebrers antics tenen una vista excel·lent i un fort instint de persecució, per la qual cosa necessiten espais ben tancats."
     }
   ]
 }

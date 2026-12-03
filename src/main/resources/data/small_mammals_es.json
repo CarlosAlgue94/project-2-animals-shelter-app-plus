@@ -4,79 +4,119 @@
       "category": "SMALL_MAMMALS",
       "language": "ES",
       "statement": "¿Qué debe representar aproximadamente el 80–85% de la dieta diaria de un conejo doméstico adulto?",
-      "options": ["Fruta dulce y zanahorias", "Heno de hierba ilimitado (como heno de fleo o de prado)", "Mezcla seca de semillas y cereales tipo muesli"],
-      "correctIndex": 1,
+      "options": [
+        "Mezcla seca de semillas y cereales tipo muesli",
+        "Fruta dulce y zanahorias",
+        "Heno de hierba ilimitado (como heno de fleo o de prado)"
+      ],
+      "correctIndex": 2,
       "educationalTip": "El heno ilimitado desgasta los dientes de crecimiento continuo del conejo y mantiene activo su tránsito digestivo."
     },
     {
       "category": "SMALL_MAMMALS",
       "language": "ES",
-      "statement": "¿Qué vitamina esencial no pueden sintetizar las cobayas por sí mismas y necesitan recibir cada día mediante verduras frescas?",
-      "options": ["Vitamina C", "Vitamina D", "Vitamina K"],
-      "correctIndex": 0,
-      "educationalTip": "El pimiento, las hojas verdes oscuras y el pienso para cobayas enriquecido con vitamina C estabilizada previenen el escorbuto."
+      "statement": "¿Qué vitamina esencial no pueden sintetizar las cobayas por sí mismas y necesitan recibir a diario a través de verduras frescas?",
+      "options": [
+        "Vitamina K",
+        "Vitamina D",
+        "Vitamina C"
+      ],
+      "correctIndex": 2,
+      "educationalTip": "El pimiento, las hojas verdes oscuras y el pienso de cobaya enriquecido con vitamina C estabilizada previenen el escorbuto."
     },
     {
       "category": "SMALL_MAMMALS",
       "language": "ES",
       "statement": "¿Cómo mantienen las chinchillas su pelaje ultradenso limpio y libre de exceso de grasa?",
-      "options": ["Nadando en baños de agua tibia", "Revolcándose en arena volcánica fina varias veces por semana", "Lamiéndose como los gatos"],
-      "correctIndex": 1,
-      "educationalTip": "Nunca mojes a una chinchilla con agua: su pelo denso retiene la humedad y puede desarrollar infecciones por hongos."
+      "options": [
+        "Lamiéndose como los gatos",
+        "Nadando en agua tibia",
+        "Con baños de arena volcánica fina"
+      ],
+      "correctIndex": 2,
+      "educationalTip": "Nunca mojes una chinchilla con agua: su pelo denso retiene la humedad y puede desarrollar infecciones por hongos."
     },
     {
       "category": "SMALL_MAMMALS",
       "language": "ES",
       "statement": "¿Qué es la 'estasis gastrointestinal' (GI stasis) en conejos y cobayas?",
-      "options": ["Una siesta inofensiva", "Una parada o ralentización peligrosa del movimiento intestinal que requiere atención veterinaria urgente", "La muda estacional normal"],
-      "correctIndex": 1,
+      "options": [
+        "Parada intestinal peligrosa y urgente",
+        "Una siesta inofensiva",
+        "La muda estacional normal"
+      ],
+      "correctIndex": 0,
       "educationalTip": "Si un conejo o cobaya deja de comer o de hacer deposiciones durante más de 8–12 horas, trátalo como una urgencia."
     },
     {
       "category": "SMALL_MAMMALS",
       "language": "ES",
       "statement": "¿Por qué los hámsteres (especialmente los sirios) nunca deben alojarse juntos en pareja o grupo cuando son adultos?",
-      "options": ["Porque comparten demasiado la comida", "Los hámsteres sirios son estrictamente solitarios y pelean violentamente, a menudo hasta la muerte", "Porque duermen a horas opuestas"],
-      "correctIndex": 1,
+      "options": [
+        "Porque comparten demasiado la comida",
+        "Porque duermen a horas opuestas",
+        "Son estrictamente solitarios y pelean"
+      ],
+      "correctIndex": 2,
       "educationalTip": "Aloja siempre a los hámsteres sirios de forma individual en hábitats amplios con lecho profundo para excavar."
     },
     {
       "category": "SMALL_MAMMALS",
       "language": "ES",
       "statement": "¿Qué expresa un conejo feliz cuando da un salto en el aire girando el cuerpo en pleno vuelo (llamado 'binky')?",
-      "options": ["Alegría pura y entusiasmo", "Un dolor abdominal intenso", "Agresividad frente a depredadores"],
-      "correctIndex": 0,
-      "educationalTip": "Colocar alfombras antideslizantes y espacio amplio anima a los conejos a correr y hacer 'binkies' con seguridad."
+      "options": [
+        "Agresividad ante depredadores",
+        "Un dolor abdominal intenso",
+        "Alegría pura y entusiasmo"
+      ],
+      "correctIndex": 2,
+      "educationalTip": "Poner alfombras antideslizantes y espacio amplio anima a los conejos a correr y hacer 'binkies' con seguridad."
     },
     {
       "category": "SMALL_MAMMALS",
       "language": "ES",
       "statement": "¿Por qué son peligrosas las ruedas de ejercicio de rejilla o barrotes metálicos para hámsteres, ratones y ratas?",
-      "options": ["Porque chirrían demasiado", "Los dedos y la cola pueden quedar atrapados y sufrir fracturas o pododermatitis", "Los roedores no pueden correr sobre metal"],
-      "correctIndex": 1,
+      "options": [
+        "Pueden atrapar dedos y cola y causar fracturas",
+        "Porque chirrían demasiado",
+        "Los roedores no corren sobre metal"
+      ],
+      "correctIndex": 0,
       "educationalTip": "Elige una rueda grande de superficie continua y lisa para que la columna del animal se mantenga recta al correr."
     },
     {
       "category": "SMALL_MAMMALS",
       "language": "ES",
       "statement": "¿Qué son los 'cecotrofos' en conejos y cobayas?",
-      "options": ["Un parásito de las orejas", "Deposiciones blandas ricas en nutrientes que vuelven a ingerir directamente para absorber vitaminas del grupo B y proteínas", "Piedras en la vejiga"],
-      "correctIndex": 1,
+      "options": [
+        "Deposiciones blandas nutritivas que reingieren",
+        "Piedras en la vejiga",
+        "Un parásito de los oídos"
+      ],
+      "correctIndex": 0,
       "educationalTip": "Comer cecotrofos es completamente normal e indispensable para estos herbívoros."
     },
     {
       "category": "SMALL_MAMMALS",
       "language": "ES",
       "statement": "¿Por qué las virutas de cedro y pino aromático son peligrosas como sustrato para pequeños mamíferos?",
-      "options": ["Porque son demasiado caras", "Los fenoles aromáticos de las maderas blandas irritan las vías respiratorias y pueden dañar el hígado", "Se las comen todas"],
-      "correctIndex": 1,
+      "options": [
+        "Se las comen todas",
+        "Porque son demasiado caras",
+        "Sus fenoles irritan vías respiratorias e hígado"
+      ],
+      "correctIndex": 2,
       "educationalTip": "Usa sustrato de papel sin polvo, virutas de álamo (aspen) o empapadores con tela polar."
     },
     {
       "category": "SMALL_MAMMALS",
       "language": "ES",
       "statement": "¿Qué sonido hacen las cobayas cuando se emocionan, por ejemplo al oír abrir la nevera o crujir una bolsa de verdura?",
-      "options": ["Silbidos agudos ('¡cuic-cuic!')", "Ladridos", "Bufidos"],
+      "options": [
+        "Silbidos agudos ('¡cuic-cuic!')",
+        "Ladridos",
+        "Bufidos"
+      ],
       "correctIndex": 0,
       "educationalTip": "Las cobayas son animales muy sociables que deben vivir casi siempre en pareja del mismo sexo o esterilizada."
     },
@@ -84,7 +124,11 @@
       "category": "SMALL_MAMMALS",
       "language": "ES",
       "statement": "¿Cuál es la clasificación científica de los conejos domésticos?",
-      "options": ["Roedores", "Lagomorfos (orden Lagomorpha)", "Marsupiales"],
+      "options": [
+        "Roedores",
+        "Lagomorfos (orden Lagomorpha)",
+        "Marsupiales"
+      ],
       "correctIndex": 1,
       "educationalTip": "A diferencia de los roedores, los lagomorfos tienen dos pares de incisivos superiores (un par pequeño detrás de los delanteros)."
     },
@@ -92,31 +136,47 @@
       "category": "SMALL_MAMMALS",
       "language": "ES",
       "statement": "¿Por qué los hurones deben seguir una dieta estricta basada en carne rica en proteínas y grasas, sin fibra vegetal ni azúcares?",
-      "options": ["Son carnívoros estrictos con un tracto digestivo muy corto", "Tienen alergia al agua", "Las plantas les tiñen el pelo de verde"],
-      "correctIndex": 0,
-      "educationalTip": "Nunca des fruta, verdura, cereales ni premios azucarados a un hurón: no pueden digerir carbohidratos complejos."
+      "options": [
+        "Tienen alergia al agua",
+        "Son carnívoros estrictos de digestión corta",
+        "Las plantas les tiñen el pelo"
+      ],
+      "correctIndex": 1,
+      "educationalTip": "No des nunca fruta, verdura, cereales ni premios azucarados a un hurón: no pueden digerir carbohidratos complejos."
     },
     {
       "category": "SMALL_MAMMALS",
       "language": "ES",
       "statement": "¿Por qué los especialistas en bienestar animal desaconsejan las 'bolas de plástico' para hámsteres?",
-      "options": ["Porque ruedan demasiado despacio", "La mala ventilación, la falta de referencias sensoriales, el riesgo de atrapar dedos y no poder parar ni beber agua les causan estrés", "Los hámsteres prefieren bolas cuadradas"],
-      "correctIndex": 1,
+      "options": [
+        "Porque ruedan demasiado despacio",
+        "Los hámsteres prefieren bolas cuadradas",
+        "Poca ventilación, estrés y riesgo de atrapar dedos"
+      ],
+      "correctIndex": 2,
       "educationalTip": "Prepara un parque de juegos seguro con túneles y refugios para que pueda explorar fuera de la jaula."
     },
     {
       "category": "SMALL_MAMMALS",
       "language": "ES",
       "statement": "¿Cuántos años puede vivir un conejo doméstico bien cuidado dentro de casa?",
-      "options": ["De 1 a 2 años", "De 8 a 12 años o más", "De 3 a 4 años"],
-      "correctIndex": 1,
+      "options": [
+        "De 8 a 12 años o más",
+        "De 3 a 4 años",
+        "De 1 a 2 años"
+      ],
+      "correctIndex": 0,
       "educationalTip": "Adoptar un conejo es un compromiso de una década: alójalo siempre dentro de casa donde está seguro y acompañado."
     },
     {
       "category": "SMALL_MAMMALS",
       "language": "ES",
       "statement": "¿Por qué esterilizar a las conejas hembras es especialmente importante para su salud?",
-      "options": ["Les cambia la forma de las orejas", "Las conejas no esterilizadas tienen un riesgo muy alto (hasta el 60–80%) de desarrollar cáncer de útero hacia los 4–5 años", "Las vuelve nocturnas"],
+      "options": [
+        "Les cambia la forma de las orejas",
+        "Alto riesgo (60–80%) de cáncer de útero a los 4–5 años",
+        "Las vuelve nocturnas"
+      ],
       "correctIndex": 1,
       "educationalTip": "La esterilización también reduce el marcaje territorial y facilita la convivencia pacífica en pareja."
     },
@@ -124,79 +184,119 @@
       "category": "SMALL_MAMMALS",
       "language": "ES",
       "statement": "¿Qué es el 'popcorning' en las cobayas?",
-      "options": ["Comer palomitas de maíz", "Saltos verticales repentinos y giros en el aire cuando se sienten felices y juguetonas", "Estornudar seguido"],
-      "correctIndex": 1,
+      "options": [
+        "Estornudar seguido",
+        "Comer palomitas",
+        "Saltos verticales y giros de alegría en el aire"
+      ],
+      "correctIndex": 2,
       "educationalTip": "Las cobayas jóvenes hacen 'popcorning' a menudo cuando les pones heno fresco o estrenan lecho limpio."
     },
     {
       "category": "SMALL_MAMMALS",
       "language": "ES",
       "statement": "¿Por qué los conejos tienen un esqueleto frágil en comparación con la potencia muscular de sus patas traseras?",
-      "options": ["Sus huesos son de cartílago", "Los huesos ligeros favorecen la huida rápida, por lo que cogerlos sin sujetar bien los cuartos traseros puede lesionarles la columna", "No tienen costillas"],
-      "correctIndex": 1,
-      "educationalTip": "A la mayoría de conejos no les gusta que los cojan en brazos: siéntate en el suelo a su nivel para que se acerquen ellos."
+      "options": [
+        "Huesos ligeros propensos a lesiones de columna",
+        "No tienen costillas",
+        "Sus huesos son de cartílago"
+      ],
+      "correctIndex": 0,
+      "educationalTip": "A la mayoría de los conejos no les gusta que los cojan en brazos: siéntate en el suelo a su nivel para que se acerquen ellos."
     },
     {
       "category": "SMALL_MAMMALS",
       "language": "ES",
       "statement": "¿Qué roedor inteligente y muy sociable es conocido por crear vínculos estrechos con las personas, aprender trucos y necesitar compañeros del mismo sexo?",
-      "options": ["Rata doméstica", "Hámster sirio", "Ardilla silvestre"],
-      "correctIndex": 0,
-      "educationalTip": "Las ratas domésticas son limpias, cariñosas y prosperan en jaulas amplias con hamacas y juegos de ingenio."
+      "options": [
+        "Ardilla silvestre",
+        "Rata doméstica",
+        "Hámster sirio"
+      ],
+      "correctIndex": 1,
+      "educationalTip": "Las ratas domésticas son limpias, afectuosas y prosperan en jaulas amplias con hamacas y juegos de ingenio."
     },
     {
       "category": "SMALL_MAMMALS",
       "language": "ES",
       "statement": "¿Qué temperatura ambiental es peligrosamente alta para chinchillas y conejos, con riesgo de golpe de calor mortal?",
-      "options": ["Por encima de 25–27 °C", "15 °C", "10 °C"],
-      "correctIndex": 0,
+      "options": [
+        "15 °C",
+        "Por encima de 25–27 °C",
+        "10 °C"
+      ],
+      "correctIndex": 1,
       "educationalTip": "Las chinchillas necesitan ambientes frescos (15–20 °C); las baldosas de cerámica o mármol frías ayudan a refrescarlos en verano."
     },
     {
       "category": "SMALL_MAMMALS",
       "language": "ES",
-      "statement": "¿Qué profundidad de sustrato necesitan los hámsteres y jerbos para poder excavar?",
-      "options": ["1 centímetro", "Como mínimo 15–25 cm para que puedan cavar túneles y cámaras naturales", "Ningún sustrato"],
-      "correctIndex": 1,
+      "statement": "¿Qué profundidad de sustrato necesitan los hámsteres y los jerbos para poder excavar?",
+      "options": [
+        "1 centímetro",
+        "Ningún sustrato",
+        "Al menos 15–25 cm para cavar túneles"
+      ],
+      "correctIndex": 2,
       "educationalTip": "Una capa profunda de papel y heno mantiene la forma de los túneles y reduce el estrés de morder barrotes."
     },
     {
       "category": "SMALL_MAMMALS",
       "language": "ES",
       "statement": "¿Por qué los conejos no pueden vomitar?",
-      "options": ["Porque no tienen estómago", "Una válvula muscular muy estrecha (esfínter cardias) a la entrada del estómago impide el retorno", "Se tragan la comida entera"],
-      "correctIndex": 1,
+      "options": [
+        "Una válvula estomacal muy estrecha lo impide",
+        "Porque no tienen estómago",
+        "Se tragan la comida entera"
+      ],
+      "correctIndex": 0,
       "educationalTip": "Como no pueden vomitar bolas de pelo, el cepillado diario y el heno ilimitado son vitales para evitar obstrucciones."
     },
     {
       "category": "SMALL_MAMMALS",
       "language": "ES",
       "statement": "¿Qué significa que un conejo golpee fuerte el suelo con la pata trasera ('thumping')?",
-      "options": ["Que quiere bailar", "Que expresa alarma, miedo o avisa a otros conejos de un posible peligro", "Que tiene sueño"],
-      "correctIndex": 1,
+      "options": [
+        "Señal de alarma, miedo o aviso de peligro",
+        "Que quiere bailar",
+        "Que tiene sueño"
+      ],
+      "correctIndex": 0,
       "educationalTip": "Háblale con suavidad y elimina ruidos bruscos u olores desconocidos para que recupere la calma."
     },
     {
       "category": "SMALL_MAMMALS",
       "language": "ES",
       "statement": "¿Qué pequeño mamífero nocturno tiene el cuerpo cubierto de púas de queratina y se enrolla en una bola cerrada cuando se asusta?",
-      "options": ["Erizo pigmeo africano", "Degú", "Petauro del azúcar"],
-      "correctIndex": 0,
+      "options": [
+        "Petauro del azúcar",
+        "Degú",
+        "Erizo pigmeo africano"
+      ],
+      "correctIndex": 2,
       "educationalTip": "Los erizos pigmeos africanos requieren temperaturas cálidas (22–26 °C) para no entrar en un letargo peligroso."
     },
     {
       "category": "SMALL_MAMMALS",
       "language": "ES",
       "statement": "¿Por qué deben evitarse las golosinas de yogur azucarado y las barritas de semillas con miel en conejos, cobayas y chinchillas?",
-      "options": ["Porque son demasiado duras", "El exceso de azúcar y almidón altera la flora intestinal y puede provocar trastornos digestivos graves o diabetes", "Tiñen los dientes de azul"],
+      "options": [
+        "Tiñen los dientes de azul",
+        "El azúcar altera la flora intestinal y causa diabetes",
+        "Porque son demasiado duras"
+      ],
       "correctIndex": 1,
-      "educationalTip": "Ofrece hierbas secas, hojas de diente de león o un trocito minúsculo de fruto rojo como premio saludable."
+      "educationalTip": "Ofrece hierbas secas, hojas de diente de león o un trocito minúsculo de fruta roja como premio saludable."
     },
     {
       "category": "SMALL_MAMMALS",
       "language": "ES",
       "statement": "¿Qué es el 'bruxismo' suave (pequeño chasquido rítmico de dientes) en ratas y conejos?",
-      "options": ["Rechinar los dientes con dolor agudo", "Un castañeteo suave de los dientes que indica bienestar, calma y relajación", "Afilar los incisivos contra metal"],
+      "options": [
+        "Afilar los incisivos contra metal",
+        "Castañeteo suave de dientes por bienestar",
+        "Rechinar los dientes de dolor"
+      ],
       "correctIndex": 1,
       "educationalTip": "Cuando una rata está muy contenta, este castañeteo puede hacer vibrar ligeramente sus ojos ('boggling')."
     },
@@ -204,31 +304,47 @@
       "category": "SMALL_MAMMALS",
       "language": "ES",
       "statement": "¿Por qué los hurones hacen la 'danza de guerra' (saltando de lado con la espalda arqueada y la cola erizada)?",
-      "options": ["Porque están heridos", "Porque están entusiasmados, juguetones e invitan a interactuar", "Porque intentan volar"],
-      "correctIndex": 1,
-      "educationalTip": "Los hurones necesitan al menos 4 horas diarias fuera de la jaula en una habitación adaptada con seguridad."
+      "options": [
+        "Porque están heridos",
+        "Porque intentan volar",
+        "Porque están entusiasmados, juguetones e invitan a interactuar"
+      ],
+      "correctIndex": 2,
+      "educationalTip": "Los hurones necesitan como mínimo 4 horas diarias fuera de la jaula en una habitación adaptada con seguridad."
     },
     {
       "category": "SMALL_MAMMALS",
       "language": "ES",
       "statement": "¿Por qué conviene evitar la lechuga iceberg en conejos y cobayas?",
-      "options": ["Porque tiene demasiada proteína", "Tiene un valor nutricional casi nulo y mucha agua, lo que puede provocar heces blandas", "Porque es picante"],
-      "correctIndex": 1,
+      "options": [
+        "Casi no nutre y causa heces blandas",
+        "Porque tiene demasiada proteína",
+        "Porque es picante"
+      ],
+      "correctIndex": 0,
       "educationalTip": "Elige hojas verdes oscuras como lechuga romana, escarola, cilantro y perejil."
     },
     {
       "category": "SMALL_MAMMALS",
       "language": "ES",
       "statement": "¿Qué roedor social originario de Mongolia tiene una cola larga con penacho y le encanta excavar sistemas de túneles?",
-      "options": ["Jerbo de Mongolia", "Cobaya", "Erizo"],
-      "correctIndex": 0,
+      "options": [
+        "Cobaya",
+        "Jerbo de Mongolia",
+        "Erizo"
+      ],
+      "correctIndex": 1,
       "educationalTip": "Los jerbos deben vivir en parejas estables en hábitats profundos llenos de tubos de cartón y sustrato para excavar."
     },
     {
       "category": "SMALL_MAMMALS",
       "language": "ES",
       "statement": "¿Qué es la 'pododermatitis' (sore hocks) en conejos y cobayas?",
-      "options": ["Una infección de oído", "Inflamación y llagas dolorosas en la planta de las patas causadas por suelos de rejilla o lecho húmedo", "Incisivos demasiado largos"],
+      "options": [
+        "Incisivos demasiado largos",
+        "Llagas en las patas por suelos de rejilla o húmedos",
+        "Una infección de oído"
+      ],
       "correctIndex": 1,
       "educationalTip": "Nunca alojes conejos ni cobayas en jaulas con suelo de rejilla: usa bases lisas con esterillas blandas."
     },
@@ -236,23 +352,35 @@
       "category": "SMALL_MAMMALS",
       "language": "ES",
       "statement": "¿Por qué los conejos tienen un punto ciego justo delante de la nariz?",
-      "options": ["Sus ojos están a los lados de la cabeza para ofrecer una visión de casi 360 grados contra depredadores", "No tienen pupilas", "Las orejas les tapan los ojos"],
-      "correctIndex": 0,
+      "options": [
+        "No tienen pupilas",
+        "Las orejas les tapan los ojos",
+        "Los ojos laterales dan visión de casi 360°"
+      ],
+      "correctIndex": 2,
       "educationalTip": "Acerca la mano ligeramente por el costado del conejo en lugar de ir directamente hacia su nariz."
     },
     {
       "category": "SMALL_MAMMALS",
       "language": "ES",
       "statement": "¿Qué hace un conejo cuando frota la barbilla contra objetos o personas ('chinning')?",
-      "options": ["Hace ejercicio de cuello", "Deposita olor de sus glándulas submandibulares para marcar lo que reconoce como seguro y propio", "Se rasca un picor"],
-      "correctIndex": 1,
+      "options": [
+        "Marcar con glándulas como seguro y propio",
+        "Hace ejercicio de cuello",
+        "Se rasca un picor"
+      ],
+      "correctIndex": 0,
       "educationalTip": "¡Si un conejo te frota la barbilla en la mano o el zapato, te está incluyendo dentro de su territorio de confianza!"
     },
     {
       "category": "SMALL_MAMMALS",
       "language": "ES",
       "statement": "¿Qué roedor chileno es diurno (activo de día), muy sociable y propenso a la diabetes si toma alimentos azucarados?",
-      "options": ["Degú", "Hámster sirio", "Petauro del azúcar"],
+      "options": [
+        "Degú",
+        "Petauro del azúcar",
+        "Hámster sirio"
+      ],
       "correctIndex": 0,
       "educationalTip": "Los degús requieren una dieta estricta sin azúcares rica en heno y hierbas, además de baños de arena."
     },
@@ -260,111 +388,167 @@
       "category": "SMALL_MAMMALS",
       "language": "ES",
       "statement": "¿Por qué los expertos en bienestar desaconsejan poner a un conejo boca arriba para que quede inmóvil ('trancing')?",
-      "options": ["Porque se marea", "Induce una inmovilidad tónica por miedo ('hacerse el muerto') que dispara el estrés y el ritmo cardíaco", "Le ensucia el pelaje"],
+      "options": [
+        "Le ensucia el pelaje",
+        "Causa inmovilidad por miedo y mucho estrés",
+        "Porque se marea"
+      ],
       "correctIndex": 1,
-      "educationalTip": "Mantén las cuatro patas apoyadas o sujeta al conejo erguido contra tu pecho para cortarle las uñas."
+      "educationalTip": "Mantén las cuatro patas apoyadas o sujeta al conejo erguido contra el pecho para cortarle las uñas."
     },
     {
       "category": "SMALL_MAMMALS",
       "language": "ES",
       "statement": "¿Se puede enseñar a los conejos domésticos a usar una bandeja higiénica como los gatos?",
-      "options": ["No, nunca", "Sí: los conejos eligen de forma natural una o dos esquinas y aprenden fácilmente a usar una bandeja con heno", "Solo si viven en el jardín"],
-      "correctIndex": 1,
-      "educationalTip": "Coloca heno fresco en un extremo de la bandeja o en una henera encima, ya que les gusta mordisquear mientras hacen sus necesidades."
+      "options": [
+        "Solo si viven en el jardín",
+        "No, nunca",
+        "Sí, aprenden fácilmente con una bandeja con heno"
+      ],
+      "correctIndex": 2,
+      "educationalTip": "Coloca heno fresco en un extremo de la bandeja o en un comedero encima, ya que les gusta roer mientras hacen sus necesidades."
     },
     {
       "category": "SMALL_MAMMALS",
       "language": "ES",
       "statement": "¿Por qué las ratas domésticas son especialmente propensas a infecciones respiratorias si viven sobre sustrato con polvo o en acuarios poco ventilados?",
-      "options": ["Porque tienen branquias", "La mayoría son portadoras de Mycoplasma pulmonis, que se activa con el amoníaco de la orina y el polvo", "Respiran por la cola"],
-      "correctIndex": 1,
-      "educationalTip": "Aloja a las ratas en jaulas de barrotes bien ventiladas (no en peceras de cristal) y limpia el lecho a menudo."
+      "options": [
+        "Respiran por la cola",
+        "Porque tienen branquias",
+        "El polvo y el amoníaco activan bacterias respiratorias"
+      ],
+      "correctIndex": 2,
+      "educationalTip": "Aloja a las ratas en jaulas de barrotes bien ventiladas (no en peceras de cristal) y limpia el lecho con frecuencia."
     },
     {
       "category": "SMALL_MAMMALS",
       "language": "ES",
       "statement": "¿Qué función tienen las bolsas extensibles de las mejillas (abazones) de los hámsteres?",
-      "options": ["Almacenar agua durante semanas", "Transportar semillas secas, granos y material para el nido hasta su madriguera subterránea", "Hacer chillidos más fuertes"],
-      "correctIndex": 1,
-      "educationalTip": "Evita alimentos pegajosos como la mantequilla de cacahuete: pueden quedar adheridos dentro de las mejillas y causar infección."
+      "options": [
+        "Transportar semillas y material para el nido",
+        "Almacenar agua semanas",
+        "Hacer chillidos más fuertes"
+      ],
+      "correctIndex": 0,
+      "educationalTip": "Evita alimentos pegajosos como la mantequilla de cacahuete: pueden quedarse pegados dentro de las mejillas y causar infección."
     },
     {
       "category": "SMALL_MAMMALS",
       "language": "ES",
       "statement": "¿Por qué deben protegerse todos los cables eléctricos con tubos protectores en las habitaciones donde pasean conejos, hurones o roedores?",
-      "options": ["Porque los cables acumulan polvo", "Roer cables con corriente puede causar quemaduras graves en la boca o electrocución mortal", "Porque tropiezan con ellos"],
-      "correctIndex": 1,
-      "educationalTip": "Proteger cables y rodapiés mantiene seguros a los pequeños mamíferos durante sus ratos de libertad."
+      "options": [
+        "Porque tropiezan con ellos",
+        "Porque acumulan polvo",
+        "Roerlos causa quemaduras o electrocución"
+      ],
+      "correctIndex": 2,
+      "educationalTip": "Proteger cables y rodapiés mantiene seguros a los pequeños mamíferos durante los ratos de libertad."
     },
     {
       "category": "SMALL_MAMMALS",
       "language": "ES",
       "statement": "¿Cuántos años suelen vivir las cobayas con un alojamiento interior adecuado y aporte diario de vitamina C?",
-      "options": ["De 1 a 2 años", "De 5 a 8 años", "De 15 a 20 años"],
+      "options": [
+        "De 1 a 2 años",
+        "De 5 a 8 años",
+        "De 15 a 20 años"
+      ],
       "correctIndex": 1,
       "educationalTip": "Las cobayas necesitan recintos planos y amplios (como módulos C&C) en lugar de las jaulas pequeñas de tienda."
     },
     {
       "category": "SMALL_MAMMALS",
       "language": "ES",
-      "statement": "¿Qué debe hacerse si los incisivos o molares de un conejo o cobaya crecen en exceso?",
-      "options": ["Cortarlos en casa con cortaúñas humano", "Llevarlo a un veterinario de exóticos para que los lime con instrumental adecuado; nunca los cortes en casa", "Darle solo plátano blando"],
-      "correctIndex": 1,
+      "statement": "¿Qué se debe hacer si los incisivos o molares de un conejo o cobaya crecen en exceso?",
+      "options": [
+        "Darle solo plátano blando",
+        "Cortarlos en casa con cortaúñas",
+        "Llevarlo a un veterinario de exóticos a limarlos"
+      ],
+      "correctIndex": 2,
       "educationalTip": "Cortar los dientes en casa puede astillarlos hasta la raíz y provocar abscesos mandibulares muy dolorosos."
     },
     {
       "category": "SMALL_MAMMALS",
       "language": "ES",
       "statement": "¿Qué es el 'autoungimiento' (self-anointing) en los erizos pigmeos africanos?",
-      "options": ["Ducharse", "Lamer un olor nuevo hasta formar saliva espumosa y extenderla sobre sus púas", "Mudar las espinas"],
+      "options": [
+        "Mudar las espinas",
+        "Extender saliva espumosa de olores nuevos en sus púas",
+        "Ducharse"
+      ],
       "correctIndex": 1,
       "educationalTip": "Es una conducta completamente normal del erizo cuando descubre aromas o sabores nuevos."
     },
     {
       "category": "SMALL_MAMMALS",
       "language": "ES",
-      "statement": "¿Por qué los hurones duermen tan profundamente que a veces parece que no despiertan al cogerlos ('ferret dead sleep')?",
-      "options": ["Porque hibernan en invierno", "Duermen entre 14 y 18 horas al día y entran en fases de sueño muy profundo donde tardan unos segundos en reaccionar", "Porque están enfermos"],
-      "correctIndex": 1,
+      "statement": "¿Por qué los hurones duermen tan profundamente que a veces parece que no se despiertan al cogerlos ('ferret dead sleep')?",
+      "options": [
+        "Entran en fases de sueño REM muy profundo",
+        "Porque están enfermos",
+        "Porque hibernan en invierno"
+      ],
+      "correctIndex": 0,
       "educationalTip": "Acaricia suavemente al hurón y dale un minuto para que se despierte poco a poco."
     },
     {
       "category": "SMALL_MAMMALS",
       "language": "ES",
       "statement": "¿Por qué el heno de alfalfa debe darse principalmente a conejos y cobayas jóvenes en crecimiento y no a los adultos sanos?",
-      "options": ["Porque a los adultos no les gusta el sabor", "La alfalfa es una leguminosa muy rica en calcio y proteína que en adultos favorece la obesidad y los cálculos urinarios", "Porque tiene espinas"],
-      "correctIndex": 1,
+      "options": [
+        "Tiene demasiado calcio y proteína para adultos",
+        "Porque tiene espinas",
+        "A los adultos no les gusta el sabor"
+      ],
+      "correctIndex": 0,
       "educationalTip": "Hacia los 6–7 meses de edad, pasa del heno de alfalfa a henos de hierba (fleo, prado, avena)."
     },
     {
       "category": "SMALL_MAMMALS",
       "language": "ES",
       "statement": "¿Qué especialista veterinario es el más indicado para tratar conejos, cobayas, hámsteres y hurones?",
-      "options": ["Un veterinario especialista en animales exóticos", "Un biólogo marino", "Un esquilador de ganado"],
-      "correctIndex": 0,
+      "options": [
+        "Un esquilador de ganado",
+        "Un biólogo marino",
+        "Un veterinario especialista en animales exóticos"
+      ],
+      "correctIndex": 2,
       "educationalTip": "Los pequeños mamíferos tienen fisiología y sensibilidades a fármacos muy específicas: acude siempre a un veterinario de exóticos."
     },
     {
       "category": "SMALL_MAMMALS",
       "language": "ES",
       "statement": "¿Qué indica el 'flop' de un conejo (cuando se deja caer de golpe de lado con las patas estiradas)?",
-      "options": ["Que se ha desmayado por enfermedad", "Relajación total y confianza absoluta: se siente completamente seguro en su entorno", "Que quiere salir a la calle"],
+      "options": [
+        "Que se ha desmayado",
+        "Relajación total y confianza en su entorno",
+        "Que quiere salir a la calle"
+      ],
       "correctIndex": 1,
       "educationalTip": "El 'flop' del conejo es una de las mejores señales de que confía plenamente en ti."
     },
     {
       "category": "SMALL_MAMMALS",
       "language": "ES",
-      "statement": "¿Por qué no debe cogerse NUNCA a un jerbo, ratón, rata o chinchilla por la punta de la cola?",
-      "options": ["Porque tienen la cola pegajosa", "La piel de la cola puede desprenderse ('degloving') como mecanismo de huida y causar una lesión grave", "Porque les hace estornudar"],
+      "statement": "¿Por qué no se debe coger NUNCA a un jerbo, ratón, rata o chinchilla por la punta de la cola?",
+      "options": [
+        "Porque les hace estornudar",
+        "La piel puede desprenderse y causar heridas graves",
+        "Porque tienen la cola pegajosa"
+      ],
       "correctIndex": 1,
-      "educationalTip": "Cógelos siempre recogiéndolos suavemente con las manos ahuecadas o deja que entren dentro de un tubo de cartón."
+      "educationalTip": "Cógelos siempre recogiéndolos suavemente con las manos en forma de cuenco o deja que entren dentro de un tubo de cartón."
     },
     {
       "category": "SMALL_MAMMALS",
       "language": "ES",
       "statement": "¿Contra qué enfermedades víricas graves deben vacunarse los conejos domésticos en Europa?",
-      "options": ["Parvovirus canino", "Mixomatosis y Enfermedad Hemorrágica Vírica del Conejo (RHDV1 y RHDV2)", "Leucemia felina"],
+      "options": [
+        "Leucemia felina",
+        "Mixomatosis y enfermedad hemorrágica (RHDV)",
+        "Parvovirus canino"
+      ],
       "correctIndex": 1,
       "educationalTip": "Incluso los conejos que no salen de casa necesitan vacunación anual, ya que los virus entran por zapatos, insectos o heno."
     },
@@ -372,23 +556,35 @@
       "category": "SMALL_MAMMALS",
       "language": "ES",
       "statement": "¿Por qué las cobayas necesitan tiempo diario de paseo en un espacio cerrado y seguro en el suelo?",
-      "options": ["Para cazar ratones", "Para hacer ejercicio, explorar túneles, prevenir la obesidad y fortalecer el corazón y las articulaciones", "Para aprender a trepar a los árboles"],
+      "options": [
+        "Para cazar ratones",
+        "Hacer ejercicio, explorar y prevenir la obesidad",
+        "Para trepar árboles"
+      ],
       "correctIndex": 1,
       "educationalTip": "Esconde hojas verdes frescas dentro de tubos de cartón para fomentar la búsqueda natural de alimento."
     },
     {
       "category": "SMALL_MAMMALS",
       "language": "ES",
-      "statement": "¿Qué es la 'porfirina' cuando aparecen manchas rojizas o marronáceas alrededor de la nariz o los ojos de una rata?",
-      "options": ["Siempre sangre de una herida", "Una secreción natural de la glándula de Harder que aumenta con el estrés, las alergias o infecciones respiratorias", "Colorante alimentario"],
-      "correctIndex": 1,
+      "statement": "¿Qué es la 'porfirina' cuando aparecen manchas rojizas o marronosas alrededor de la nariz o los ojos de una rata?",
+      "options": [
+        "Secreción natural ligada a estrés o infección",
+        "Colorante alimentario",
+        "Siempre sangre de una herida"
+      ],
+      "correctIndex": 0,
       "educationalTip": "Pequeños restos puntuales son normales, pero mucha porfirina acompañada de estornudos requiere revisión veterinaria."
     },
     {
       "category": "SMALL_MAMMALS",
       "language": "ES",
       "statement": "¿Por qué se desaconsejan las mezclas de comida tipo 'muesli' con trozos de colores para conejos y cobayas?",
-      "options": ["Porque brillan en la oscuridad", "Eligen solo los trozos dulces y grasos y dejan el pienso nutritivo, provocando problemas dentales y digestivos", "Porque se disuelven en el aire"],
+      "options": [
+        "Porque brillan en la oscuridad",
+        "Eligen solo los trozos dulces y dejan el pienso",
+        "Porque se disuelven en el aire"
+      ],
       "correctIndex": 1,
       "educationalTip": "Ofrece pienso extrusionado uniforme a base de fleo en raciones medidas junto con heno ilimitado."
     },
@@ -396,23 +592,35 @@
       "category": "SMALL_MAMMALS",
       "language": "ES",
       "statement": "¿Qué pequeño marsupial nocturno de Australia planea entre los árboles gracias a una membrana llamada patagio?",
-      "options": ["Petauro del azúcar (sugar glider)", "Chinchilla", "Hámster sirio"],
-      "correctIndex": 0,
+      "options": [
+        "Chinchilla",
+        "Petauro del azúcar (sugar glider)",
+        "Hámster sirio"
+      ],
+      "correctIndex": 1,
       "educationalTip": "Los petauros del azúcar son animales nocturnos muy sociables con dietas complejas de néctar y proteína."
     },
     {
       "category": "SMALL_MAMMALS",
       "language": "ES",
-      "statement": "¿Cómo regulan su temperatura corporal los conejos ya que no pueden sudar ni jadear eficazmente?",
-      "options": ["Disipan el calor a través de la densa red de vasos sanguíneos de sus grandes orejas", "Revolcándose en la nieve", "Perdiendo todo el pelo cada verano"],
+      "statement": "¿Cómo regulan la temperatura corporal los conejos ya que no pueden sudar ni jadear eficazmente?",
+      "options": [
+        "Disipan el calor por los vasos de las orejas",
+        "Perdiendo todo el pelo en verano",
+        "Revolcándose en la nieve"
+      ],
       "correctIndex": 0,
-      "educationalTip": "No pongas nunca hielo directamente sobre las orejas del conejo: ofrece sombra fresca, ventilación y baldosas frías."
+      "educationalTip": "Nunca pongas hielo directamente sobre las orejas del conejo: ofrece sombra fresca, ventilación y baldosas frías."
     },
     {
       "category": "SMALL_MAMMALS",
       "language": "ES",
       "statement": "¿Por qué pequeños mamíferos como los hámsteres y ratones son activos principalmente al anochecer y de noche?",
-      "options": ["Son crepusculares/nocturnos para evitar depredadores diurnos en la naturaleza", "No les gustan los colores del día", "Sus ruedas solo giran de noche"],
+      "options": [
+        "Son crepusculares/nocturnos para evitar depredadores",
+        "Sus ruedas solo giran de noche",
+        "No les gustan los colores del día"
+      ],
       "correctIndex": 0,
       "educationalTip": "Evita despertar bruscamente a un hámster de día, ya que si se asusta puede morder por defensa."
     },
@@ -420,15 +628,23 @@
       "category": "SMALL_MAMMALS",
       "language": "ES",
       "statement": "¿Qué materiales seguros ayudan a desgastar los incisivos de crecimiento continuo de roedores y conejos?",
-      "options": ["Juguetes de plástico pintado", "Ramitas sin tratar de manzano o sauce, tubos de cartón y esterillas de fibra natural", "Papel de aluminio"],
-      "correctIndex": 1,
+      "options": [
+        "Ramitas de manzano o sauce y cartón sin tinta",
+        "Papel de aluminio",
+        "Juguetes de plástico pintado"
+      ],
+      "correctIndex": 0,
       "educationalTip": "Evita ramas de árboles de fruta con hueso (cerezo, melocotonero, ciruelo), ya que su madera puede ser tóxica."
     },
     {
       "category": "SMALL_MAMMALS",
       "language": "ES",
       "statement": "¿Por qué las cobayas NO deben compartir jaula con conejos?",
-      "options": ["Los conejos portan la bacteria Bordetella sin síntomas que puede causar neumonía mortal a las cobayas, y sus coces pueden herirlas", "Las cobayas se comen a los conejos", "Hablan idiomas diferentes"],
+      "options": [
+        "Riesgo de neumonía por Bordetella y lesiones por coces",
+        "Hablan idiomas distintos",
+        "Las cobayas se comen a los conejos"
+      ],
       "correctIndex": 0,
       "educationalTip": "Aloja a los conejos con otros conejos esterilizados y a las cobayas con otras cobayas."
     },
@@ -436,39 +652,59 @@
       "category": "SMALL_MAMMALS",
       "language": "ES",
       "statement": "¿Qué suele indicar un ronroneo suave y corto de una cobaya mientras la acaricias?",
-      "options": ["Un ronroneo corto y grave con el cuerpo relajado indica bienestar (mientras que un sonido agudo y tenso indica molestia)", "Que tiene hambre de carne", "Que está a punto de morder"],
-      "correctIndex": 0,
-      "educationalTip": "La mayoría de cobayas prefieren caricias suaves en la cabeza y la espalda más que en la parte trasera."
+      "options": [
+        "Que está a punto de morder",
+        "Un ronroneo corto y relajado indica bienestar",
+        "Que tiene hambre de carne"
+      ],
+      "correctIndex": 1,
+      "educationalTip": "La mayoría de las cobayas prefieren caricias suaves en la cabeza y la espalda más que en la parte trasera."
     },
     {
       "category": "SMALL_MAMMALS",
       "language": "ES",
-      "statement": "¿Por qué a menudo se recomienda un cuenco cerámico pesado de agua para los conejos en lugar de solo un bebedero de botella?",
-      "options": ["Las botellas están prohibidas", "Los conejos beben de forma mucho más natural y cómoda de un cuenco abierto y se mantienen mejor hidratados", "Los cuencos calientan el agua"],
-      "correctIndex": 1,
+      "statement": "¿Por qué suele recomendarse un cuenco cerámico pesado de agua para los conejos en lugar de solo un bebedero de botella?",
+      "options": [
+        "Los cuencos calientan el agua",
+        "Las botellas están prohibidas",
+        "Beben de forma más natural y se hidratan mejor"
+      ],
+      "correctIndex": 2,
       "educationalTip": "Un cuenco cerámico pesado evita que lo vuelquen y permite una postura natural del cuello al beber."
     },
     {
       "category": "SMALL_MAMMALS",
       "language": "ES",
       "statement": "¿Qué es la 'cola mojada' (ileítis proliferativa) en hámsteres jóvenes?",
-      "options": ["Sentarse dentro del cuenco de agua", "Una infección intestinal bacteriana grave desencadenada por el estrés que causa diarrea severa y requiere antibióticos urgentes", "Un aseo habitual"],
-      "correctIndex": 1,
+      "options": [
+        "Una limpieza habitual",
+        "Sentarse dentro del cuenco de agua",
+        "Infección intestinal bacteriana grave por estrés"
+      ],
+      "correctIndex": 2,
       "educationalTip": "Deja que un hámster recién adoptado se adapte tranquilamente durante unos días sin manipularlo en exceso."
     },
     {
       "category": "SMALL_MAMMALS",
       "language": "ES",
       "statement": "¿Cómo expresan los hurones alegría y curiosidad mientras juegan?",
-      "options": ["Haciendo un cloqueo suave ('dooking') mientras saltan", "Aullando a la luna", "Quedándose completamente inmóviles"],
-      "correctIndex": 0,
+      "options": [
+        "Quedándose completamente inmóviles",
+        "Haciendo un cloqueo suave ('dooking') al saltar",
+        "Aullando a la luna"
+      ],
+      "correctIndex": 1,
       "educationalTip": "El 'dooking' es un sonido risueño muy característico que hacen los hurones cuando se lo pasan bien."
     },
     {
       "category": "SMALL_MAMMALS",
       "language": "ES",
       "statement": "¿Por qué los conejos y cobayas ocultan tan bien los primeros signos de dolor o enfermedad?",
-      "options": ["Porque no tienen receptores del dolor", "Como animales presa en la naturaleza, mostrar debilidad atrae a los depredadores", "Porque se curan al instante"],
+      "options": [
+        "No tienen receptores del dolor",
+        "Como animales presa, mostrar debilidad atrae depredadores",
+        "Se curan al instante"
+      ],
       "correctIndex": 1,
       "educationalTip": "Vigila cada día el apetito, el consumo de agua, la postura y el tamaño y cantidad de las deposiciones."
     },
@@ -476,39 +712,59 @@
       "category": "SMALL_MAMMALS",
       "language": "ES",
       "statement": "¿Cuál es el mejor sustrato para la bandeja higiénica de un conejo?",
-      "options": ["Arena aglomerante de arcilla para gatos", "Pellets de papel reciclado o de madera sin aditivos cubiertos con una capa generosa de heno fresco", "Cristales de sílice perfumados"],
-      "correctIndex": 1,
-      "educationalTip": "Nunca uses arena aglomerante de gato para conejos o roedores: si la ingieren al acicalarse causa obstrucciones mortales."
+      "options": [
+        "Arena aglomerante para gatos",
+        "Cristales de sílice perfumados",
+        "Pellets de papel reciclado o madera sin aditivos"
+      ],
+      "correctIndex": 2,
+      "educationalTip": "Nunca uses arena aglomerante de gato para conejos o roedores: si la ingieren al asearse causa obstrucciones mortales."
     },
     {
       "category": "SMALL_MAMMALS",
       "language": "ES",
       "statement": "¿Por qué los hámsteres enanos (como el Roborovski o el ruso) necesitan un baño de arena en su hábitat?",
-      "options": ["Para hacer castillos de arena", "Revolcarse en arena fina sin polvo mantiene su pelaje limpio y les proporciona enriquecimiento natural", "Para comerse la arena"],
-      "correctIndex": 1,
+      "options": [
+        "Limpia el pelaje y aporta enriquecimiento natural",
+        "Para comerse la arena",
+        "Para hacer castillos de arena"
+      ],
+      "correctIndex": 0,
       "educationalTip": "Usa arena fina de cuarzo sin polvo en lugar de polvo muy volátil de chinchilla para proteger sus vías respiratorias."
     },
     {
       "category": "SMALL_MAMMALS",
       "language": "ES",
       "statement": "¿Qué es la 'inclinación de cabeza' (head tilt o tortícolis) en conejos y roedores?",
-      "options": ["Escuchar música", "Un síntoma neurológico o de infección del oído interno (a menudo asociado a E. cuniculi) que requiere diagnóstico veterinario rápido", "Una postura para hacer fotos"],
+      "options": [
+        "Una postura para hacerse fotos",
+        "Síntoma de infección de oído interno o neurológico",
+        "Escuchar música"
+      ],
       "correctIndex": 1,
       "educationalTip": "Con tratamiento veterinario precoz y un entorno acolchado seguro, muchos conejos se recuperan muy bien."
     },
     {
       "category": "SMALL_MAMMALS",
       "language": "ES",
-      "statement": "¿Por qué las chinchillas necesitan jaulas altas de varios niveles con estantes de madera maciza?",
-      "options": ["Porque les encanta nadar", "En los Andes son ágiles saltadoras de rocas y necesitan espacio vertical para saltar con seguridad", "Porque hacen nidos de pájaro"],
+      "statement": "¿Por qué las chinchillas necesitan jaulas altas de varios niveles con baldas de madera maciza?",
+      "options": [
+        "Porque hacen nidos de pájaro",
+        "Son saltadoras ágiles y necesitan espacio vertical",
+        "Porque les encanta nadar"
+      ],
       "correctIndex": 1,
-      "educationalTip": "Evita estantes de plástico en las jaulas de chinchillas, ya que roer y tragar plástico causa obstrucciones intestinales."
+      "educationalTip": "Evita baldas de plástico en las jaulas de chinchillas, ya que roer y tragar plástico causa obstrucciones intestinales."
     },
     {
       "category": "SMALL_MAMMALS",
       "language": "ES",
       "statement": "¿Cómo deben introducirse las verduras de hoja fresca a un conejo o cobaya que nunca las ha comido?",
-      "options": ["Dar un cuenco gigante de diez verduras nuevas de golpe", "Introducir una verdura nueva cada vez en porciones pequeñas durante unos días vigilando las deposiciones", "Hervir todas las verduras antes"],
+      "options": [
+        "Dar diez verduras nuevas de golpe",
+        "De una en una y en pequeñas cantidades",
+        "Hervir todas las verduras"
+      ],
       "correctIndex": 1,
       "educationalTip": "La introducción gradual permite que la flora intestinal se adapte sin gases ni diarreas."
     },
@@ -516,23 +772,35 @@
       "category": "SMALL_MAMMALS",
       "language": "ES",
       "statement": "¿Qué opción de alojamiento interior se considera ideal para un conejo doméstico?",
-      "options": ["Una jaula pequeña de 60 cm", "Vivir libre en una habitación protegida o en un parque amplio (X-pen) con refugios y alfombras", "Una pecera de cristal"],
-      "correctIndex": 1,
-      "educationalTip": "Los parques amplios permiten que el conejo se estire, salte y se ponga de pie sobre las patas traseras cómodamente."
+      "options": [
+        "Habitación protegida o parque amplio (X-pen)",
+        "Una pecera de cristal",
+        "Una jaula pequeña de 60 cm"
+      ],
+      "correctIndex": 0,
+      "educationalTip": "Los parques amplios permiten que el conejo se estire, salte y se ponga de pie sobre sus patas traseras cómodamente."
     },
     {
       "category": "SMALL_MAMMALS",
       "language": "ES",
       "statement": "¿Qué significa que un conejo te lama la mano, la ropa o la frente?",
-      "options": ["Que piensa que estás sucio", "El acicalamiento social es una muestra de afecto profundo, confianza y aceptación dentro de su grupo", "Que tiene hambre"],
-      "correctIndex": 1,
+      "options": [
+        "Muestra de afecto, confianza y vínculo social",
+        "Que tiene hambre",
+        "Que piensa que estás sucio"
+      ],
+      "correctIndex": 0,
       "educationalTip": "Acariciar suavemente la frente y las mejillas del conejo corresponde a su gesto de afecto."
     },
     {
       "category": "SMALL_MAMMALS",
       "language": "ES",
       "statement": "¿Por qué los hurones necesitan revisiones veterinarias anuales y vacunación (como contra el moquillo canino)?",
-      "options": ["Los hurones son muy sensibles al moquillo canino, que es casi siempre mortal sin vacuna", "Para recortarles las alas", "Para cambiar el color del pelaje"],
+      "options": [
+        "Son muy vulnerables al moquillo canino mortal",
+        "Para recortarles las alas",
+        "Para cambiar el color del pelaje"
+      ],
       "correctIndex": 0,
       "educationalTip": "Los hurones también pueden contagiarse de la gripe humana: lávate las manos y evita el contacto estrecho si estás resfriado."
     },
@@ -540,71 +808,107 @@
       "category": "SMALL_MAMMALS",
       "language": "ES",
       "statement": "¿Qué es un 'refugio' (caseta) y por qué es indispensable en cualquier recinto de pequeños mamíferos?",
-      "options": ["Una decoración para humanos", "Un escondite cerrado con dos salidas que da seguridad a los animales presa y reduce el estrés", "Una caja para guardar pienso"],
-      "correctIndex": 1,
+      "options": [
+        "Escondite con dos salidas que da seguridad",
+        "Una caja para guardar pienso",
+        "Una decoración para humanos"
+      ],
+      "correctIndex": 0,
       "educationalTip": "Dos salidas evitan que un compañero quede bloqueado dentro del refugio."
     },
     {
       "category": "SMALL_MAMMALS",
       "language": "ES",
       "statement": "¿Cada cuánto deben cortarse las uñas de un conejo o de una cobaya?",
-      "options": ["Una vez cada cinco años", "Cada 4 o 6 semanas para que no se enrollen ni se enganchen en los tejidos", "Nunca"],
-      "correctIndex": 1,
+      "options": [
+        "Cada 4 o 6 semanas",
+        "Una vez cada cinco años",
+        "Nunca"
+      ],
+      "correctIndex": 0,
       "educationalTip": "Ilumina las uñas oscuras por debajo con una linterna pequeña para ver la vena rosada antes de cortar."
     },
     {
       "category": "SMALL_MAMMALS",
       "language": "ES",
       "statement": "¿Por qué las protectoras y santuarios son excelentes lugares para adoptar conejos, cobayas y ratas?",
-      "options": ["Los animales ya están revisados, a menudo esterilizados o en pareja estable, y el equipo te asesora según tu hogar", "Son animales capturados en libertad", "No necesitan cuidados"],
-      "correctIndex": 0,
-      "educationalTip": "Conejos y cobayas sufren mucho abandono tras compras impulsivas: ¡adoptar salva vidas!"
+      "options": [
+        "Son animales capturados en libertad",
+        "No necesitan cuidados",
+        "Están revisados, a menudo esterilizados y asesorados"
+      ],
+      "correctIndex": 2,
+      "educationalTip": "¡Conejos y cobayas sufren mucho abandono tras compras impulsivas: adoptar salva vidas!"
     },
     {
       "category": "SMALL_MAMMALS",
       "language": "ES",
       "statement": "¿Qué hierba aromática es un premio seguro y saludable para conejos, cobayas y chinchillas?",
-      "options": ["Cilantro o albahaca", "Hojas de ruibarbo", "Hojas de cebolla"],
-      "correctIndex": 0,
+      "options": [
+        "Hojas de cebolla",
+        "Hojas de ruibarbo",
+        "Cilantro o albahaca"
+      ],
+      "correctIndex": 2,
       "educationalTip": "Nunca des hojas de ruibarbo, cebolla, ajo ni hojas de patata, ya que son tóxicas para los pequeños herbívoros."
     },
     {
       "category": "SMALL_MAMMALS",
       "language": "ES",
       "statement": "¿Qué suele indicar que un hámster, ratón o conejo muerda los barrotes de la jaula?",
-      "options": ["Que le encanta el sabor del metal", "Aburrimiento, un recinto demasiado pequeño o falta de enriquecimiento y forrajeo", "Que le están saliendo los dientes de leche"],
-      "correctIndex": 1,
+      "options": [
+        "Aburrimiento, jaula pequeña o falta de enriquecimiento",
+        "Le encanta el sabor del metal",
+        "Le salen los dientes de leche"
+      ],
+      "correctIndex": 0,
       "educationalTip": "Ampliar el espacio y esparcir comida por el sustrato fomenta la exploración natural en lugar de roer barrotes."
     },
     {
       "category": "SMALL_MAMMALS",
       "language": "ES",
       "statement": "¿Por qué las cobayas necesitan más superficie plana en el suelo de lo que mucha gente cree (al menos 0,7–1,0 m² por pareja)?",
-      "options": ["Porque escalan paredes verticales", "No escalan verticalmente, así que dependen totalmente del espacio horizontal para correr y hacer ejercicio", "Cavan túneles de dos metros"],
-      "correctIndex": 1,
+      "options": [
+        "Porque escalan paredes verticales",
+        "Cavan túneles de dos metros",
+        "No escalan y necesitan espacio horizontal para correr"
+      ],
+      "correctIndex": 2,
       "educationalTip": "Los recintos modulares C&C son económicos y muy fáciles de ampliar para cobayas."
     },
     {
       "category": "SMALL_MAMMALS",
       "language": "ES",
       "statement": "¿Cuál suele ser la causa de la 'orina rojiza o naranja' en los conejos?",
-      "options": ["Siempre una hemorragia interna grave", "Pigmentos vegetales inofensivos (porfirinas) de alimentos como el diente de león o la zanahoria (la sangre real aparece en coágulos o con dolor)", "Beber demasiada agua"],
-      "correctIndex": 1,
+      "options": [
+        "Pigmentos vegetales inofensivos (porfirinas) de la dieta",
+        "Beber demasiada agua",
+        "Siempre una hemorragia interna"
+      ],
+      "correctIndex": 0,
       "educationalTip": "Si no hay esfuerzo al orinar ni coágulos, suele ser pigmento vegetal; consulta al veterinario si tienes dudas."
     },
     {
       "category": "SMALL_MAMMALS",
       "language": "ES",
       "statement": "¿Cómo demuestran confianza y afecto las ratas domésticas hacia las personas?",
-      "options": ["Lamiendo suavemente los dedos, haciendo castañeteo de dientes y subiéndose a los hombros", "Aullando", "Enterrándose durante meses"],
-      "correctIndex": 0,
-      "educationalTip": "La interacción diaria y amable convierte a las ratas domésticas en compañeras extraordinariamente cariñosas."
+      "options": [
+        "Aullando",
+        "Enterrándose durante meses",
+        "Lamiendo los dedos, castañeteando y subiendo al hombro"
+      ],
+      "correctIndex": 2,
+      "educationalTip": "La interacción diaria y amable convierte a las ratas domésticas en compañeras extraordinariamente afectuosas."
     },
     {
       "category": "SMALL_MAMMALS",
       "language": "ES",
-      "statement": "¿Por qué los pequeños mamíferos NO deben alojarse nunca en el exterior expuestos al clima y a los depredadores?",
-      "options": ["Porque el aire exterior no tiene oxígeno", "El calor extremo, el frío intenso, la humedad, las moscas y el estrés por depredadores ponen en grave riesgo su vida", "Porque se vuelven nocturnos"],
+      "statement": "¿Por qué los pequeños mamíferos NUNCA deben alojarse en el exterior expuestos al clima y a los depredadores?",
+      "options": [
+        "Porque se vuelven nocturnos",
+        "Riesgo grave por clima extremo, moscas y depredadores",
+        "El aire exterior no tiene oxígeno"
+      ],
       "correctIndex": 1,
       "educationalTip": "Vivir dentro de casa protege a los pequeños mamíferos de golpes de calor, parásitos como la miasis y depredadores."
     },
@@ -612,31 +916,47 @@
       "category": "SMALL_MAMMALS",
       "language": "ES",
       "statement": "¿Qué es la 'miasis' (flystrike) en conejos y cobayas sucios o en el exterior?",
-      "options": ["Jugar con moscas de juguete", "Una urgencia mortal en la que las moscas ponen huevos sobre el pelo húmedo y las larvas lesionan la piel rápidamente", "Una muda normal"],
-      "correctIndex": 1,
+      "options": [
+        "Una muda normal",
+        "Jugar con moscas de juguete",
+        "Urgencia mortal por larvas de mosca en pelo húmedo"
+      ],
+      "correctIndex": 2,
       "educationalTip": "Mantener la bandeja impecable, alojarlos dentro de casa y revisar la zona trasera cada día previene la miasis."
     },
     {
       "category": "SMALL_MAMMALS",
       "language": "ES",
       "statement": "¿Qué pequeño mamífero tiene bolsas en las mejillas, cola corta y le encanta correr varios kilómetros cada noche en una rueda?",
-      "options": ["Hámster", "Cobaya", "Conejo"],
-      "correctIndex": 0,
+      "options": [
+        "Conejo",
+        "Hámster",
+        "Cobaya"
+      ],
+      "correctIndex": 1,
       "educationalTip": "Una rueda silenciosa de superficie lisa permite al hámster satisfacer su instinto natural de correr de noche."
     },
     {
       "category": "SMALL_MAMMALS",
       "language": "ES",
       "statement": "¿Por qué la paciencia es clave cuando adoptas un conejo, una cobaya o un hámster?",
-      "options": ["Porque nunca reconocen a los humanos", "Como animales presa pequeños, necesitan rutinas tranquilas y presencia suave a ras de suelo para ganar confianza a su ritmo", "Porque duermen un año entero"],
-      "correctIndex": 1,
+      "options": [
+        "Como animales presa, ganan confianza poco a poco",
+        "Porque duermen un año entero",
+        "No reconocen nunca a los humanos"
+      ],
+      "correctIndex": 0,
       "educationalTip": "Siéntate tranquilamente cerca y ofrece pequeñas hierbas de la mano: dejar que se acerquen solos crea una confianza duradera."
     },
     {
       "category": "SMALL_MAMMALS",
       "language": "ES",
       "statement": "¿Cuál es la regla de oro antes de adoptar cualquier pequeño mamífero?",
-      "options": ["Comprar la jaula más pequeña de la tienda", "Informarse antes sobre la esperanza de vida, el tamaño del recinto, las necesidades sociales y el veterinario de exóticos", "Asumir que son 'mascotas fáciles' sin cuidados"],
+      "options": [
+        "Asumir que son 'mascotas fáciles' sin cuidados",
+        "Informarse de hábitat, vida, compañía y veterinario",
+        "Comprar la jaula más pequeña"
+      ],
       "correctIndex": 1,
       "educationalTip": "¡Los pequeños mamíferos tienen grandes personalidades y merecen la misma atención responsable que un perro o un gato!"
     },
@@ -644,15 +964,23 @@
       "category": "SMALL_MAMMALS",
       "language": "ES",
       "statement": "¿Por qué las zanahorias y las manzanas deben darse a los conejos solo en rodajas pequeñas y no enteras cada día?",
-      "options": ["Porque las zanahorias son tóxicas", "Las raíces y frutas tienen muchos azúcares naturales que pueden causar sobrepeso y desequilibrio intestinal", "Porque no pueden morder alimentos crujientes"],
-      "correctIndex": 1,
+      "options": [
+        "No pueden morder alimentos crujientes",
+        "Las zanahorias son tóxicas",
+        "Tienen demasiado azúcar natural para uso diario"
+      ],
+      "correctIndex": 2,
       "educationalTip": "Pese a los dibujos animados, el heno y las hojas verdes —y no las zanahorias— son la base real de su dieta."
     },
     {
       "category": "SMALL_MAMMALS",
       "language": "ES",
       "statement": "¿Qué es la alimentación por dispersión ('scatter feeding') en pequeños mamíferos?",
-      "options": ["Tirar comida fuera de la jaula", "Esparcir el pienso y las hierbas secas por el heno o el sustrato para que busquen el alimento de forma natural", "Dar comida solo una vez por semana"],
+      "options": [
+        "Dar comida una vez por semana",
+        "Esparcir comida por el heno para fomentar el forrajeo",
+        "Tirar comida fuera de la jaula"
+      ],
       "correctIndex": 1,
       "educationalTip": "Esparcir el alimento convierte la hora de comer en un juego de exploración estimulante."
     },
@@ -660,47 +988,71 @@
       "category": "SMALL_MAMMALS",
       "language": "ES",
       "statement": "¿Qué pequeños mamíferos son famosos por dormir acurrucados dentro de hamacas colgantes y sacos de tela?",
-      "options": ["Hurones y ratas domésticas", "Conejos", "Erizos"],
-      "correctIndex": 0,
+      "options": [
+        "Conejos",
+        "Hurones y ratas domésticas",
+        "Erizos"
+      ],
+      "correctIndex": 1,
       "educationalTip": "Lava regularmente las hamacas con detergente sin perfume para cuidar sus vías respiratorias."
     },
     {
       "category": "SMALL_MAMMALS",
       "language": "ES",
       "statement": "¿Por qué los conejos mueven la nariz rápidamente cuando están despiertos y atentos?",
-      "options": ["Porque están resfriados", "El movimiento rápido hace circular el aire por los receptores olfativos para analizar el entorno; cuando se ralentiza indica relajación profunda", "Porque están estornudando"],
-      "correctIndex": 1,
+      "options": [
+        "Porque están estornudando",
+        "Porque están resfriados",
+        "Analizan olores del entorno; lento indica relajación"
+      ],
+      "correctIndex": 2,
       "educationalTip": "Cuando un conejo duerme profundamente, el movimiento de la nariz casi se detiene por completo."
     },
     {
       "category": "SMALL_MAMMALS",
       "language": "ES",
       "statement": "¿Qué ocurre con los incisivos de un conejo o de un roedor durante toda su vida?",
-      "options": ["Se caen a los dos años", "Crecen continuamente (dientes elodontes) y dependen del heno fibroso y de mordedores seguros para desgastarse", "Dejan de crecer a las 4 semanas"],
-      "correctIndex": 1,
+      "options": [
+        "Crecen continuamente y se desgastan con heno",
+        "Dejan de crecer a las 4 semanas",
+        "Se caen a los dos años"
+      ],
+      "correctIndex": 0,
       "educationalTip": "Los incisivos de un conejo crecen unos 2–3 mm por semana: el heno es su lima natural."
     },
     {
       "category": "SMALL_MAMMALS",
       "language": "ES",
       "statement": "¿Por qué debe evitarse la música muy alta, ladridos o gritos repentinos cerca de los recintos de pequeños mamíferos?",
-      "options": ["Porque son sordos", "Su oído fino y el instinto de presa hacen que los ruidos fuertes provoquen estrés crónico y miedo", "Porque prefieren heavy metal"],
-      "correctIndex": 1,
+      "options": [
+        "Porque son sordos",
+        "Prefieren heavy metal",
+        "Su oído fino sufre estrés crónico y miedo"
+      ],
+      "correctIndex": 2,
       "educationalTip": "Sitúa su recinto en una sala tranquila, sin corrientes de aire y alejada de otros depredadores."
     },
     {
       "category": "SMALL_MAMMALS",
       "language": "ES",
       "statement": "¿Cómo se puede reducir la irritación por polvo del heno en pequeños mamíferos sensibles?",
-      "options": ["Dando antihistamínicos cada día", "Sacudiendo el heno en el exterior antes de ponerlo en la henera y eligiendo heno de fleo o de prado bajo en polvo", "Dejando de dar heno"],
-      "correctIndex": 1,
-      "educationalTip": "Nunca dejes de dar heno: simplemente sacúdelo para quitar el polvo fino o prueba heno de prado."
+      "options": [
+        "Dejando de dar heno",
+        "Dando antihistamínicos cada día",
+        "Sacudiendo el heno fuera y eligiendo heno sin polvo"
+      ],
+      "correctIndex": 2,
+      "educationalTip": "Nunca dejes de dar heno: simplemente sacúdelo para quitarle el polvo fino o prueba heno de prado."
     },
     {
       "category": "SMALL_MAMMALS",
       "language": "ES",
       "statement": "¿Por qué los conejos pueden girar cada oreja de forma independiente hasta 270 grados?",
-      "options": ["Para abanicarse como alas", "Para captar sonidos débiles desde distintas direcciones a la vez y detectar depredadores", "Para mantener el equilibrio nadando"],
+      "options": [
+        "Para mantener el equilibrio nadando",
+        "Para captar sonidos en dos direcciones y detectar peligros",
+        "Para abanicarse como alas"
+      ],
       "correctIndex": 1,
       "educationalTip": "Los conejos belier (de orejas caídas) pueden acumular más cerumen, así que revísales las orejas suavemente cada semana."
     },
@@ -708,15 +1060,23 @@
       "category": "SMALL_MAMMALS",
       "language": "ES",
       "statement": "¿Cuál es la forma más segura de transportar un pequeño mamífero al veterinario de exóticos?",
-      "options": ["En una caja de zapatos sin agujeros", "En un transportín rígido seguro y bien ventilado, con una toalla antideslizante y heno con su olor familiar", "Suelto en el salpicadero del coche"],
-      "correctIndex": 1,
+      "options": [
+        "Transportín rígido ventilado con toalla y heno",
+        "Caja de zapatos sin agujeros",
+        "Suelto en el salpicadero del coche"
+      ],
+      "correctIndex": 0,
       "educationalTip": "En parejas unidas (conejos, cobayas, ratas), llevar juntos a ambos compañeros en el transportín reduce el estrés del viaje."
     },
     {
       "category": "SMALL_MAMMALS",
       "language": "ES",
-      "statement": "¿Por qué adoptar una pareja ya unida de conejos o cobayas suele ser más sencillo que juntar dos desconocidos más tarde?",
-      "options": ["Porque las parejas unidas no comen", "Ya se quieren y se acicalan mutuamente, aportando compañía inmediata y evitando la soledad", "Comparten un cuenco minúsculo"],
+      "statement": "¿Por qué adoptar una pareja ya unida de conejos o cobayas suele ser más sencillo que juntar a dos desconocidos más tarde?",
+      "options": [
+        "Las parejas unidas no comen",
+        "Ya se quieren y evitan la soledad desde el primer día",
+        "Comparten un cuenco minúsculo"
+      ],
       "correctIndex": 1,
       "educationalTip": "¡Las protectoras suelen tener parejas ya vinculadas que buscan adoptarse juntas!"
     },
@@ -724,15 +1084,23 @@
       "category": "SMALL_MAMMALS",
       "language": "ES",
       "statement": "¿Qué función tiene marcar con glándulas odoríferas (como frotar la barbilla) para los pequeños mamíferos?",
-      "options": ["Limpia el pelaje", "Las marcas de olor familiar hacen que el entorno resulte predecible, seguro y reconfortante", "Afila las uñas"],
-      "correctIndex": 1,
+      "options": [
+        "Limpia el pelaje",
+        "Afila las uñas",
+        "Hace que el territorio sea predecible y seguro"
+      ],
+      "correctIndex": 2,
       "educationalTip": "Cuando limpies el recinto, deja un juguete o un trocito de lecho limpio con su olor para que reconozca su hogar."
     },
     {
       "category": "SMALL_MAMMALS",
       "language": "ES",
       "statement": "¿Qué plantas habituales de jardín y de interior son tóxicas para conejos y cobayas?",
-      "options": ["Diente de león y llantén", "Lirios, hiedra, dedalera y plantas de interior como potos o filodendro", "Hierba de fleo"],
+      "options": [
+        "Hierba de fleo",
+        "Lirios, hiedra, dedalera, potos y filodendro",
+        "Diente de león y llantén"
+      ],
       "correctIndex": 1,
       "educationalTip": "Mantén todas las plantas ornamentales fuera de su alcance durante el tiempo de paseo libre."
     },
@@ -740,7 +1108,11 @@
       "category": "SMALL_MAMMALS",
       "language": "ES",
       "statement": "¿Por qué las chinchillas tienen entre 50 y 80 pelos por cada folículo piloso (frente a 1 en los humanos)?",
-      "options": ["Para soportar el frío extremo de los Andes, y esta densidad también impide que vivan pulgas en su pelaje", "Para flotar en el agua", "Para cambiar de color cada día"],
+      "options": [
+        "Aísla del frío extremo e impide que vivan pulgas",
+        "Para flotar en el agua",
+        "Para cambiar de color cada día"
+      ],
       "correctIndex": 0,
       "educationalTip": "Por esa densidad de pelo, las chinchillas sufren golpes de calor fácilmente y necesitan ambientes frescos y secos."
     },
@@ -748,56 +1120,84 @@
       "category": "SMALL_MAMMALS",
       "language": "ES",
       "statement": "¿Cuál es el mejor premio para generar confianza durante el adiestramiento en positivo de un conejo, una rata o una cobaya?",
-      "options": ["Regañarles", "Trocitos minúsculos de hierbas aromáticas favoritas, avena o pienso acompañados de una voz suave", "Aplaudir fuerte"],
-      "correctIndex": 1,
-      "educationalTip": "¡Conejos, ratas y cobayas pueden aprender a tocar un puntero, girar y acudir cuando los llamas con refuerzo positivo!"
+      "options": [
+        "Trocitos de hierbas o avena con voz suave",
+        "Aplaudir fuerte",
+        "Regañarlos"
+      ],
+      "correctIndex": 0,
+      "educationalTip": "¡Conejos, ratas y cobayas pueden aprender a tocar un puntero, girar y venir cuando los llamas con refuerzo positivo!"
     },
     {
       "category": "SMALL_MAMMALS",
       "language": "ES",
       "statement": "¿Por qué los conejos y cobayas deben tener siempre acceso ilimitado a agua fresca y limpia?",
-      "options": ["La deshidratación ralentiza rápidamente el tránsito intestinal y puede provocar estasis digestiva o cálculos urinarios", "Solo beben una vez al mes", "El agua disuelve los dientes"],
-      "correctIndex": 0,
+      "options": [
+        "Solo beben una vez al mes",
+        "La deshidratación causa estasis digestiva y cálculos",
+        "El agua disuelve los dientes"
+      ],
+      "correctIndex": 1,
       "educationalTip": "Revisa los cuencos y las boquillas de los bebederos dos veces al día para asegurarte de que sale agua."
     },
     {
       "category": "SMALL_MAMMALS",
       "language": "ES",
       "statement": "¿Qué es el 'barbering' en cobayas, ratones o conejos?",
-      "options": ["Ir a la peluquería", "Morder en exceso el pelo propio o de un compañero por estrés, aburrimiento, falta de espacio o falta de fibra de heno", "Muda de invierno"],
-      "correctIndex": 1,
+      "options": [
+        "Morder el pelo por estrés, aburrimiento o poca fibra",
+        "Muda de invierno",
+        "Ir a la peluquería"
+      ],
+      "correctIndex": 0,
       "educationalTip": "Aumentar el heno, el espacio y los refugios ayuda a resolver esta conducta relacionada con el estrés."
     },
     {
       "category": "SMALL_MAMMALS",
       "language": "ES",
       "statement": "¿Cómo comunica un conejo que está enfadado o incómodo si metes la mano de golpe dentro de su espacio?",
-      "options": ["Ronroneando fuerte", "Haciendo un gruñido suave, lanzándose hacia delante o golpeando con las patas delanteras para pedir espacio", "Moviendo las orejas como una cola"],
-      "correctIndex": 1,
+      "options": [
+        "Roncando fuerte",
+        "Moviendo las orejas como una cola",
+        "Gruñendo suave o empujando con patas delanteras"
+      ],
+      "correctIndex": 2,
       "educationalTip": "Respetar el 'no' de un conejo deteniéndose y dejando que se acerque él evita mordiscos defensivos."
     },
     {
       "category": "SMALL_MAMMALS",
       "language": "ES",
       "statement": "¿Por qué el forro polar (fleece) sobre capa absorbente es tan popular entre los cuidadores de cobayas?",
-      "options": ["Porque las cobayas se lo comen", "Drena la humedad hacia abajo manteniendo la superficie seca, protege las patas delicadas y es reutilizable", "No hace falta lavarlo nunca"],
-      "correctIndex": 1,
+      "options": [
+        "No hay que lavarlo nunca",
+        "Porque las cobayas se lo comen",
+        "Drena la humedad, protege las patas y es reutilizable"
+      ],
+      "correctIndex": 2,
       "educationalTip": "Barre las deposiciones cada día y lava las mantas polares con detergente sin perfume."
     },
     {
       "category": "SMALL_MAMMALS",
       "language": "ES",
       "statement": "¿Cuál es la parte más gratificante de compartir el hogar con un pequeño mamífero adoptado?",
-      "options": ["Que no hay que limpiar nunca", "Ver cómo un animal presa tímido florece en un compañero curioso y cariñoso que salta de alegría", "Que vive en cajas minúsculas"],
-      "correctIndex": 1,
+      "options": [
+        "Ver un animal tímido florecer y saltar de alegría",
+        "Que no hay que limpiar nunca",
+        "Que vive en cajas minúsculas"
+      ],
+      "correctIndex": 0,
       "educationalTip": "¡Cada pequeña vida cuenta: los cuidados responsables convierten a los pequeños mamíferos en miembros inolvidables de la familia!"
     },
     {
       "category": "SMALL_MAMMALS",
       "language": "ES",
       "statement": "¿Por qué conviene revisar siempre la planta de las patas de tu pequeño mamífero durante el control semanal de salud?",
-      "options": ["Para contarle los dedos", "Para detectar a tiempo enrojecimiento o pérdida de pelo en los talones antes de que se desarrolle una pododermatitis dolorosa", "Para tomarle el pulso"],
-      "correctIndex": 1,
+      "options": [
+        "Para tomarle el pulso",
+        "Para contarle los dedos",
+        "Detectar rojez antes de que salga pododermatitis"
+      ],
+      "correctIndex": 2,
       "educationalTip": "Un suelo blando, la higiene diaria y un peso saludable mantienen sus patas sin dolor."
     }
   ]

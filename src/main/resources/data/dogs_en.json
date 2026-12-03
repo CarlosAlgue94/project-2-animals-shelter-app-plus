@@ -4,7 +4,11 @@
       "category": "DOGS",
       "language": "EN",
       "statement": "What is the only part of the body where dogs have functional sweat glands to regulate their temperature?",
-      "options": ["On their tongue and snout", "On the pads of their paws", "Behind their ears"],
+      "options": [
+        "On their tongue and snout",
+        "On the pads of their paws",
+        "Behind their ears"
+      ],
       "correctIndex": 1,
       "educationalTip": "Dogs primarily cool down by panting, with minor sweating only through their paw pads."
     },
@@ -12,31 +16,47 @@
       "category": "DOGS",
       "language": "EN",
       "statement": "What range of colors can dogs primarily perceive due to their dichromatic vision?",
-      "options": ["Shades of blue and yellow", "Shades of red and green", "Only grayscale"],
-      "correctIndex": 0,
+      "options": [
+        "Shades of red and green",
+        "Shades of blue and yellow",
+        "Only grayscale"
+      ],
+      "correctIndex": 1,
       "educationalTip": "Choose blue or yellow toys instead of red ones so your dog can easily spot them on green grass."
     },
     {
       "category": "DOGS",
       "language": "EN",
       "statement": "Which compound found in chocolate is highly toxic to dogs?",
-      "options": ["Lactose", "Fructose", "Theobromine"],
-      "correctIndex": 2,
+      "options": [
+        "Lactose",
+        "Theobromine",
+        "Fructose"
+      ],
+      "correctIndex": 1,
       "educationalTip": "Never share chocolate or cocoa products with dogs; dark chocolate contains the highest levels of theobromine."
     },
     {
       "category": "DOGS",
       "language": "EN",
       "statement": "How many permanent teeth does a healthy adult dog have in total?",
-      "options": ["32 teeth", "42 teeth", "48 teeth"],
-      "correctIndex": 1,
+      "options": [
+        "42 teeth",
+        "32 teeth",
+        "48 teeth"
+      ],
+      "correctIndex": 0,
       "educationalTip": "Regular tooth brushing and dental chews help prevent tartar buildup across all 42 adult teeth."
     },
     {
       "category": "DOGS",
       "language": "EN",
       "statement": "Which dog breed is known for not barking conventionally and instead making a sound similar to yodeling?",
-      "options": ["Basenji", "Shiba Inu", "Whippet"],
+      "options": [
+        "Basenji",
+        "Shiba Inu",
+        "Whippet"
+      ],
       "correctIndex": 0,
       "educationalTip": "Every breed communicates differently; learning your dog's vocalizations strengthens your bond."
     },
@@ -44,15 +64,23 @@
       "category": "DOGS",
       "language": "EN",
       "statement": "What is the normal resting body temperature of an adult dog?",
-      "options": ["Between 36.0 °C and 37.2 °C", "Between 38.0 °C and 39.2 °C", "Between 40.0 °C and 41.0 °C"],
-      "correctIndex": 1,
+      "options": [
+        "Between 36.0 °C and 37.2 °C",
+        "Between 40.0 °C and 41.0 °C",
+        "Between 38.0 °C and 39.2 °C"
+      ],
+      "correctIndex": 2,
       "educationalTip": "A dog's normal temperature is higher than a human's; readings above 39.5 °C require veterinary attention."
     },
     {
       "category": "DOGS",
       "language": "EN",
       "statement": "What is the function of the vomeronasal organ (or Jacobson's organ) located in the roof of a dog's mouth?",
-      "options": ["Regulating saliva production during digestion", "Detecting pheromones and chemical signals", "Balancing internal ear pressure"],
+      "options": [
+        "Regulating saliva production during digestion",
+        "Detecting pheromones and chemical signals",
+        "Balancing internal ear pressure"
+      ],
       "correctIndex": 1,
       "educationalTip": "Allowing your dog time to sniff during walks provides essential mental stimulation."
     },
@@ -60,23 +88,35 @@
       "category": "DOGS",
       "language": "EN",
       "statement": "What physical trait distinguishes the Chow Chow and the Shar Pei from the vast majority of other dog breeds?",
-      "options": ["They lack retractable claws on their hind legs", "They have a blue-black tongue", "They possess a double row of incisor teeth"],
-      "correctIndex": 1,
+      "options": [
+        "They have a blue-black tongue",
+        "They lack retractable claws on their hind legs",
+        "They possess a double row of incisor teeth"
+      ],
+      "correctIndex": 0,
       "educationalTip": "Extra pigment in the tongue is natural in these breeds, though any new dark spots should be checked by a vet."
     },
     {
       "category": "DOGS",
       "language": "EN",
       "statement": "What was the name of the Soviet stray dog that became the first living creature to orbit the Earth in 1957?",
-      "options": ["Belka", "Strelka", "Laika"],
-      "correctIndex": 2,
+      "options": [
+        "Belka",
+        "Laika",
+        "Strelka"
+      ],
+      "correctIndex": 1,
       "educationalTip": "Laika was rescued from the streets of Moscow; adopting shelter dogs gives stray animals a loving home."
     },
     {
       "category": "DOGS",
       "language": "EN",
       "statement": "Which eye structure allows dogs to see much better than humans in low-light conditions?",
-      "options": ["The tapetum lucidum", "The fovea centralis", "The ciliary body"],
+      "options": [
+        "The tapetum lucidum",
+        "The fovea centralis",
+        "The ciliary body"
+      ],
       "correctIndex": 0,
       "educationalTip": "Even with good night vision, always use reflective gear or LED collars during evening walks."
     },
@@ -84,7 +124,11 @@
       "category": "DOGS",
       "language": "EN",
       "statement": "Approximately how long is a female dog's gestation period?",
-      "options": ["About 45 days", "About 63 days", "About 90 days"],
+      "options": [
+        "About 45 days",
+        "About 63 days",
+        "About 90 days"
+      ],
       "correctIndex": 1,
       "educationalTip": "Spaying and neutering help prevent unwanted litters and reduce shelter overpopulation."
     },
@@ -92,15 +136,23 @@
       "category": "DOGS",
       "language": "EN",
       "statement": "What does a dog's yawn generally indicate when it is not sleepy and hasn't just woken up?",
-      "options": ["A calming signal in response to stress or discomfort", "A direct invitation to play or run", "A lack of oxygen due to overheating"],
-      "correctIndex": 0,
+      "options": [
+        "A direct invitation to play or run",
+        "A calming signal in response to stress or discomfort",
+        "A lack of oxygen due to overheating"
+      ],
+      "correctIndex": 1,
       "educationalTip": "Recognizing subtle calming signals like yawning or lip-licking helps you keep your dog comfortable."
     },
     {
       "category": "DOGS",
       "language": "EN",
       "statement": "Which breed is recognized as the fastest in the world, capable of reaching speeds of around 72 km/h (45 mph)?",
-      "options": ["Greyhound", "Weimaraner", "Doberman Pinscher"],
+      "options": [
+        "Greyhound",
+        "Weimaraner",
+        "Doberman Pinscher"
+      ],
       "correctIndex": 0,
       "educationalTip": "Despite their sprinting speed, retired greyhounds are famously gentle 'couch potatoes' indoors."
     },
@@ -108,79 +160,119 @@
       "category": "DOGS",
       "language": "EN",
       "statement": "What unique physical feature on every dog is equivalent to a human fingerprint?",
-      "options": ["The pattern of spots on the roof of their mouth", "The pattern of ridges and creases on their nose", "The exact shape of the folds in their ears"],
-      "correctIndex": 1,
-      "educationalTip": "While nose prints are unique, microchipping remains the most reliable way to reunite lost pets with their families."
+      "options": [
+        "The pattern of ridges and creases on their nose",
+        "The pattern of spots on the roof of their mouth",
+        "The exact shape of their ear folds"
+      ],
+      "correctIndex": 0,
+      "educationalTip": "While a nose print is unique, microchipping remains the most reliable way to recover a lost dog."
     },
     {
       "category": "DOGS",
       "language": "EN",
-      "statement": "Which giant breed originating in Switzerland is historically famous for rescuing people lost in the snow of the Alps?",
-      "options": ["Newfoundland", "Saint Bernard", "Great Dane"],
-      "correctIndex": 1,
-      "educationalTip": "Giant breeds require joint care, tailored nutrition, and plenty of space to thrive."
+      "statement": "Which giant breed originating in Switzerland is historically famous for rescuing lost travelers in the snowy Alps?",
+      "options": [
+        "Newfoundland",
+        "Great Dane",
+        "Saint Bernard"
+      ],
+      "correctIndex": 2,
+      "educationalTip": "Giant breeds require attentive joint care, tailored nutrition, and plenty of living space."
     },
     {
       "category": "DOGS",
       "language": "EN",
       "statement": "Why are puppies born with their eyes and ear canals completely closed?",
-      "options": ["To prevent infections from amniotic fluid during birth", "Because their nervous system is still immature and finishes developing after birth", "Because their skull does not yet have room to house the eyeballs"],
-      "correctIndex": 1,
-      "educationalTip": "Puppies should stay with their mother and littermates for at least 8 weeks for healthy neurological and social development."
+      "options": [
+        "To prevent amniotic fluid infections",
+        "Because their skulls do not yet have room for eyeballs",
+        "Because their nervous system is still immature and finishes developing after birth"
+      ],
+      "correctIndex": 2,
+      "educationalTip": "Puppies should stay with their mother and littermates for at least 8 weeks for healthy social development."
     },
     {
       "category": "DOGS",
       "language": "EN",
-      "statement": "Which Mexican dog breed is almost completely hairless due to a dominant genetic mutation?",
-      "options": ["Chihuahua", "Xoloitzcuintli", "Rhodesian Ridgeback"],
-      "correctIndex": 1,
-      "educationalTip": "Hairless breeds need pet-safe sunscreen in summer and warm coats in winter to protect their skin."
+      "statement": "Which ancient Mexican breed is nearly hairless due to a dominant genetic trait?",
+      "options": [
+        "Xoloitzcuintli",
+        "Chihuahua",
+        "Rhodesian Ridgeback"
+      ],
+      "correctIndex": 0,
+      "educationalTip": "Hairless dogs need pet-safe sunscreen in summer and warm sweaters in cold weather."
     },
     {
       "category": "DOGS",
       "language": "EN",
-      "statement": "What function do the vibrissae (whiskers) located on a dog's muzzle and above its eyes serve?",
-      "options": ["Protecting the skin from sunburn", "Acting as tactile sensors that detect air currents and nearby objects", "Filtering out dust before it enters the nostrils"],
+      "statement": "What is the primary purpose of a dog's vibrissae (whiskers) located on the muzzle and above the eyes?",
+      "options": [
+        "Protecting the skin from sunburn",
+        "Acting as tactile sensors that detect air currents and nearby objects",
+        "Filtering dust before it enters the nostrils"
+      ],
       "correctIndex": 1,
       "educationalTip": "Never trim or pluck a dog's whiskers, as they rely on them for spatial awareness."
     },
     {
       "category": "DOGS",
       "language": "EN",
-      "statement": "From which wild species are all modern domestic dogs directly descended?",
-      "options": ["The Eurasian golden jackal", "An extinct population of gray wolf", "The common red fox"],
-      "correctIndex": 1,
-      "educationalTip": "Thousands of years of domestication shaped dogs to thrive on human companionship and positive reinforcement."
+      "statement": "From which wild species do all modern domestic dogs directly descend?",
+      "options": [
+        "The Eurasian golden jackal",
+        "The common red fox",
+        "An extinct population of gray wolves"
+      ],
+      "correctIndex": 2,
+      "educationalTip": "Thousands of years of domestication have shaped dogs to thrive on human companionship and positive guidance."
     },
     {
       "category": "DOGS",
       "language": "EN",
-      "statement": "Why do dogs often walk in circles before lying down to sleep?",
-      "options": ["To stimulate blood circulation in their paws", "It is an inherited instinct to flatten grass and check for potential dangers", "To align their body with the Earth's magnetic field"],
-      "correctIndex": 1,
+      "statement": "Why do dogs often turn around in circles before lying down to sleep?",
+      "options": [
+        "It is an inherited instinct to flatten tall grass and check for hidden dangers",
+        "To stimulate blood flow in their paws",
+        "To align their spine with Earth's magnetic field"
+      ],
+      "correctIndex": 0,
       "educationalTip": "Providing a soft, quiet bed in a draft-free corner satisfies your dog's natural nesting instinct."
     },
     {
       "category": "DOGS",
       "language": "EN",
-      "statement": "Which common fruit should NEVER be given to dogs because it can cause acute kidney failure?",
-      "options": ["Blueberries", "Grapes and raisins", "Seedless watermelon"],
+      "statement": "Which common fruit should NEVER be given to dogs because it can trigger acute kidney failure?",
+      "options": [
+        "Blueberries",
+        "Seedless watermelon",
+        "Grapes and raisins"
+      ],
+      "correctIndex": 2,
+      "educationalTip": "Keep grapes, raisins, and baked goods containing them strictly out of reach, as even small amounts are toxic."
+    },
+    {
+      "category": "DOGS",
+      "language": "EN",
+      "statement": "Which artificial sweetener found in sugar-free gum and some peanut butters is extremely dangerous to dogs?",
+      "options": [
+        "Stevia",
+        "Xylitol (birch sugar)",
+        "Sucralose"
+      ],
       "correctIndex": 1,
-      "educationalTip": "Keep grapes, raisins, and foods containing them well out of reach, as even small amounts can be toxic."
+      "educationalTip": "Always check peanut butter ingredient labels for xylitol before offering it as a treat."
     },
     {
       "category": "DOGS",
       "language": "EN",
-      "statement": "What artificial sweetener found in sugar-free gum and peanut butter is extremely dangerous to dogs?",
-      "options": ["Xylitol (birch sugar)", "Stevia", "Sucralose"],
-      "correctIndex": 0,
-      "educationalTip": "Always check ingredient labels on peanut butter before using it as a dog treat to ensure it is xylitol-free."
-    },
-    {
-      "category": "DOGS",
-      "language": "EN",
-      "statement": "What is the primary purpose of microchipping a dog?",
-      "options": ["Tracking the dog's real-time GPS location", "Providing permanent identification linked to the owner's contact details", "Monitoring the dog's heart rate and body temperature"],
+      "statement": "What is the primary purpose of implanting a microchip in a dog?",
+      "options": [
+        "Tracking their real-time GPS location",
+        "Providing permanent identification linked to the guardian's contact details",
+        "Monitoring heart rate and body temperature"
+      ],
       "correctIndex": 1,
       "educationalTip": "Remember to update your phone number and address in the microchip registry whenever you move."
     },
@@ -188,127 +280,191 @@
       "category": "DOGS",
       "language": "EN",
       "statement": "How many eyelids does a dog have on each eye?",
-      "options": ["Two", "Three", "Four"],
-      "correctIndex": 1,
-      "educationalTip": "Dogs have an upper lid, a lower lid, and a third eyelid (nictitating membrane) that protects and lubricates the eye."
+      "options": [
+        "Two",
+        "Four",
+        "Three"
+      ],
+      "correctIndex": 2,
+      "educationalTip": "Dogs have an upper lid, lower lid, and a third eyelid (nictitating membrane) that protects and lubricates the eye."
     },
     {
       "category": "DOGS",
       "language": "EN",
-      "statement": "Which sense is the most highly developed in dogs, estimated to be 10,000 to 100,000 times more acute than in humans?",
-      "options": ["Hearing", "Smell", "Sight"],
-      "correctIndex": 1,
-      "educationalTip": "Sniffing games and puzzle feeders tap into a dog's strongest sense and help reduce boredom."
+      "statement": "Which sense is the most developed in dogs, estimated to be 10,000 to 100,000 times more acute than in humans?",
+      "options": [
+        "Hearing",
+        "Sight",
+        "Smell"
+      ],
+      "correctIndex": 2,
+      "educationalTip": "Nose-work games and snuffle mats engage your dog's strongest sense and help prevent boredom."
     },
     {
       "category": "DOGS",
       "language": "EN",
-      "statement": "What is the '3-3-3 rule' commonly referenced when adopting a shelter dog?",
-      "options": ["3 meals, 3 walks, and 3 naps per day", "3 days to decompress, 3 weeks to learn the routine, and 3 months to feel at home", "3 vaccines, 3 vet visits, and 3 training classes"],
+      "statement": "What is the '3-3-3 rule' commonly shared when adopting a shelter dog?",
+      "options": [
+        "3 meals, 3 walks, and 3 naps a day",
+        "3 days to decompress, 3 weeks to learn the routine, and 3 months to feel at home",
+        "3 vaccines, 3 vet visits, and 3 training classes"
+      ],
       "correctIndex": 1,
-      "educationalTip": "Patience during the first three months helps newly adopted dogs build lasting trust and confidence."
+      "educationalTip": "Patience during the first three months helps newly adopted dogs build trust and confidence."
     },
     {
       "category": "DOGS",
       "language": "EN",
-      "statement": "Which small dog breed is officially recognized as the smallest breed in the world by weight and height?",
-      "options": ["Pomeranian", "Chihuahua", "Yorkshire Terrier"],
+      "statement": "Which toy breed is officially recognized as the smallest dog breed in the world by weight and height?",
+      "options": [
+        "Pomeranian",
+        "Chihuahua",
+        "Yorkshire Terrier"
+      ],
       "correctIndex": 1,
-      "educationalTip": "Toy breeds have delicate bones and trachea; use a padded harness rather than a neck collar when walking them."
+      "educationalTip": "Tiny breeds have delicate bones and tracheas; use a soft padded harness instead of a neck collar."
     },
     {
       "category": "DOGS",
       "language": "EN",
       "statement": "What is 'whale eye' in canine body language?",
-      "options": ["When a dog opens its eyes wide in excitement for food", "When the whites of a dog's eyes are visible because it is stressed or anxious", "A harmless age-related cloudiness of the lens"],
+      "options": [
+        "When a dog opens its eyes wide in excitement for food",
+        "When the whites of a dog's eyes show because it feels stressed, uncomfortable, or anxious",
+        "A harmless age-related cloudiness of the lens"
+      ],
       "correctIndex": 1,
-      "educationalTip": "When a dog shows whale eye, give it space immediately to avoid escalating discomfort."
+      "educationalTip": "When a dog shows whale eye, give them space immediately to prevent their discomfort from escalating."
     },
     {
       "category": "DOGS",
       "language": "EN",
-      "statement": "Which water-loving dog breed originally bred in Canada has webbed feet and a water-resistant double coat?",
-      "options": ["Labrador Retriever", "Boxer", "Dalmatian"],
-      "correctIndex": 0,
-      "educationalTip": "Dry your dog's ears thoroughly after swimming to prevent moisture-related ear infections."
+      "statement": "Which water-loving retriever breed originating in Canada has webbed feet and a water-resistant double coat?",
+      "options": [
+        "Boxer",
+        "Labrador Retriever",
+        "Dalmatian"
+      ],
+      "correctIndex": 1,
+      "educationalTip": "Dry your dog's ears thoroughly after swimming to help prevent moisture-related ear infections."
     },
     {
       "category": "DOGS",
       "language": "EN",
-      "statement": "What serious, life-threatening condition can occur if a dog is left inside a parked car even on a mild 22 °C (72 °F) day?",
-      "options": ["Hypothermia", "Heatstroke", "Arthritis"],
-      "correctIndex": 1,
-      "educationalTip": "Car interiors heat up rapidly even with cracked windows; never leave a dog unattended in a vehicle."
+      "statement": "What life-threatening condition can affect a dog left inside a parked car even on a mild 22 °C (72 °F) day?",
+      "options": [
+        "Hypothermia",
+        "Arthritis",
+        "Heatstroke"
+      ],
+      "correctIndex": 2,
+      "educationalTip": "A car interior heats up dangerously within minutes even with windows cracked; never leave a dog alone in a parked car."
     },
     {
       "category": "DOGS",
       "language": "EN",
       "statement": "How many deciduous (baby) teeth do puppies have before their adult teeth grow in?",
-      "options": ["20 teeth", "28 teeth", "36 teeth"],
-      "correctIndex": 1,
-      "educationalTip": "Provide safe rubber chew toys during teething (3 to 6 months) to soothe sore gums."
+      "options": [
+        "20 teeth",
+        "36 teeth",
+        "28 teeth"
+      ],
+      "correctIndex": 2,
+      "educationalTip": "Provide safe rubber chew toys during teething (between 3 and 6 months) to soothe sore gums."
     },
     {
       "category": "DOGS",
       "language": "EN",
       "statement": "What is the safest way to greet an unfamiliar dog?",
-      "options": ["Reach straight over its head to pat it", "Ask the owner first, stand sideways, and let the dog approach to sniff", "Stare directly into its eyes while kneeling close"],
-      "correctIndex": 1,
-      "educationalTip": "Respecting a dog's personal space prevents fear-based reactions and builds positive interactions."
+      "options": [
+        "Reach your hand straight down over the top of their head",
+        "Stare directly into their eyes while leaning closely over them",
+        "Ask the guardian's permission, turn slightly sideways, and let the dog approach to sniff"
+      ],
+      "correctIndex": 2,
+      "educationalTip": "Respecting a dog's personal space prevents fear-based reactions and encourages positive interactions."
     },
     {
       "category": "DOGS",
       "language": "EN",
-      "statement": "Which parasitic disease transmitted by mosquitoes affects a dog's heart and pulmonary arteries?",
-      "options": ["Lyme disease", "Heartworm disease (dirofilariasis)", "Parvovirus"],
+      "statement": "Which parasitic disease transmitted by mosquito bites affects a dog's heart and pulmonary arteries?",
+      "options": [
+        "Lyme disease",
+        "Heartworm disease",
+        "Parvovirus"
+      ],
       "correctIndex": 1,
-      "educationalTip": "Year-round monthly preventatives prescribed by your vet protect dogs from heartworm."
+      "educationalTip": "Year-round monthly preventatives prescribed by a veterinarian protect dogs from heartworm infection."
     },
     {
       "category": "DOGS",
       "language": "EN",
-      "statement": "What does a wagging tail always indicate in a dog?",
-      "options": ["Pure happiness and friendliness", "Emotional arousal, which can be excitement, anxiety, or alertness", "Submissive fear"],
-      "correctIndex": 1,
-      "educationalTip": "Always read the whole body—tail height, speed, ear position, and posture—rather than just a wagging tail."
+      "statement": "What does a wagging tail ALWAYS indicate in a dog?",
+      "options": [
+        "Pure happiness and friendliness",
+        "Submissive fear",
+        "Emotional arousal, which can mean excitement, anxiety, or alertness"
+      ],
+      "correctIndex": 2,
+      "educationalTip": "Always read the whole body—tail height and speed, ears, and posture—rather than relying on tail wagging alone."
     },
     {
       "category": "DOGS",
       "language": "EN",
       "statement": "Which vegetables from the Allium family can damage a dog's red blood cells and cause hemolytic anemia?",
-      "options": ["Carrots and green beans", "Onions, garlic, and chives", "Pumpkin and sweet potato"],
-      "correctIndex": 1,
-      "educationalTip": "Avoid feeding table scraps seasoned with onion or garlic powder to dogs."
+      "options": [
+        "Onions, garlic, and chives",
+        "Carrots and green beans",
+        "Pumpkin and sweet potato"
+      ],
+      "correctIndex": 0,
+      "educationalTip": "Avoid sharing seasoned human leftovers containing onion or garlic powder with dogs."
     },
     {
       "category": "DOGS",
       "language": "EN",
-      "statement": "What is the dewclaw on a dog's leg?",
-      "options": ["A vestigial thumb-like digit higher up on the inner leg", "A scent gland near the ankle", "An extra pad used for jumping"],
-      "correctIndex": 0,
-      "educationalTip": "Because dewclaws don't touch the ground to wear down naturally, trim them regularly so they don't curl or snag."
+      "statement": "What is a dog's 'dewclaw'?",
+      "options": [
+        "An extra pad for jumping",
+        "A scent gland near the ankle",
+        "A vestigial thumb-like digit located higher up on the inner side of the leg"
+      ],
+      "correctIndex": 2,
+      "educationalTip": "Because dewclaws do not touch the ground to wear down naturally, trim them regularly so they do not curl or snag."
     },
     {
       "category": "DOGS",
       "language": "EN",
-      "statement": "Which Scottish herding breed is widely considered one of the most intelligent dog breeds in the world?",
-      "options": ["Border Collie", "Basset Hound", "English Bulldog"],
-      "correctIndex": 0,
-      "educationalTip": "High-drive working breeds need both physical exercise and daily mental challenges like agility or obedience."
+      "statement": "Which Scottish herding breed is widely ranked as one of the most intelligent dog breeds in the world?",
+      "options": [
+        "English Bulldog",
+        "Basset Hound",
+        "Border Collie"
+      ],
+      "correctIndex": 2,
+      "educationalTip": "High-drive working breeds need both physical exercise and daily mental challenges to thrive."
     },
     {
       "category": "DOGS",
       "language": "EN",
       "statement": "Why is positive reinforcement training recommended over punishment-based methods?",
-      "options": ["It requires no treats or praise", "It builds trust, accelerates learning, and avoids fear or aggression", "It works only on young puppies"],
-      "correctIndex": 1,
-      "educationalTip": "Rewarding desired behaviors immediately with treats, praise, or play creates clear communication."
+      "options": [
+        "It builds trust, accelerates learning, and avoids causing fear or defensive aggression",
+        "It requires no treats or praise",
+        "It only works on puppies"
+      ],
+      "correctIndex": 0,
+      "educationalTip": "Rewarding desired behaviors immediately with treats, play, or praise creates clear communication."
     },
     {
       "category": "DOGS",
       "language": "EN",
-      "statement": "What is 'bloat' (gastric dilatation-volvulus), a veterinary emergency most common in deep-chested breeds?",
-      "options": ["A mild skin allergy to grass", "A life-threatening twisting of the gas-filled stomach", "An ear infection caused by mites"],
+      "statement": "What is gastric dilatation-volvulus (bloat), a veterinary emergency common in deep-chested breeds?",
+      "options": [
+        "A mild skin allergy to grass",
+        "A life-threatening twisting of a gas-filled stomach",
+        "An ear infection caused by mites"
+      ],
       "correctIndex": 1,
       "educationalTip": "Using slow-feeder bowls and avoiding vigorous exercise right after meals helps reduce bloat risk."
     },
@@ -316,569 +472,733 @@
       "category": "DOGS",
       "language": "EN",
       "statement": "At what age do puppies typically begin their core vaccination series?",
-      "options": ["At 1 week old", "Between 6 and 8 weeks old", "At 6 months old"],
-      "correctIndex": 1,
-      "educationalTip": "Follow your vet's booster schedule carefully before taking puppies to public dog parks."
+      "options": [
+        "At 1 week old",
+        "At 6 months old",
+        "Between 6 and 8 weeks old"
+      ],
+      "correctIndex": 2,
+      "educationalTip": "Follow your veterinarian's vaccination schedule before bringing a puppy to busy dog parks."
     },
     {
       "category": "DOGS",
       "language": "EN",
-      "statement": "What is the 'play bow' posture in dogs?",
-      "options": ["Crouching with front legs down and rear end raised to invite friendly play", "Rolling onto the back with ears pinned flat", "Standing stiffly with hackles raised"],
+      "statement": "What is a 'play bow' in dog communication?",
+      "options": [
+        "Lowering the front elbows to the ground while keeping the hindquarters raised to invite play",
+        "Rolling onto the back with ears pinned flat",
+        "Standing stiffly with raised hackles"
+      ],
       "correctIndex": 0,
-      "educationalTip": "A play bow signals that any chasing or wrestling that follows is just friendly fun."
+      "educationalTip": "A play bow signals that any chasing or wrestling that follows is purely friendly fun."
     },
     {
       "category": "DOGS",
       "language": "EN",
-      "statement": "Which nutrient must always be freely accessible to a dog 24 hours a day?",
-      "options": ["Cow's milk", "Fresh, clean water", "Bone broth"],
-      "correctIndex": 1,
-      "educationalTip": "Wash your dog's water bowl daily with soap and water to prevent biofilm and bacteria buildup."
+      "statement": "Which essential nutrient must be freely available to a dog 24 hours a day?",
+      "options": [
+        "Cow's milk",
+        "Bone broth",
+        "Fresh, clean water"
+      ],
+      "correctIndex": 2,
+      "educationalTip": "Wash your dog's water bowl daily with soap and water to prevent bacterial buildup."
     },
     {
       "category": "DOGS",
       "language": "EN",
       "statement": "Why do brachycephalic (flat-faced) breeds like Pugs and French Bulldogs require extra care in warm weather?",
-      "options": ["Their thick fur absorbs double the sunlight", "Their shortened airways make panting less efficient for cooling down", "They do not have paw pads"],
-      "correctIndex": 1,
-      "educationalTip": "Walk flat-faced dogs early in the morning or late at night during summer and always use a harness."
+      "options": [
+        "Their shortened airways make panting less efficient for cooling down",
+        "Their fur absorbs twice as much solar radiation",
+        "They lack sweat glands on their paw pads"
+      ],
+      "correctIndex": 0,
+      "educationalTip": "Walk flat-faced dogs during cool morning or evening hours in summer and always use a chest harness."
     },
     {
       "category": "DOGS",
       "language": "EN",
-      "statement": "What is the name of the white crescent-shaped patch of hair on the chest of many mixed-breed and black dogs?",
-      "options": ["The blaze", "The medallion (or Irish spot)", "The saddle"],
-      "correctIndex": 1,
+      "statement": "What is the traditional name for the white crescent or patch on the chest of many black and mixed-breed dogs?",
+      "options": [
+        "Medallion (or Irish spot)",
+        "Blaze",
+        "Saddle"
+      ],
+      "correctIndex": 0,
       "educationalTip": "Mixed-breed dogs combine unique traits and often benefit from hybrid vigor and fewer inherited disorders."
     },
     {
       "category": "DOGS",
       "language": "EN",
-      "statement": "How does a dog's sense of hearing compare to a human's in terms of high-frequency sounds?",
-      "options": ["Dogs hear much higher frequencies (up to around 45,000–65,000 Hz)", "Dogs cannot hear high-pitched sounds", "Dogs and humans hear the exact same frequency range"],
+      "statement": "How does a dog's hearing compare to human hearing for high-frequency sounds?",
+      "options": [
+        "Dogs can hear much higher frequencies (up to around 45,000–65,000 Hz)",
+        "Dogs cannot hear high-pitched sounds",
+        "Dogs and humans hear the exact same frequency range"
+      ],
       "correctIndex": 0,
-      "educationalTip": "Because dogs have sensitive hearing, loud fireworks and thunderstorms can be overwhelming—create a quiet safe haven at home."
+      "educationalTip": "Because their hearing is so acute, fireworks and thunderstorms can overwhelm dogs—prepare a quiet indoor safe space."
     },
     {
       "category": "DOGS",
       "language": "EN",
       "statement": "What should you check on hot summer days before walking your dog on asphalt or concrete?",
-      "options": ["The UV index on your phone", "Place the back of your hand on the pavement for 7 seconds to ensure it won't burn paws", "Whether the wind is blowing north"],
-      "correctIndex": 1,
-      "educationalTip": "If the pavement is too hot for your hand, walk on shaded grass or wait until evening."
+      "options": [
+        "Press the back of your hand against the pavement for 7 seconds to ensure it will not burn paw pads",
+        "The UV index on your phone",
+        "The wind direction"
+      ],
+      "correctIndex": 0,
+      "educationalTip": "If the pavement feels too hot for your hand, stick to shaded grassy paths or wait until dusk."
     },
     {
       "category": "DOGS",
       "language": "EN",
-      "statement": "Which infectious viral disease causes severe vomiting and diarrhea in unvaccinated puppies and is preventable by vaccine?",
-      "options": ["Canine parvovirus", "Ringworm", "Hip dysplasia"],
-      "correctIndex": 0,
-      "educationalTip": "Parvovirus is hardy in the environment; timely puppy vaccinations are life-saving."
+      "statement": "Which contagious viral disease causes severe vomiting and diarrhea in unvaccinated puppies and is prevented by vaccination?",
+      "options": [
+        "Ringworm",
+        "Canine parvovirus",
+        "Hip dysplasia"
+      ],
+      "correctIndex": 1,
+      "educationalTip": "Parvovirus is very hardy in the environment; timely puppy vaccinations save lives."
     },
     {
       "category": "DOGS",
       "language": "EN",
       "statement": "What is 'resource guarding' in dogs?",
-      "options": ["Protecting the house from intruders", "Growling, stiffening, or snapping to keep others away from food, toys, or resting spots", "Burying bones in the garden"],
-      "correctIndex": 1,
-      "educationalTip": "Never punish a growl; instead, consult a certified force-free trainer and teach 'drop it' or 'trade' games."
+      "options": [
+        "Growling, stiffening, or snapping to keep others away from food, toys, or resting spots",
+        "Barking at the front door to alert of visitors",
+        "Burying bones in the backyard"
+      ],
+      "correctIndex": 0,
+      "educationalTip": "Never punish a growl; consult a force-free trainer and practice positive trade-up games."
     },
     {
       "category": "DOGS",
       "language": "EN",
-      "statement": "Which Arctic sled dog breed is famous for its endurance and was pivotal in the 1925 serum run to Nome, Alaska?",
-      "options": ["Siberian Husky", "Cocker Spaniel", "Bichon Frise"],
+      "statement": "Which Arctic sled dog breed is famous for its endurance and played a key role in the 1925 serum run to Nome, Alaska?",
+      "options": [
+        "Siberian Husky",
+        "Cocker Spaniel",
+        "Bichon Frise"
+      ],
       "correctIndex": 0,
-      "educationalTip": "Northern breeds have dense double coats that should never be shaved, as the coat insulates against both cold and heat."
+      "educationalTip": "Northern breeds have a thick double coat that should never be shaved, as it insulates against both cold and heat."
     },
     {
       "category": "DOGS",
       "language": "EN",
       "statement": "What does a dog's 'submissive grin' look like?",
-      "options": ["Baring teeth with a stiff body and fixed stare", "Pulling lips back to show front teeth while squinting, lowering ears, and wagging loosely", "Yawning repeatedly"],
-      "correctIndex": 1,
-      "educationalTip": "Context matters: a submissive grin is accompanied by wiggly, relaxed body language rather than tension."
+      "options": [
+        "Baring teeth with a stiff body and hard stare",
+        "Yawning repeatedly",
+        "Pulling the lips back to show front teeth while squinting, lowering the ears, and gently wagging the tail"
+      ],
+      "correctIndex": 2,
+      "educationalTip": "Context matters: a submissive grin is accompanied by a loose, wiggly body rather than tension."
     },
     {
       "category": "DOGS",
       "language": "EN",
-      "statement": "How often should healthy adult dogs generally visit a veterinarian for a wellness checkup?",
-      "options": ["Once every 5 years", "At least once a year (and twice a year for seniors)", "Only when they stop eating"],
-      "correctIndex": 1,
-      "educationalTip": "Annual checkups catch subtle weight, dental, or joint changes before they become painful."
+      "statement": "How often should healthy adult dogs visit a veterinarian for a routine wellness exam?",
+      "options": [
+        "Once every 5 years",
+        "Only when they stop eating",
+        "At least once a year (and twice a year for senior dogs)"
+      ],
+      "correctIndex": 2,
+      "educationalTip": "Annual wellness exams catch subtle changes in weight, teeth, or joints before they cause discomfort."
     },
     {
       "category": "DOGS",
       "language": "EN",
-      "statement": "What is the purpose of a dog's anal glands?",
-      "options": ["Producing digestive enzymes", "Releasing individual scent markers to communicate with other dogs", "Regulating body hydration"],
-      "correctIndex": 1,
-      "educationalTip": "Scooting or excessive licking at the rear end often indicates full or irritated anal glands that need vet care."
+      "statement": "What is the primary function of a dog's anal sacs (anal glands)?",
+      "options": [
+        "Producing digestive enzymes",
+        "Regulating body hydration",
+        "Releasing individual scent markers to communicate with other dogs"
+      ],
+      "correctIndex": 2,
+      "educationalTip": "Scooting on the floor or excessive licking of the area often indicates the glands need veterinary attention."
     },
     {
       "category": "DOGS",
       "language": "EN",
-      "statement": "Which German breed was originally developed by a tax collector to serve as a loyal personal protection dog?",
-      "options": ["Doberman Pinscher", "Poodle", "Beagle"],
+      "statement": "Which German breed was originally developed by a tax collector as a loyal personal protection companion?",
+      "options": [
+        "Doberman Pinscher",
+        "Poodle",
+        "Beagle"
+      ],
       "correctIndex": 0,
-      "educationalTip": "Early socialization with diverse people, sounds, and environments helps confident breeds become well-mannered companions."
+      "educationalTip": "Early, gentle socialization with diverse people, sounds, and environments builds well-balanced dogs."
     },
     {
       "category": "DOGS",
       "language": "EN",
-      "statement": "Why do dogs tilt their heads when listening to humans speak?",
-      "options": ["They have an ear infection", "To better pinpoint the source of a sound and see human facial expressions more clearly", "To stretch their neck muscles"],
-      "correctIndex": 1,
-      "educationalTip": "Dogs read human facial expressions and tone of voice closely to understand our emotions."
+      "statement": "Why do dogs tilt their heads to one side when listening to humans speak?",
+      "options": [
+        "To better pinpoint the sound source and see human facial expressions more clearly",
+        "Because they have an ear infection",
+        "To stretch their neck muscles"
+      ],
+      "correctIndex": 0,
+      "educationalTip": "Dogs closely observe our facial expressions and tone of voice to understand our emotions."
     },
     {
       "category": "DOGS",
       "language": "EN",
-      "statement": "Which external parasite can transmit Lyme disease and Ehrlichiosis to dogs?",
-      "options": ["Fleas", "Ticks", "Ear mites"],
+      "statement": "Which external parasite can transmit Lyme disease and ehrlichiosis to dogs?",
+      "options": [
+        "Fleas",
+        "Ticks",
+        "Ear mites"
+      ],
       "correctIndex": 1,
-      "educationalTip": "Check your dog's coat after walks in wooded or grassy areas and use vet-approved tick prevention."
+      "educationalTip": "Check your dog's coat after walks in wooded or grassy areas and use vet-recommended parasite prevention."
     },
     {
       "category": "DOGS",
       "language": "EN",
       "statement": "What is 'separation anxiety' in dogs?",
-      "options": ["Enjoying quiet time alone", "Distress behaviors like howling, pacing, or destructiveness triggered when left alone", "Refusing to walk in the rain"],
+      "options": [
+        "Enjoying quiet alone time",
+        "Distress behaviors such as howling, pacing, or destructive chewing when left alone",
+        "Refusing to go outside in the rain"
+      ],
       "correctIndex": 1,
-      "educationalTip": "Gradual alone-time desensitization and calming enrichment toys help dogs feel safe when home alone."
+      "educationalTip": "Gradual alone-time training and interactive puzzle toys help anxious dogs feel secure at home."
     },
     {
       "category": "DOGS",
       "language": "EN",
-      "statement": "Which dog breed is famous for being born completely white and developing its distinctive black or liver spots as it grows?",
-      "options": ["Dalmatian", "Australian Shepherd", "Jack Russell Terrier"],
+      "statement": "Which dog breed is famous for being born pure white and developing its black or liver spots as it grows?",
+      "options": [
+        "Dalmatian",
+        "Australian Shepherd",
+        "Jack Russell Terrier"
+      ],
       "correctIndex": 0,
-      "educationalTip": "Dalmatians have unique uric acid metabolism and benefit from low-purine diets and plenty of water."
+      "educationalTip": "Dalmatians have a unique uric acid metabolism and benefit from low-purine diets and plenty of water."
     },
     {
       "category": "DOGS",
       "language": "EN",
-      "statement": "What is the 'socialization window' in a puppy's early life?",
-      "options": ["Between 3 and 14 weeks of age", "Between 1 and 2 years of age", "After 5 years of age"],
+      "statement": "When is the primary 'socialization window' in a puppy's early development?",
+      "options": [
+        "Between 3 and 14 weeks of age",
+        "Between 1 and 2 years of age",
+        "Starting at 5 years old"
+      ],
       "correctIndex": 0,
-      "educationalTip": "Gentle, positive exposure to new sights, sounds, and friendly people during this window shapes lifelong confidence."
+      "educationalTip": "Calm, positive exposure to novel sights, sounds, and friendly people during this window shapes lifelong confidence."
     },
     {
       "category": "DOGS",
       "language": "EN",
       "statement": "Why should cooked chicken or pork bones NEVER be given to dogs?",
-      "options": ["They have no flavor", "Cooked bones become brittle and can splinter, causing choking or internal perforations", "They cause instant tooth decay"],
-      "correctIndex": 1,
-      "educationalTip": "Choose digestible dental chews or vet-approved rubber toys instead of cooked bones."
-    },
-    {
-      "category": "DOGS",
-      "language": "EN",
-      "statement": "What does it mean when a dog's hackles (the hair along its neck and back) stand up?",
-      "options": ["The dog is feeling cold", "An involuntary nervous system response (piloerection) to excitement, fear, or surprise", "The dog is shedding its winter coat"],
-      "correctIndex": 1,
-      "educationalTip": "Raised hackles are like human goosebumps—an automatic reaction to high arousal, not always aggression."
-    },
-    {
-      "category": "DOGS",
-      "language": "EN",
-      "statement": "Which Welsh herding breed is recognizable by its short legs, long body, and fox-like face?",
-      "options": ["Pembroke Welsh Corgi", "Shetland Sheepdog", "Cairn Terrier"],
+      "options": [
+        "Cooking makes them brittle so they easily splinter, risking choking or internal perforations",
+        "They have no flavor",
+        "They cause immediate tooth decay"
+      ],
       "correctIndex": 0,
-      "educationalTip": "Long-backed, short-legged dogs benefit from ramps onto couches or beds to protect their spine."
+      "educationalTip": "Choose digestible dental chews or sturdy rubber toys instead of cooked bones."
+    },
+    {
+      "category": "DOGS",
+      "language": "EN",
+      "statement": "What does it mean when the hair along a dog's neck and back stands up (piloerection / raised hackles)?",
+      "options": [
+        "An involuntary nervous system response to arousal, fear, or surprise",
+        "That the dog is cold",
+        "That the dog is shedding its winter coat"
+      ],
+      "correctIndex": 0,
+      "educationalTip": "Raised hackles are similar to goosebumps in humans—an automatic arousal reflex, not always aggression."
+    },
+    {
+      "category": "DOGS",
+      "language": "EN",
+      "statement": "Which Welsh herding breed is recognized for its short legs, elongated body, and fox-like face?",
+      "options": [
+        "Shetland Sheepdog",
+        "Pembroke Welsh Corgi",
+        "Cairn Terrier"
+      ],
+      "correctIndex": 1,
+      "educationalTip": "Long-backed, short-legged dogs benefit from pet ramps onto sofas or beds to protect their spine."
     },
     {
       "category": "DOGS",
       "language": "EN",
       "statement": "How can you tell if a dog is at a healthy body weight?",
-      "options": ["Its ribs are sticking out prominently from across the room", "You can easily feel its ribs without pressing hard, and it has a visible waist from above", "Its belly hangs low and swings when walking"],
-      "correctIndex": 1,
-      "educationalTip": "Keeping a dog lean can extend its healthy lifespan by up to two years and reduce joint strain."
-    },
-    {
-      "category": "DOGS",
-      "language": "EN",
-      "statement": "Which common garden bulb plants are toxic to dogs if dug up and eaten?",
-      "options": ["Daffodils and tulips", "Sunflowers and marigolds", "Dandelions"],
+      "options": [
+        "You can easily feel the ribs without pressing hard and see a visible waist from above",
+        "The ribs protrude sharply from a distance",
+        "The belly hangs low when walking"
+      ],
       "correctIndex": 0,
-      "educationalTip": "Supervise dogs in gardens where spring bulbs are planted, as the bulbs hold the highest toxin concentration."
+      "educationalTip": "Keeping a dog lean can extend its lifespan by up to two years and reduce stress on its joints."
     },
     {
       "category": "DOGS",
       "language": "EN",
-      "statement": "What is 'counter-conditioning' in dog behavior training?",
-      "options": ["Teaching a dog not to jump on kitchen counters", "Changing a dog's emotional response to a trigger from fear to positive anticipation using rewards", "Exercising a dog on a treadmill"],
+      "statement": "Which common spring garden bulbs are toxic to dogs if dug up and eaten?",
+      "options": [
+        "Dandelions",
+        "Sunflowers and marigolds",
+        "Daffodils and tulips"
+      ],
+      "correctIndex": 2,
+      "educationalTip": "Supervise dogs in gardens where flower bulbs are planted, as the bulbs hold the highest concentration of toxins."
+    },
+    {
+      "category": "DOGS",
+      "language": "EN",
+      "statement": "What is 'counterconditioning' in dog training?",
+      "options": [
+        "Teaching a dog not to jump on kitchen counters",
+        "Changing a dog's emotional response to a scary trigger into a positive association using high-value rewards",
+        "Exercising a dog on a treadmill"
+      ],
       "correctIndex": 1,
-      "educationalTip": "Pairing scary triggers like nail clippers or distant dogs with high-value treats builds positive associations."
+      "educationalTip": "Pairing scary experiences like nail trims with delicious treats builds positive feelings over time."
     },
     {
       "category": "DOGS",
       "language": "EN",
-      "statement": "Which giant breed from Canada has webbed feet and a lifesaving instinct in water?",
-      "options": ["Newfoundland", "Irish Wolfhound", "Mastiff"],
+      "statement": "Which giant breed originating in Canada has webbed paws and a strong instinct for water rescue?",
+      "options": [
+        "Newfoundland",
+        "Irish Wolfhound",
+        "Mastiff"
+      ],
       "correctIndex": 0,
       "educationalTip": "Regular brushing prevents mats in heavy double-coated breeds like the Newfoundland."
     },
     {
       "category": "DOGS",
       "language": "EN",
-      "statement": "Why do dogs kick the ground with their back legs after urinating or defecating?",
-      "options": ["To bury their waste like cats do", "To spread pheromones from glands in their paws and leave a visual scent mark", "To clean mud off their claws"],
+      "statement": "Why do dogs often kick or scratch the ground with their hind legs after urinating or defecating?",
+      "options": [
+        "To bury their waste like cats",
+        "To wipe mud off their claws",
+        "To spread pheromones from glands in their paws and leave a visual and scent mark"
+      ],
+      "correctIndex": 2,
+      "educationalTip": "Ground scratching after elimination is a completely normal scent-marking behavior."
+    },
+    {
+      "category": "DOGS",
+      "language": "EN",
+      "statement": "What is one of the major health benefits of spaying a female dog?",
+      "options": [
+        "It makes her grow twice as large",
+        "It changes her coat color",
+        "It dramatically reduces the risk of mammary tumors and prevents life-threatening uterine infections (pyometra)"
+      ],
+      "correctIndex": 2,
+      "educationalTip": "Discuss the ideal timing for spaying or neutering with your veterinarian based on your dog's breed and size."
+    },
+    {
+      "category": "DOGS",
+      "language": "EN",
+      "statement": "Which small scent-hound breed is famous for its merry temperament, tricolor coat, and powerful nose?",
+      "options": [
+        "Miniature Schnauzer",
+        "Beagle",
+        "Boston Terrier"
+      ],
       "correctIndex": 1,
-      "educationalTip": "Ground-scratching is normal scent-marking communication among dogs."
+      "educationalTip": "Scent hounds can follow an intriguing trail for miles—always keep them leashed in unfenced areas."
     },
     {
       "category": "DOGS",
       "language": "EN",
-      "statement": "What is the primary benefit of spaying a female dog before her first or second heat cycle?",
-      "options": ["It makes her grow twice as large", "It drastically reduces the risk of mammary tumors and eliminates uterine infections (pyometra)", "It changes her coat color"],
+      "statement": "What is 'kennel cough' (canine infectious tracheobronchitis)?",
+      "options": [
+        "An allergy to dog beds",
+        "A contagious respiratory infection causing a dry, honking cough",
+        "A symptom of heart failure"
+      ],
       "correctIndex": 1,
-      "educationalTip": "Consult your vet about the ideal timing for spaying or neutering based on your dog's breed and size."
-    },
-    {
-      "category": "DOGS",
-      "language": "EN",
-      "statement": "Which small scent hound breed is famous for its merry temperament, tri-color coat, and powerful nose?",
-      "options": ["Beagle", "Miniature Schnauzer", "Boston Terrier"],
-      "correctIndex": 0,
-      "educationalTip": "Scent hounds can follow an interesting trail for miles; always keep them on a leash in unfenced areas."
-    },
-    {
-      "category": "DOGS",
-      "language": "EN",
-      "statement": "What is 'kennel cough' (infectious tracheobronchitis)?",
-      "options": ["A contagious respiratory infection causing a dry, honking cough", "An allergy to dog beds", "A symptom of heart failure"],
-      "correctIndex": 0,
       "educationalTip": "The Bordetella vaccine helps protect dogs that visit dog parks, groomers, or boarding facilities."
     },
     {
       "category": "DOGS",
       "language": "EN",
-      "statement": "What does a dog's 'shake-off' (like shaking off water when completely dry) usually signify?",
-      "options": ["It is cold", "A stress-release behavior to reset after a tense or exciting encounter", "It has fleas"],
-      "correctIndex": 1,
-      "educationalTip": "A full-body shake-off after a vet exam or play session is a great sign your dog is releasing tension."
+      "statement": "What does a 'shake-off' (shaking the whole body as if wet when completely dry) usually signify in dogs?",
+      "options": [
+        "That the dog is cold",
+        "That the dog has fleas",
+        "A stress-release behavior used to reset after a tense or exciting moment"
+      ],
+      "correctIndex": 2,
+      "educationalTip": "A full-body shake-off after a vet exam or intense play session shows your dog is releasing tension."
     },
     {
       "category": "DOGS",
       "language": "EN",
-      "statement": "Which dog breed has a curly, hypoallergenic-friendly coat that continuously grows rather than shedding seasonally?",
-      "options": ["Poodle", "German Shepherd", "Golden Retriever"],
-      "correctIndex": 0,
-      "educationalTip": "Non-shedding coats require regular grooming and brushing every few days to prevent painful matting."
+      "statement": "Which breed has a curly coat that grows continuously rather than shedding seasonally?",
+      "options": [
+        "German Shepherd",
+        "Poodle",
+        "Golden Retriever"
+      ],
+      "correctIndex": 1,
+      "educationalTip": "Non-shedding coats require brushing every few days and regular grooming trims to prevent painful mats."
     },
     {
       "category": "DOGS",
       "language": "EN",
       "statement": "What is the safest way for a dog to travel inside a car?",
-      "options": ["Sitting on the driver's lap", "Secured in a crash-tested crate or with a crash-tested harness attached to the seatbelt", "Riding loose in the front passenger seat"],
+      "options": [
+        "Sitting on the driver's lap",
+        "Secured in a crash-tested crate or wearing a safety harness buckled into the back seat",
+        "Loose on the front passenger seat"
+      ],
       "correctIndex": 1,
-      "educationalTip": "Securing your dog in the back seat protects both your pet and human passengers during sudden stops."
+      "educationalTip": "Securing your dog in the back seat protects both your pet and passengers during sudden stops."
     },
     {
       "category": "DOGS",
       "language": "EN",
-      "statement": "Which sense is the LAST to develop in newborn puppies?",
-      "options": ["Touch", "Taste", "Sight and hearing"],
+      "statement": "Which senses are the LAST to develop in newborn puppies?",
+      "options": [
+        "Touch",
+        "Sight and hearing",
+        "Taste"
+      ],
+      "correctIndex": 1,
+      "educationalTip": "During their first two weeks of life, puppies navigate entirely by warmth, touch, and smell."
+    },
+    {
+      "category": "DOGS",
+      "language": "EN",
+      "statement": "What does it mean if a dog repeatedly presses its head firmly against a wall or hard surface?",
+      "options": [
+        "It is playing hide-and-seek",
+        "A serious neurological symptom requiring immediate emergency veterinary care",
+        "It wants a head massage"
+      ],
+      "correctIndex": 1,
+      "educationalTip": "Head-pressing is an urgent medical red flag in both dogs and cats."
+    },
+    {
+      "category": "DOGS",
+      "language": "EN",
+      "statement": "Which livestock guardian breed from the Pyrenees mountains is known for its thick white coat and nocturnal vigilance?",
+      "options": [
+        "Vizsla",
+        "Great Pyrenees",
+        "Italian Greyhound"
+      ],
+      "correctIndex": 1,
+      "educationalTip": "Livestock guardian breeds are independent thinkers bred to make protective decisions on their own."
+    },
+    {
+      "category": "DOGS",
+      "language": "EN",
+      "statement": "How many hours per day does an average adult dog spend sleeping or resting?",
+      "options": [
+        "4 to 6 hours",
+        "20 to 22 hours",
+        "12 to 14 hours"
+      ],
       "correctIndex": 2,
-      "educationalTip": "Puppies rely on warmth, touch, and smell during their first two weeks before their eyes and ears open."
-    },
-    {
-      "category": "DOGS",
-      "language": "EN",
-      "statement": "What does it mean when a dog presses its head firmly against a wall or hard surface repeatedly?",
-      "options": ["It is playing hide-and-seek", "A serious neurological symptom requiring immediate veterinary attention", "It wants a head massage"],
-      "correctIndex": 1,
-      "educationalTip": "Head-pressing is a medical red flag in both dogs and cats; contact an emergency vet right away."
-    },
-    {
-      "category": "DOGS",
-      "language": "EN",
-      "statement": "Which livestock guardian breed from the Pyrenees mountains is known for its thick white coat and nocturnal alertness?",
-      "options": ["Great Pyrenees", "Vizsla", "Italian Greyhound"],
-      "correctIndex": 0,
-      "educationalTip": "Livestock guardian breeds are independent thinkers bred to make decisions on their own."
-    },
-    {
-      "category": "DOGS",
-      "language": "EN",
-      "statement": "How many hours a day does an average adult dog spend sleeping or resting?",
-      "options": ["4 to 6 hours", "12 to 14 hours", "20 to 22 hours"],
-      "correctIndex": 1,
-      "educationalTip": "Puppies and senior dogs may sleep even more—up to 18 hours a day—to support growth or recovery."
+      "educationalTip": "Puppies and senior dogs may sleep up to 18 hours a day to support healthy growth or recovery."
     },
     {
       "category": "DOGS",
       "language": "EN",
       "statement": "What is 'coprophagia' in dogs?",
-      "options": ["Fear of loud noises", "The behavior of eating feces", "Excessive water drinking"],
-      "correctIndex": 1,
-      "educationalTip": "Promptly cleaning up the yard and ensuring balanced nutrition helps curb stool-eating habits."
-    },
-    {
-      "category": "DOGS",
-      "language": "EN",
-      "statement": "Which nutrient makes up the largest portion of a dog's healthy lean muscle tissue?",
-      "options": ["Protein", "Simple sugars", "Fiber"],
+      "options": [
+        "The behavior of eating feces",
+        "Fear of loud noises",
+        "Drinking excessive amounts of water"
+      ],
       "correctIndex": 0,
-      "educationalTip": "Choose complete and balanced dog food formulated for your dog's specific life stage (puppy, adult, or senior)."
+      "educationalTip": "Promptly cleaning up waste and ensuring a balanced diet helps discourage this habit."
     },
     {
       "category": "DOGS",
       "language": "EN",
-      "statement": "Why do dogs have wet noses?",
-      "options": ["Because they sweat exclusively from their nostrils", "A thin layer of mucus helps trap scent particles and enhances their sense of smell", "It indicates they have a fever"],
+      "statement": "Which macronutrient serves as the primary building block of a dog's lean muscle tissue?",
+      "options": [
+        "Simple sugars",
+        "Protein",
+        "Dietary fiber"
+      ],
       "correctIndex": 1,
-      "educationalTip": "A dry or warm nose alone doesn't mean a dog is sick; look at energy, appetite, and gum color instead."
+      "educationalTip": "Choose a complete, balanced diet tailored to your dog's life stage (puppy, adult, or senior)."
     },
     {
       "category": "DOGS",
       "language": "EN",
-      "statement": "What color should a healthy dog's gums normally be (unless naturally pigmented)?",
-      "options": ["Pale white", "Bubblegum pink and moist", "Bright yellow or bluish"],
+      "statement": "Why do dogs have a moist nose?",
+      "options": [
+        "Because they sweat exclusively through their nostrils",
+        "A thin layer of mucus helps trap scent particles and enhances their sense of smell",
+        "It indicates they have a fever"
+      ],
       "correctIndex": 1,
-      "educationalTip": "Pale, white, blue, or yellow gums are an emergency sign—seek veterinary care immediately."
+      "educationalTip": "A dry or warm nose alone does not mean a dog is sick—check energy levels, appetite, and gum color instead."
     },
     {
       "category": "DOGS",
       "language": "EN",
-      "statement": "Which herding breed from Australia is known for its merle coat and sometimes having two different-colored eyes (heterochromia)?",
-      "options": ["Australian Shepherd", "Pug", "Shar Pei"],
+      "statement": "What color should a healthy dog's gums normally be (unless they have natural dark pigmentation)?",
+      "options": [
+        "Pale white",
+        "Bright yellow or bluish",
+        "Bubblegum pink and moist"
+      ],
+      "correctIndex": 2,
+      "educationalTip": "Pale, white, bluish, or yellow gums are a sign of a veterinary emergency."
+    },
+    {
+      "category": "DOGS",
+      "language": "EN",
+      "statement": "Which herding breed is well known for its merle coat patterns and frequently having two different-colored eyes (heterochromia)?",
+      "options": [
+        "Australian Shepherd",
+        "Pug",
+        "Shar Pei"
+      ],
       "correctIndex": 0,
-      "educationalTip": "Never breed two merle dogs together, as double-merle genetics can cause deafness and blindness."
+      "educationalTip": "Two merle dogs should never be bred together, as the double-merle gene can cause deafness and blindness."
     },
     {
       "category": "DOGS",
       "language": "EN",
-      "statement": "What is 'enrichment' for a pet dog?",
-      "options": ["Feeding expensive gourmet human food", "Activities that stimulate natural behaviors like sniffing, chewing, foraging, and problem-solving", "Buying designer clothes"],
-      "correctIndex": 1,
-      "educationalTip": "Simple enrichment like scatter-feeding kibble in the grass tires a dog out mentally as much as a long walk."
+      "statement": "What is 'environmental enrichment' for a pet dog?",
+      "options": [
+        "Feeding expensive gourmet human meals",
+        "Buying designer outfits",
+        "Activities that encourage natural behaviors like sniffing, chewing, foraging, and problem-solving"
+      ],
+      "correctIndex": 2,
+      "educationalTip": "Scattering kibble in the grass for your dog to forage tires them mentally just as much as a long walk."
     },
     {
       "category": "DOGS",
       "language": "EN",
       "statement": "Which viral disease transmitted through saliva is almost always fatal once symptoms appear, making vaccination legally required in most places?",
-      "options": ["Rabies", "Canine influenza", "Giardia"],
+      "options": [
+        "Rabies",
+        "Canine influenza",
+        "Giardia"
+      ],
       "correctIndex": 0,
       "educationalTip": "Keeping rabies vaccinations up to date protects your dog, your family, and public health."
     },
     {
       "category": "DOGS",
       "language": "EN",
-      "statement": "What is the best way to trim a dog's nails safely?",
-      "options": ["Cut straight across the base of the nail", "Trim small tips gradually while avoiding the pink 'quick' blood vessel inside", "Use standard human paper scissors"],
-      "correctIndex": 1,
-      "educationalTip": "Keep styptic powder nearby when trimming nails in case you accidentally nick the quick."
+      "statement": "What is the safest way to trim a dog's nails?",
+      "options": [
+        "Cut straight across near the base of the nail",
+        "Use household paper scissors",
+        "Trim just the tips gradually while avoiding the pink blood vessel inside (the quick)"
+      ],
+      "correctIndex": 2,
+      "educationalTip": "Keep styptic powder on hand during nail trims in case you accidentally nick the quick."
     },
     {
       "category": "DOGS",
       "language": "EN",
-      "statement": "Which Japanese breed became famous worldwide through Hachiko, who waited at a train station for his owner for nine years?",
-      "options": ["Akita Inu", "Papillon", "Samoyed"],
+      "statement": "Which Japanese breed became world-famous through Hachiko, who waited for his human companion at a train station for nine years?",
+      "options": [
+        "Samoyed",
+        "Papillon",
+        "Akita Inu"
+      ],
+      "correctIndex": 2,
+      "educationalTip": "Akitas are deeply loyal, dignified dogs that thrive with calm, consistent guidance."
+    },
+    {
+      "category": "DOGS",
+      "language": "EN",
+      "statement": "What does a quick 'lip lick' or nose flick usually mean when no food is present?",
+      "options": [
+        "The dog is hungry",
+        "The dog's nose itches",
+        "A subtle appeasement or discomfort signal asking for a little space"
+      ],
+      "correctIndex": 2,
+      "educationalTip": "Noticing lip licks when hugging or leaning over a dog helps you respect their personal boundaries."
+    },
+    {
+      "category": "DOGS",
+      "language": "EN",
+      "statement": "Which golden-rust Hungarian sporting breed is affectionately nicknamed a 'velcro dog' due to its strong attachment to its family?",
+      "options": [
+        "Vizsla",
+        "Alaskan Malamute",
+        "Chow Chow"
+      ],
       "correctIndex": 0,
-      "educationalTip": "Akitas are deeply loyal and dignified dogs that thrive with calm, consistent leadership."
+      "educationalTip": "Highly affectionate breeds like the Vizsla do best in homes where they are rarely left alone for long hours."
     },
     {
       "category": "DOGS",
       "language": "EN",
-      "statement": "What does a dog's 'lip lick' (a quick flick of the tongue over the nose when no food is present) usually mean?",
-      "options": ["It is hungry", "A subtle appeasement or stress signal asking for space", "Its nose is itchy"],
-      "correctIndex": 1,
-      "educationalTip": "Noticing lip licks when hugging or leaning over a dog helps you adjust your interaction so it feels comfortable."
-    },
-    {
-      "category": "DOGS",
-      "language": "EN",
-      "statement": "Which breed is known as the 'velcro dog' from Hungary due to its sleek rust-colored coat and deep attachment to its family?",
-      "options": ["Vizsla", "Alaskan Malamute", "Chow Chow"],
+      "statement": "Why should dogs be discouraged from drinking out of stagnant street puddles?",
+      "options": [
+        "Puddles can harbor bacteria like Leptospira, parasites like Giardia, or toxic antifreeze runoff",
+        "Rainwater lacks minerals",
+        "Cold water causes hiccups"
+      ],
       "correctIndex": 0,
-      "educationalTip": "Affectionate breeds like the Vizsla do best in homes where they aren't left isolated for long hours."
-    },
-    {
-      "category": "DOGS",
-      "language": "EN",
-      "statement": "Why should dogs not drink from stagnant puddles outdoors?",
-      "options": ["Rainwater lacks minerals", "Puddles can harbor Leptospira bacteria, Giardia parasites, or antifreeze runoff", "Cold water causes hiccups"],
-      "correctIndex": 1,
-      "educationalTip": "Carry a collapsible travel bowl and fresh water on hikes so your dog doesn't drink from puddles."
+      "educationalTip": "Carry a collapsible travel bowl and fresh water on outings so your dog is never tempted by puddles."
     },
     {
       "category": "DOGS",
       "language": "EN",
       "statement": "What is 'hip dysplasia' in dogs?",
-      "options": ["A temporary muscle cramp", "A developmental malformation of the hip joint that leads to looseness and arthritis", "An allergy to chicken"],
-      "correctIndex": 1,
-      "educationalTip": "Maintaining a healthy weight and providing low-impact exercise like swimming helps dogs with hip dysplasia stay comfortable."
+      "options": [
+        "A developmental malformation of the hip joint socket causing instability and arthritis",
+        "A temporary muscle cramp",
+        "A food allergy to chicken"
+      ],
+      "correctIndex": 0,
+      "educationalTip": "Maintaining a lean weight and doing low-impact exercise like swimming greatly supports dogs with hip dysplasia."
     },
     {
       "category": "DOGS",
       "language": "EN",
-      "statement": "Which small terrier breed was originally bred in Yorkshire, England, to catch rats in textile mills?",
-      "options": ["Yorkshire Terrier", "Maltese", "Pekingese"],
+      "statement": "Which tiny terrier breed was originally bred in Yorkshire, England, to catch rats in textile mills?",
+      "options": [
+        "Yorkshire Terrier",
+        "Maltese",
+        "Pekingese"
+      ],
       "correctIndex": 0,
-      "educationalTip": "Despite their tiny size, terriers retain brave, energetic personalities and love interactive games."
+      "educationalTip": "Despite their small size, terriers retain bold, spirited personalities and love interactive games."
     },
     {
       "category": "DOGS",
       "language": "EN",
       "statement": "What does 'desensitization' mean when helping a dog overcome fear of thunder or vacuum cleaners?",
-      "options": ["Exposing the dog to the loudest volume immediately", "Exposing the dog to the sound at a very low, non-scary level and gradually increasing intensity", "Ignoring the dog completely"],
+      "options": [
+        "Exposing the dog to the sound at full volume all at once",
+        "Ignoring the dog completely",
+        "Exposing the dog to the sound at a very low, non-scary level and gradually increasing intensity"
+      ],
+      "correctIndex": 2,
+      "educationalTip": "Keep your dog below their fear threshold so they remain relaxed while learning the sound is harmless."
+    },
+    {
+      "category": "DOGS",
+      "language": "EN",
+      "statement": "Which ancient sighthound breed is known for its sleek build, upright ears, and remarkable agility?",
+      "options": [
+        "Rottweiler",
+        "Pharaoh Hound",
+        "Bernese Mountain Dog"
+      ],
       "correctIndex": 1,
-      "educationalTip": "Keep the dog below its fear threshold so it can stay relaxed while learning the sound is harmless."
+      "educationalTip": "Sighthounds have thin skin and low body fat, so they appreciate a warm coat in chilly weather."
     },
     {
       "category": "DOGS",
       "language": "EN",
-      "statement": "Which ancient sighthound breed from Egypt is known for its slender build, rose-shaped ears, and incredible agility?",
-      "options": ["Pharaoh Hound", "Rottweiler", "Bernese Mountain Dog"],
-      "correctIndex": 0,
-      "educationalTip": "Sighthounds have thin skin and low body fat, so they often appreciate a warm sweater in winter."
+      "statement": "What is the safest and most hygienic material for a dog's food and water bowls?",
+      "options": [
+        "Cardboard",
+        "Soft plastic that scratches easily",
+        "Stainless steel or lead-free ceramic"
+      ],
+      "correctIndex": 2,
+      "educationalTip": "Scratched plastic bowls trap bacteria and can cause chin irritation or canine acne."
     },
     {
       "category": "DOGS",
       "language": "EN",
-      "statement": "What is the safest material for a dog's food and water bowls?",
-      "options": ["Stainless steel or lead-free ceramic", "Soft porous plastic that scratches easily", "Cardboard"],
-      "correctIndex": 0,
-      "educationalTip": "Scratched plastic bowls trap bacteria and can cause chin acne or mouth irritation in dogs."
+      "statement": "Why do senior dogs often develop a slight bluish haze in their eyes called 'lenticular sclerosis'?",
+      "options": [
+        "A sign of vitamin deficiency",
+        "A contagious eye infection",
+        "Normal age-related hardening of lens fibers that rarely causes blindness"
+      ],
+      "correctIndex": 2,
+      "educationalTip": "Have a veterinarian distinguish harmless age-related lenticular sclerosis from cataracts."
     },
     {
       "category": "DOGS",
       "language": "EN",
-      "statement": "Why do senior dogs often develop a bluish-gray haze in their eyes called 'lenticular sclerosis'?",
-      "options": ["Normal age-related hardening of the lens fibers that rarely causes blindness", "A contagious eye infection", "A sign of vitamin deficiency"],
-      "correctIndex": 0,
-      "educationalTip": "Have your vet distinguish normal aging lenticular sclerosis from cataracts, which can impair vision."
-    },
-    {
-      "category": "DOGS",
-      "language": "EN",
-      "statement": "What is the golden rule of adopting a senior dog from a shelter?",
-      "options": ["Senior dogs cannot learn new tricks", "Senior dogs are often already house-trained, calmer, and deeply grateful for a loving home", "Senior dogs never need walks"],
+      "statement": "What is one of the greatest rewards of adopting a senior dog from a shelter?",
+      "options": [
+        "Senior dogs cannot learn anything new",
+        "They are often already house-trained, calmer, and settle into home routines with gentle gratitude",
+        "They never need to go outside for walks"
+      ],
       "correctIndex": 1,
-      "educationalTip": "Adopting a senior dog gives a gentle companion comfort and love during their golden years."
+      "educationalTip": "Adopting a senior dog provides comfort, companionship, and love to a calm companion in their golden years."
     },
     {
       "category": "DOGS",
       "language": "EN",
-      "statement": "Which substance found in automotive antifreeze tastes sweet to dogs but causes fatal kidney failure?",
-      "options": ["Ethylene glycol", "Saline solution", "Mineral oil"],
-      "correctIndex": 0,
-      "educationalTip": "Clean up any driveway spills immediately and store automotive fluids in sealed cabinets."
+      "statement": "Which substance in automotive antifreeze tastes sweet to dogs but causes fatal kidney failure?",
+      "options": [
+        "Mineral oil",
+        "Saline solution",
+        "Ethylene glycol"
+      ],
+      "correctIndex": 2,
+      "educationalTip": "Clean up any driveway spills immediately and store automotive fluids securely out of reach."
     },
     {
       "category": "DOGS",
       "language": "EN",
       "statement": "What does a dog's 'play sneeze' (short, sharp snorts during wrestling) communicate?",
-      "options": ["It is allergic to the other dog", "It is signaling that roughhousing is strictly playful and non-aggressive", "It has a cold"],
+      "options": [
+        "It signals that rough-and-tumble play is purely friendly and non-aggressive",
+        "The dog is allergic to the other dog",
+        "The dog has caught a cold"
+      ],
+      "correctIndex": 0,
+      "educationalTip": "Play sneezes are one of the clearest signs that two dogs are having a great time together."
+    },
+    {
+      "category": "DOGS",
+      "language": "EN",
+      "statement": "Which French companion breed is famous for its upright 'bat ears', compact build, and affectionate nature?",
+      "options": [
+        "Irish Setter",
+        "French Bulldog",
+        "Afghan Hound"
+      ],
       "correctIndex": 1,
-      "educationalTip": "Play sneezes are one of the clearest signs that two dogs are having mutually enjoyable play."
+      "educationalTip": "Gently wipe facial skin folds with a damp cloth and dry them thoroughly to prevent irritation."
     },
     {
       "category": "DOGS",
       "language": "EN",
-      "statement": "Which French breed is famous for its bat-like ears, compact muscular build, and affectionate clownish nature?",
-      "options": ["French Bulldog", "Irish Setter", "Afghan Hound"],
+      "statement": "Why should guardians always carry waste bags and pick up after their dogs on walks?",
+      "options": [
+        "It prevents the spread of intestinal parasites and keeps public spaces clean and welcoming for everyone",
+        "Dog waste fertilizes concrete sidewalks",
+        "It reduces shedding"
+      ],
       "correctIndex": 0,
-      "educationalTip": "Clean facial skin folds gently with a damp cloth to prevent moisture and yeast buildup."
+      "educationalTip": "Responsible waste pickup protects neighborhood pets, local wildlife, and community goodwill."
     },
     {
       "category": "DOGS",
       "language": "EN",
-      "statement": "Why should you always carry poop bags and pick up after your dog on walks?",
-      "options": ["It prevents the spread of intestinal parasites and keeps public spaces clean and welcoming", "Dog waste fertilizes concrete", "It reduces shedding"],
-      "correctIndex": 0,
-      "educationalTip": "Responsible waste disposal protects local waterways, wildlife, and other neighborhood pets."
-    },
-    {
-      "category": "DOGS",
-      "language": "EN",
-      "statement": "What is the most important factor when choosing a dog to adopt?",
-      "options": ["Matching the dog's energy level, temperament, and needs to your daily lifestyle", "Choosing solely based on coat color", "Picking the trendiest breed on social media"],
-      "correctIndex": 0,
-      "educationalTip": "Shelter staff know their dogs' personalities well—ask them to help match you with your ideal companion!"
-    },
-    {
-      "category": "DOGS",
-      "language": "EN",
-      "statement": "Which herding breed originally from Belgium is widely used in police, search-and-rescue, and protection work due to its high drive and agility?",
-      "options": ["Belgian Malinois", "Basset Hound", "Cavalier King Charles Spaniel"],
-      "correctIndex": 0,
-      "educationalTip": "High-drive working dogs require experienced handlers and structured daily mental and physical outlets."
-    },
-    {
-      "category": "DOGS",
-      "language": "EN",
-      "statement": "What is 'reverse sneezing' in dogs?",
-      "options": ["A fatal heart attack", "A harmless spasm of the soft palate causing rapid snorting inhalations, often triggered by excitement or pollen", "A symptom of rabies"],
-      "correctIndex": 1,
-      "educationalTip": "Gently stroking your dog's throat or speaking calmly helps end a brief reverse-sneezing episode."
-    },
-    {
-      "category": "DOGS",
-      "language": "EN",
-      "statement": "Which nutrient-dense organ meat is commonly used in small amounts as a high-value training treat for dogs?",
-      "options": ["Freeze-dried beef liver", "Raw kidney beans", "Salted bacon"],
-      "correctIndex": 0,
-      "educationalTip": "Keep treats to under 10% of your dog's daily caloric intake to maintain a healthy weight."
-    },
-    {
-      "category": "DOGS",
-      "language": "EN",
-      "statement": "Why do dogs curl into a tight ball with their tail tucked over their nose when sleeping?",
-      "options": ["They are angry", "To conserve body heat and protect vulnerable abdominal organs", "They have an earache"],
-      "correctIndex": 1,
-      "educationalTip": "Dogs curled tightly may appreciate a warmer blanket or a cushioned bolster bed."
-    },
-    {
-      "category": "DOGS",
-      "language": "EN",
-      "statement": "Which small companion breed originating from the Mediterranean island of Malta is known for its silky white coat?",
-      "options": ["Maltese", "Scottish Terrier", "Weimaraner"],
-      "correctIndex": 0,
-      "educationalTip": "Daily gentle combing prevents tangles around the ears and legs of long-coated toy breeds."
-    },
-    {
-      "category": "DOGS",
-      "language": "EN",
-      "statement": "What should you do if a tick is found attached to your dog's skin?",
-      "options": ["Burn it with a match", "Grasp it close to the skin with fine-tipped tweezers or a tick hook and pull straight out steadily", "Cover it with nail polish"],
-      "correctIndex": 1,
-      "educationalTip": "Disinfect the bite area afterward and wash your hands thoroughly."
-    },
-    {
-      "category": "DOGS",
-      "language": "EN",
-      "statement": "Which dog breed is famous for having a ridge of hair growing in the opposite direction along its spine?",
-      "options": ["Rhodesian Ridgeback", "Boxer", "Golden Retriever"],
-      "correctIndex": 0,
-      "educationalTip": "Originally bred in southern Africa, Rhodesian Ridgebacks are athletic, loyal, and calm indoors when well-exercised."
-    },
-    {
-      "category": "DOGS",
-      "language": "EN",
-      "statement": "What does 'recall training' mean for a dog?",
-      "options": ["Teaching a dog to bark on command", "Training a dog to come back reliably and enthusiastically whenever called", "Teaching a dog to fetch newspapers"],
-      "correctIndex": 1,
-      "educationalTip": "Never punish your dog when it finally comes to you, or it will learn to avoid coming when called."
-    },
-    {
-      "category": "DOGS",
-      "language": "EN",
-      "statement": "Why are interactive puzzle feeders and lick mats beneficial for dogs?",
-      "options": ["They replace daily walks completely", "Licking and problem-solving release calming endorphins and slow down fast eaters", "They whiten fur"],
-      "correctIndex": 1,
-      "educationalTip": "Frozen lick mats with plain unsweetened pumpkin or xylitol-free peanut butter are great for rainy days."
-    },
-    {
-      "category": "DOGS",
-      "language": "EN",
-      "statement": "Which sighthound breed from the Middle East is one of the oldest domesticated dog breeds in history?",
-      "options": ["Saluki", "Boston Terrier", "Labradoodle"],
-      "correctIndex": 0,
-      "educationalTip": "Ancient sighthounds have keen vision and strong chase instincts, so secure fencing is essential."
+      "statement": "What is the single most important factor when choosing a dog to adopt?",
+      "options": [
+        "Picking whichever breed is trending on social media",
+        "Choosing solely based on coat color",
+        "Matching the dog's energy level, temperament, and care needs with your daily lifestyle"
+      ],
+      "correctIndex": 2,
+      "educationalTip": "Shelter staff know each dog's personality well—ask for their advice to find your ideal companion!"
     }
   ]
 }

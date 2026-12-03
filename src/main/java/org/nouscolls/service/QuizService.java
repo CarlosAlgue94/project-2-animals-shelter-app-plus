@@ -30,6 +30,7 @@ public class QuizService {
     private List<Integer> failedQuestionSessionIndices = new ArrayList<>();
     private int currentQuestionIndex = 0;
     private int correctCount = 0;
+    private GameRecord lastSavedRecord = null;
 
     public QuizService(DataRepository repository) {
         this.repository = repository;
@@ -137,7 +138,12 @@ public class QuizService {
         int incorrectCount = total - correctCount;
         GameRecord record = new GameRecord(currentUsername, currentCategory, correctCount, incorrectCount);
         repository.saveGameRecord(record);
+        this.lastSavedRecord = record;
         return record;
+    }
+
+    public GameRecord getLastSavedRecord() {
+        return lastSavedRecord;
     }
 
     public double calculateScorePercentage() {

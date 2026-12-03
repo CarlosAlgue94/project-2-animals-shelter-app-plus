@@ -4,8 +4,8 @@
       "category": "CATS",
       "language": "EN",
       "statement": "What taste sensation are cats unable to detect due to a genetic mutation in their taste receptors?",
-      "options": ["Bitterness", "Sweetness", "Saltiness"],
-      "correctIndex": 1,
+      "options": ["Sweetness", "Bitterness", "Saltiness"],
+      "correctIndex": 0,
       "educationalTip": "Cats are obligate carnivores and have no nutritional need for sugary or carbohydrate-rich human foods."
     },
     {
@@ -52,48 +52,48 @@
       "category": "CATS",
       "language": "EN",
       "statement": "What is the primary purpose of a cat's slow blink directed at a human or another cat?",
-      "options": ["Clearing dust from the cornea", "Communicating trust, affection, and non-aggression", "Adjusting pupil dilation to bright light"],
-      "correctIndex": 1,
+      "options": ["Communicating trust, affection, and non-aggression", "Clearing dust from the cornea", "Adjusting pupil dilation to bright light"],
+      "correctIndex": 0,
       "educationalTip": "Try slow-blinking back at your cat—it is one of the best ways to signal safety and affection."
     },
     {
       "category": "CATS",
       "language": "EN",
       "statement": "Approximately what percentage of their lives do domestic cats spend sleeping?",
-      "options": ["About 40%", "About 50%", "About 70%"],
-      "correctIndex": 2,
+      "options": ["About 40%", "About 70%", "About 50%"],
+      "correctIndex": 1,
       "educationalTip": "Cats sleep 12–16 hours a day, so provide cozy elevated perches alongside daily interactive play sessions."
     },
     {
       "category": "CATS",
       "language": "EN",
       "statement": "What is the name of the first cat launched into space by France in 1963?",
-      "options": ["Félicette", "Belka", "Minette"],
-      "correctIndex": 0,
+      "options": ["Belka", "Minette", "Félicette"],
+      "correctIndex": 2,
       "educationalTip": "Félicette was a stray Parisian tuxedo cat; shelter cats are full of personality and resilience."
     },
     {
       "category": "CATS",
       "language": "EN",
       "statement": "What are the backward-facing spines on a cat's tongue called that help with grooming and stripping meat from bones?",
-      "options": ["Villi", "Papillae", "Cilia"],
-      "correctIndex": 1,
+      "options": ["Papillae", "Villi", "Cilia"],
+      "correctIndex": 0,
       "educationalTip": "Brushing your cat regularly reduces hairballs caused by swallowed fur during self-grooming."
     },
     {
       "category": "CATS",
       "language": "EN",
       "statement": "Which common household flower is fatally toxic to cats, even in tiny amounts like pollen or vase water?",
-      "options": ["Roses", "Orchids", "Lilies"],
-      "correctIndex": 2,
+      "options": ["Roses", "Lilies", "Orchids"],
+      "correctIndex": 1,
       "educationalTip": "Keep all true lilies out of homes with cats, as even grooming a tiny amount of pollen can cause acute kidney failure."
     },
     {
       "category": "CATS",
       "language": "EN",
       "statement": "What is a cat's normal resting heart rate in beats per minute?",
-      "options": ["60 to 90 bpm", "140 to 220 bpm", "250 to 300 bpm"],
-      "correctIndex": 1,
+      "options": ["60 to 90 bpm", "250 to 300 bpm", "140 to 220 bpm"],
+      "correctIndex": 2,
       "educationalTip": "Stress at vet clinics can raise heart rate further; carrier training at home makes visits much calmer."
     },
     {
@@ -108,40 +108,40 @@
       "category": "CATS",
       "language": "EN",
       "statement": "Which wild feline species is the direct ancestor of the modern domestic cat?",
-      "options": ["The Eurasian lynx", "The ocelot", "The African wildcat (Felis lybica)"],
-      "correctIndex": 2,
+      "options": ["The Eurasian lynx", "The African wildcat (Felis lybica)", "The ocelot"],
+      "correctIndex": 1,
       "educationalTip": "Indoor cats still retain strong hunting instincts—use wand toys to mimic prey and prevent boredom."
     },
     {
       "category": "CATS",
       "language": "EN",
       "statement": "What is the name of the reflex that allows a falling cat to twist its body and land on its feet?",
-      "options": ["The righting reflex", "The Moro reflex", "The vestibulo-ocular reflex"],
-      "correctIndex": 0,
+      "options": ["The Moro reflex", "The vestibulo-ocular reflex", "The righting reflex"],
+      "correctIndex": 2,
       "educationalTip": "Despite the righting reflex, falls from high windows ('high-rise syndrome') cause severe injuries; always screen windows."
     },
     {
       "category": "CATS",
       "language": "EN",
       "statement": "Which ancient civilization worshipped cats as sacred animals and associated them with the goddess Bastet?",
-      "options": ["Ancient Rome", "Ancient Egypt", "Mesopotamia"],
-      "correctIndex": 1,
+      "options": ["Ancient Egypt", "Ancient Rome", "Mesopotamia"],
+      "correctIndex": 0,
       "educationalTip": "Treating cats with patience and respect on their own terms earns lifelong loyalty."
     },
     {
       "category": "CATS",
       "language": "EN",
       "statement": "What is the frequency range (in Hertz) of a domestic cat's purr, which is believed to promote tissue healing?",
-      "options": ["5 to 15 Hz", "200 to 400 Hz", "25 to 150 Hz"],
-      "correctIndex": 2,
+      "options": ["5 to 15 Hz", "25 to 150 Hz", "200 to 400 Hz"],
+      "correctIndex": 1,
       "educationalTip": "Cats mostly purr when content, though they also purr to self-soothe when stressed or in pain."
     },
     {
       "category": "CATS",
       "language": "EN",
       "statement": "Which cat breed is known for having folded ears caused by a dominant gene affecting cartilage?",
-      "options": ["Scottish Fold", "Maine Coon", "Ragdoll"],
-      "correctIndex": 0,
+      "options": ["Maine Coon", "Ragdoll", "Scottish Fold"],
+      "correctIndex": 2,
       "educationalTip": "Always prioritize animal health and ethical adoption over extreme physical traits when choosing a companion."
     },
     {
@@ -156,48 +156,48 @@
       "category": "CATS",
       "language": "EN",
       "statement": "Which cat breed holds the Guinness World Record for being the longest domestic cat breed?",
-      "options": ["Siamese", "Sphynx", "Maine Coon"],
-      "correctIndex": 2,
+      "options": ["Siamese", "Maine Coon", "Sphynx"],
+      "correctIndex": 1,
       "educationalTip": "Large cats need sturdy, tall scratching posts so they can stretch their spine completely."
     },
     {
       "category": "CATS",
       "language": "EN",
       "statement": "What essential amino acid must cats obtain directly from animal protein in their diet to prevent heart disease and blindness?",
-      "options": ["Taurine", "Glycine", "Alanine"],
-      "correctIndex": 0,
+      "options": ["Glycine", "Alanine", "Taurine"],
+      "correctIndex": 2,
       "educationalTip": "Never feed dog food to cats, as dog food lacks sufficient taurine and vitamin A for feline health."
     },
     {
       "category": "CATS",
       "language": "EN",
       "statement": "Why do cats knead soft blankets or their owner's lap with their front paws ('making biscuits')?",
-      "options": ["To sharpen their back claws", "It is a comforting instinct retained from kittenhood when stimulating milk flow", "To test the temperature of the surface"],
-      "correctIndex": 1,
+      "options": ["It is a comforting instinct retained from kittenhood when stimulating milk flow", "To sharpen their back claws", "To test the temperature of the surface"],
+      "correctIndex": 0,
       "educationalTip": "Kneading also deposits scent from glands in the paw pads, marking you as safe family."
     },
     {
       "category": "CATS",
       "language": "EN",
       "statement": "What is a polydactyl cat?",
-      "options": ["A cat born with extra toes on one or more paws", "A cat with two different-colored eyes", "A cat with a curly coat"],
-      "correctIndex": 0,
+      "options": ["A cat with two different-colored eyes", "A cat born with extra toes on one or more paws", "A cat with a curly coat"],
+      "correctIndex": 1,
       "educationalTip": "Check extra toes regularly when trimming nails, as additional claws can curl faster."
     },
     {
       "category": "CATS",
       "language": "EN",
       "statement": "What is the Flehmen response in cats (when a cat opens its mouth slightly with a grimace after sniffing something)?",
-      "options": ["A sign of nausea", "Drawing scents into the vomeronasal organ on the roof of the mouth to analyze pheromones", "Preparing to hiss"],
-      "correctIndex": 1,
+      "options": ["A sign of nausea", "Preparing to hiss", "Drawing scents into the vomeronasal organ on the roof of the mouth to analyze pheromones"],
+      "correctIndex": 2,
       "educationalTip": "The Flehmen grimace is completely normal and helps cats process complex social scents."
     },
     {
       "category": "CATS",
       "language": "EN",
       "statement": "Why do many adult cats develop digestive upset when given cow's milk?",
-      "options": ["Cow's milk is too cold", "Most adult cats are lactose intolerant because they lose the lactase enzyme after weaning", "Milk causes hairballs"],
-      "correctIndex": 1,
+      "options": ["Most adult cats are lactose intolerant because they lose the lactase enzyme after weaning", "Cow's milk is too cold", "Milk causes hairballs"],
+      "correctIndex": 0,
       "educationalTip": "Offer fresh water—preferably in a wide bowl or pet fountain—instead of cow's milk."
     },
     {
@@ -212,64 +212,64 @@
       "category": "CATS",
       "language": "EN",
       "statement": "Which activity pattern best describes domestic cats?",
-      "options": ["Strictly diurnal (active only at noon)", "Crepuscular (most active at dawn and dusk)", "Hibernating in winter"],
-      "correctIndex": 1,
+      "options": ["Strictly diurnal (active only at noon)", "Hibernating in winter", "Crepuscular (most active at dawn and dusk)"],
+      "correctIndex": 2,
       "educationalTip": "Play with your cat vigorously right before bedtime and feed a meal afterward to mimic their natural hunt-eat-sleep cycle."
     },
     {
       "category": "CATS",
       "language": "EN",
       "statement": "What does a cat's puffed-up tail ('bottle-brush tail') communicate?",
-      "options": ["Deep relaxation", "Fear, startle, or defensive agitation to make itself appear larger", "Hunger"],
-      "correctIndex": 1,
+      "options": ["Fear, startle, or defensive agitation to make itself appear larger", "Deep relaxation", "Hunger"],
+      "correctIndex": 0,
       "educationalTip": "Give a startled cat space to calm down calmly rather than trying to pick it up immediately."
     },
     {
       "category": "CATS",
       "language": "EN",
       "statement": "Which hairless cat breed originated in Canada in the 1960s due to a natural recessive mutation?",
-      "options": ["Sphynx", "Chartreux", "Russian Blue"],
-      "correctIndex": 0,
+      "options": ["Chartreux", "Sphynx", "Russian Blue"],
+      "correctIndex": 1,
       "educationalTip": "Hairless cats require weekly gentle skin baths or wipes to remove natural body oils that fur would normally absorb."
     },
     {
       "category": "CATS",
       "language": "EN",
       "statement": "Why do cats rub their cheeks and foreheads against furniture and human legs?",
-      "options": ["Because their face is itchy", "To deposit facial pheromones that mark territory and people as familiar and safe", "To clean their whiskers"],
-      "correctIndex": 1,
+      "options": ["Because their face is itchy", "To clean their whiskers", "To deposit facial pheromones that mark territory and people as familiar and safe"],
+      "correctIndex": 2,
       "educationalTip": "Facial bunting is a sign of affection and social bonding."
     },
     {
       "category": "CATS",
       "language": "EN",
       "statement": "What is the purpose of a cat's whiskers (vibrissae)?",
-      "options": ["Decoration only", "Sensitive tactile organs that gauge space width and detect air currents in the dark", "Regulating body heat"],
-      "correctIndex": 1,
+      "options": ["Sensitive tactile organs that gauge space width and detect air currents in the dark", "Decoration only", "Regulating body heat"],
+      "correctIndex": 0,
       "educationalTip": "Use wide, shallow food dishes to prevent 'whisker fatigue' when your cat eats."
     },
     {
       "category": "CATS",
       "language": "EN",
       "statement": "Which over-the-counter human painkiller is fatally toxic to cats even in a single dose?",
-      "options": ["Acetaminophen (paracetamol) and ibuprofen", "Saline eye drops", "Distilled water"],
-      "correctIndex": 0,
+      "options": ["Saline eye drops", "Acetaminophen (paracetamol) and ibuprofen", "Distilled water"],
+      "correctIndex": 1,
       "educationalTip": "Never give human medications to a cat without explicit veterinary prescription."
     },
     {
       "category": "CATS",
       "language": "EN",
       "statement": "What does it mean when a cat exposes its belly while lying on its back?",
-      "options": ["It always wants a vigorous belly rub", "It feels relaxed and trusting, though touching the belly may still trigger defensive claws", "It has a stomachache"],
-      "correctIndex": 1,
+      "options": ["It always wants a vigorous belly rub", "It has a stomachache", "It feels relaxed and trusting, though touching the belly may still trigger defensive claws"],
+      "correctIndex": 2,
       "educationalTip": "Most cats prefer gentle chin, cheek, or behind-the-ear scratches over belly rubs."
     },
     {
       "category": "CATS",
       "language": "EN",
       "statement": "Why do cats scratch vertical surfaces like scratching posts or tree bark?",
-      "options": ["To annoy their owners", "To shed dead outer claw sheaths, stretch shoulder muscles, and leave visual and scent marks", "To dull their claws completely"],
-      "correctIndex": 1,
+      "options": ["To shed dead outer claw sheaths, stretch shoulder muscles, and leave visual and scent marks", "To annoy their owners", "To dull their claws completely"],
+      "correctIndex": 0,
       "educationalTip": "Place sturdy sisal scratching posts near sleeping areas and favorite furniture."
     },
     {
@@ -284,16 +284,16 @@
       "category": "CATS",
       "language": "EN",
       "statement": "Which large, semi-longhaired cat breed is famous for going limp and relaxed when picked up?",
-      "options": ["Ragdoll", "Bengal", "Oriental Shorthair"],
-      "correctIndex": 0,
+      "options": ["Bengal", "Oriental Shorthair", "Ragdoll"],
+      "correctIndex": 2,
       "educationalTip": "Support both the chest and hindquarters whenever lifting any cat so it feels secure."
     },
     {
       "category": "CATS",
       "language": "EN",
       "statement": "Why is wet (canned) food particularly beneficial for domestic cats?",
-      "options": ["It contains sugar for energy", "Cats have a low thirst drive and wet food provides vital moisture that supports urinary and kidney health", "It cleans teeth better than brushing"],
-      "correctIndex": 1,
+      "options": ["Cats have a low thirst drive and wet food provides vital moisture that supports urinary and kidney health", "It contains sugar for energy", "It cleans teeth better than brushing"],
+      "correctIndex": 0,
       "educationalTip": "Incorporating wet food into a cat's daily diet helps prevent urinary tract crystals and dehydration."
     },
     {
@@ -308,8 +308,8 @@
       "category": "CATS",
       "language": "EN",
       "statement": "What does a cat's tail held straight up with a slight curl at the tip ('question mark tail') signal?",
-      "options": ["Aggression", "A happy, confident, and friendly greeting", "Extreme fear"],
-      "correctIndex": 1,
+      "options": ["Aggression", "Extreme fear", "A happy, confident, and friendly greeting"],
+      "correctIndex": 2,
       "educationalTip": "A vertical tail is the feline equivalent of a warm wave hello."
     },
     {
@@ -332,8 +332,8 @@
       "category": "CATS",
       "language": "EN",
       "statement": "What does rapid tail thumping or lashing from side to side indicate in a cat?",
-      "options": ["Pure contentment", "Irritation, overstimulation, or agitation—a warning to stop petting", "Sleepiness"],
-      "correctIndex": 1,
+      "options": ["Pure contentment", "Sleepiness", "Irritation, overstimulation, or agitation—a warning to stop petting"],
+      "correctIndex": 2,
       "educationalTip": "Stop petting as soon as the tail starts twitching or thumping to respect your cat's threshold."
     },
     {
@@ -356,8 +356,8 @@
       "category": "CATS",
       "language": "EN",
       "statement": "Why should string, yarn, tinsel, and hair ties NEVER be left out unattended around cats?",
-      "options": ["Cats hate the texture", "If swallowed, linear objects can bunch up the intestines and cause a fatal blockage", "They stain fur"],
-      "correctIndex": 1,
+      "options": ["Cats hate the texture", "They stain fur", "If swallowed, linear objects can bunch up the intestines and cause a fatal blockage"],
+      "correctIndex": 2,
       "educationalTip": "Store wand toys and ribbons in a closed drawer after supervised play sessions."
     },
     {
@@ -372,24 +372,24 @@
       "category": "CATS",
       "language": "EN",
       "statement": "What is the unique print on every cat's body that is as distinct as a human fingerprint?",
-      "options": ["The pattern of bumps and ridges on its nose pad", "The shape of its claws", "The stripe pattern on its belly"],
-      "correctIndex": 0,
+      "options": ["The shape of its claws", "The pattern of bumps and ridges on its nose pad", "The stripe pattern on its belly"],
+      "correctIndex": 1,
       "educationalTip": "Microchipping and a breakaway safety collar with an ID tag remain essential for identification."
     },
     {
       "category": "CATS",
       "language": "EN",
       "statement": "Why is a breakaway collar recommended over a standard buckle collar for cats?",
-      "options": ["It glows in the dark", "The clasp releases under pressure if the collar snags on a branch or furniture, preventing choking", "It lasts longer"],
-      "correctIndex": 1,
+      "options": ["It glows in the dark", "It lasts longer", "The clasp releases under pressure if the collar snags on a branch or furniture, preventing choking"],
+      "correctIndex": 2,
       "educationalTip": "Ensure two fingers fit comfortably between the collar and your cat's neck."
     },
     {
       "category": "CATS",
       "language": "EN",
       "statement": "What is 'head bunting' when a cat presses its forehead firmly against you?",
-      "options": ["Trying to push you away", "An affectionate bonding gesture sharing scent and marking you as part of its social group", "A sign of headache"],
-      "correctIndex": 1,
+      "options": ["An affectionate bonding gesture sharing scent and marking you as part of its social group", "Trying to push you away", "A sign of headache"],
+      "correctIndex": 0,
       "educationalTip": "Cats only bunt people and animals they deeply trust."
     },
     {
@@ -404,16 +404,16 @@
       "category": "CATS",
       "language": "EN",
       "statement": "Which common essential oils (such as tea tree, eucalyptus, and peppermint) are dangerous to cats?",
-      "options": ["None, all oils are safe", "Concentrated essential oils can cause liver toxicity and neurological signs because cats lack key liver enzymes", "Only olive oil"],
-      "correctIndex": 1,
+      "options": ["None, all oils are safe", "Only olive oil", "Concentrated essential oils can cause liver toxicity and neurological signs because cats lack key liver enzymes"],
+      "correctIndex": 2,
       "educationalTip": "Avoid using essential oil diffusers or applying essential oils to fur in homes with cats."
     },
     {
       "category": "CATS",
       "language": "EN",
       "statement": "What is the normal body temperature of a healthy adult cat?",
-      "options": ["36.5 °C to 37.0 °C", "38.1 °C to 39.2 °C", "40.5 °C to 41.5 °C"],
-      "correctIndex": 1,
+      "options": ["38.1 °C to 39.2 °C", "36.5 °C to 37.0 °C", "40.5 °C to 41.5 °C"],
+      "correctIndex": 0,
       "educationalTip": "Because cats hide signs of illness instinctively, subtle changes in appetite or litter box habits warrant a vet visit."
     },
     {
@@ -428,16 +428,16 @@
       "category": "CATS",
       "language": "EN",
       "statement": "Which breed is famous for its pointed coat pattern (darker ears, face, paws, and tail) caused by a temperature-sensitive enzyme?",
-      "options": ["Siamese", "Bombay", "Korat"],
-      "correctIndex": 0,
+      "options": ["Bombay", "Korat", "Siamese"],
+      "correctIndex": 2,
       "educationalTip": "Siamese kittens are born completely white and develop their dark points on cooler extremities as they grow."
     },
     {
       "category": "CATS",
       "language": "EN",
       "statement": "What does 'overstimulation' (petting-induced aggression) mean in cats?",
-      "options": ["The cat hates all humans", "Repeated stroking builds static or sensory overload until the cat suddenly nips or swats to make it stop", "The cat wants more food"],
-      "correctIndex": 1,
+      "options": ["Repeated stroking builds static or sensory overload until the cat suddenly nips or swats to make it stop", "The cat hates all humans", "The cat wants more food"],
+      "correctIndex": 0,
       "educationalTip": "Keep petting sessions brief and watch for early cues like skin rippling, ear flicks, or tail twitches."
     },
     {
@@ -452,8 +452,8 @@
       "category": "CATS",
       "language": "EN",
       "statement": "Why do cats spend up to 30–50% of their waking hours grooming themselves?",
-      "options": ["Out of vanity", "To regulate temperature, remove loose fur and parasites, stimulate circulation, and erase prey odors", "Because they dislike their own scent"],
-      "correctIndex": 1,
+      "options": ["Out of vanity", "Because they dislike their own scent", "To regulate temperature, remove loose fur and parasites, stimulate circulation, and erase prey odors"],
+      "correctIndex": 2,
       "educationalTip": "A sudden stop in grooming or matted fur is often an early sign of pain, arthritis, or dental discomfort."
     },
     {
@@ -476,8 +476,8 @@
       "category": "CATS",
       "language": "EN",
       "statement": "How do cats land so quietly when jumping down from furniture?",
-      "options": ["Their bones are made of rubber", "Soft padded paws, flexible spines, and muscular legs absorb impact silently", "They glide using loose skin"],
-      "correctIndex": 1,
+      "options": ["Their bones are made of rubber", "They glide using loose skin", "Soft padded paws, flexible spines, and muscular legs absorb impact silently"],
+      "correctIndex": 2,
       "educationalTip": "Provide pet stairs for senior cats so jumping down doesn't strain aging joints."
     },
     {
@@ -500,8 +500,8 @@
       "category": "CATS",
       "language": "EN",
       "statement": "What does it mean if a cat suddenly stops using its litter box?",
-      "options": ["It is acting out of spite", "It may have a painful urinary tract issue, stress, or dislike the box's cleanliness or location", "It prefers carpeted floors"],
-      "correctIndex": 1,
+      "options": ["It is acting out of spite", "It prefers carpeted floors", "It may have a painful urinary tract issue, stress, or dislike the box's cleanliness or location"],
+      "correctIndex": 2,
       "educationalTip": "Never punish litter box accidents—rule out medical problems like cystitis with a vet right away."
     },
     {
@@ -516,24 +516,24 @@
       "category": "CATS",
       "language": "EN",
       "statement": "How does a cat's night vision compare to a human's?",
-      "options": ["Cats need only about one-sixth of the light humans need to see clearly", "Cats see in complete pitch darkness with zero light", "Cats have worse night vision than humans"],
-      "correctIndex": 0,
+      "options": ["Cats see in complete pitch darkness with zero light", "Cats need only about one-sixth of the light humans need to see clearly", "Cats have worse night vision than humans"],
+      "correctIndex": 1,
       "educationalTip": "Large corneas, vertical slit pupils, and the reflective tapetum lucidum maximize dim-light vision."
     },
     {
       "category": "CATS",
       "language": "EN",
       "statement": "What is 'bunting' vs 'allogrooming' between two bonded cats?",
-      "options": ["Fighting over territory", "Rubbing faces and licking each other's heads to build a shared colony scent and reinforce friendship", "Competing for food"],
-      "correctIndex": 1,
+      "options": ["Fighting over territory", "Competing for food", "Rubbing faces and licking each other's heads to build a shared colony scent and reinforce friendship"],
+      "correctIndex": 2,
       "educationalTip": "Cats that groom each other and sleep curled together share a true social bond."
     },
     {
       "category": "CATS",
       "language": "EN",
       "statement": "Why do cats love cardboard boxes so much?",
-      "options": ["They like eating cardboard", "Enclosed spaces lower stress hormones, provide warmth, and offer a safe ambush vantage point", "Cardboard sharpens teeth"],
-      "correctIndex": 1,
+      "options": ["Enclosed spaces lower stress hormones, provide warmth, and offer a safe ambush vantage point", "They like eating cardboard", "Cardboard sharpens teeth"],
+      "correctIndex": 0,
       "educationalTip": "Placing a simple cardboard box in a new room helps a shy or newly adopted cat feel secure quickly."
     },
     {
@@ -548,16 +548,16 @@
       "category": "CATS",
       "language": "EN",
       "statement": "Which cat breed is known as the 'Turkish swimming cat' because of its unusual fondness for water?",
-      "options": ["Turkish Van", "Exotic Shorthair", "Singapura"],
-      "correctIndex": 0,
+      "options": ["Exotic Shorthair", "Singapura", "Turkish Van"],
+      "correctIndex": 2,
       "educationalTip": "The Turkish Van's cashmere-like coat is naturally water-resistant."
     },
     {
       "category": "CATS",
       "language": "EN",
       "statement": "What should you do if a cat is hiding under the bed on its first day in a new home?",
-      "options": ["Drag it out to force cuddles", "Leave food, water, and a litter box nearby in that quiet room and let it emerge at its own pace", "Play loud music to distract it"],
-      "correctIndex": 1,
+      "options": ["Leave food, water, and a litter box nearby in that quiet room and let it emerge at its own pace", "Drag it out to force cuddles", "Play loud music to distract it"],
+      "correctIndex": 0,
       "educationalTip": "Letting a new cat control the pace of exploration builds deep, lasting trust."
     },
     {
@@ -572,8 +572,8 @@
       "category": "CATS",
       "language": "EN",
       "statement": "What is the function of the scent glands located on a cat's paws?",
-      "options": ["Cooling down during sprints", "Leaving territorial scent markers both when scratching and when kneading", "Lubricating claws"],
-      "correctIndex": 1,
+      "options": ["Cooling down during sprints", "Lubricating claws", "Leaving territorial scent markers both when scratching and when kneading"],
+      "correctIndex": 2,
       "educationalTip": "Scratching posts work best when placed in prominent social areas rather than hidden in a closet."
     },
     {
@@ -596,8 +596,8 @@
       "category": "CATS",
       "language": "EN",
       "statement": "What is a 'tabby' cat?",
-      "options": ["A specific purebred cat", "A coat pattern (striped, classic, spotted, or ticked) featuring an 'M' mark on the forehead", "A tailless cat"],
-      "correctIndex": 1,
+      "options": ["A specific purebred cat", "A tailless cat", "A coat pattern (striped, classic, spotted, or ticked) featuring an 'M' mark on the forehead"],
+      "correctIndex": 2,
       "educationalTip": "The tabby pattern is the ancestral camouflage coat of wildcats."
     },
     {
@@ -620,16 +620,16 @@
       "category": "CATS",
       "language": "EN",
       "statement": "Which small, curly-coated breed is nicknamed the 'pixie cat' or 'poodle cat' due to its large ears and wavy fur?",
-      "options": ["Devon Rex", "Norwegian Forest Cat", "British Shorthair"],
-      "correctIndex": 0,
+      "options": ["Norwegian Forest Cat", "British Shorthair", "Devon Rex"],
+      "correctIndex": 2,
       "educationalTip": "Devon Rex cats are famously social and love perching on their humans' shoulders."
     },
     {
       "category": "CATS",
       "language": "EN",
       "statement": "What does a cat's slow, low growl or hiss signify?",
-      "options": ["A friendly greeting", "A clear defensive warning asking you or another animal to back off", "Playfulness"],
-      "correctIndex": 1,
+      "options": ["A clear defensive warning asking you or another animal to back off", "A friendly greeting", "Playfulness"],
+      "correctIndex": 0,
       "educationalTip": "Hissing is not 'bad behavior'—it is a polite warning that helps prevent a physical fight."
     },
     {
@@ -644,64 +644,64 @@
       "category": "CATS",
       "language": "EN",
       "statement": "What is a 'TNR' (Trap-Neuter-Return) program for community stray cats?",
-      "options": ["Relocating all cats to shelters", "Humanely trapping feral/community cats, spaying/neutering and vaccinating them, and returning them to their territory", "Training stray cats for shows"],
-      "correctIndex": 1,
+      "options": ["Relocating all cats to shelters", "Training stray cats for shows", "Humanely trapping feral/community cats, spaying/neutering and vaccinating them, and returning them to their territory"],
+      "correctIndex": 2,
       "educationalTip": "TNR is the most humane and effective way to stabilize outdoor cat populations; a clipped ear tip identifies a neutered community cat."
     },
     {
       "category": "CATS",
       "language": "EN",
       "statement": "How many hours a day can a newborn kitten sleep?",
-      "options": ["8 hours", "Up to 20–22 hours", "12 hours"],
-      "correctIndex": 1,
+      "options": ["Up to 20–22 hours", "8 hours", "12 hours"],
+      "correctIndex": 0,
       "educationalTip": "Growth hormones are released during deep sleep, fueling rapid kitten development."
     },
     {
       "category": "CATS",
       "language": "EN",
       "statement": "Which sense helps cats detect subtle vibrations in the floor from approaching footsteps?",
-      "options": ["Mechanoreceptors in their sensitive paw pads and whiskers", "Their tail tip", "Their teeth"],
-      "correctIndex": 0,
+      "options": ["Their tail tip", "Mechanoreceptors in their sensitive paw pads and whiskers", "Their teeth"],
+      "correctIndex": 1,
       "educationalTip": "This vibration sensitivity explains why cats often know you are coming home before you open the door."
     },
     {
       "category": "CATS",
       "language": "EN",
       "statement": "What is 'pica' in cats?",
-      "options": ["Chasing laser pointers", "A compulsive behavior of chewing or eating non-food items like wool, plastic, or cardboard", "Sleeping in sunbeams"],
-      "correctIndex": 1,
+      "options": ["Chasing laser pointers", "Sleeping in sunbeams", "A compulsive behavior of chewing or eating non-food items like wool, plastic, or cardboard"],
+      "correctIndex": 2,
       "educationalTip": "Consult a vet if your cat eats non-food materials, as it can stem from stress, boredom, or nutritional gaps."
     },
     {
       "category": "CATS",
       "language": "EN",
       "statement": "Why should you always end a laser-pointer play session by tossing a physical toy or treat?",
-      "options": ["Because lasers run out of battery", "So the cat experiences the satisfaction of physically 'catching' prey rather than feeling frustrated", "To clean the floor"],
-      "correctIndex": 1,
+      "options": ["So the cat experiences the satisfaction of physically 'catching' prey rather than feeling frustrated", "Because lasers run out of battery", "To clean the floor"],
+      "correctIndex": 0,
       "educationalTip": "Catching a tangible toy completes the feline predatory sequence and keeps play rewarding."
     },
     {
       "category": "CATS",
       "language": "EN",
       "statement": "Which breed from Norway has a thick waterproof double coat and tufted ears adapted to snowy climates?",
-      "options": ["Norwegian Forest Cat", "Balinese", "Havana Brown"],
-      "correctIndex": 0,
+      "options": ["Balinese", "Norwegian Forest Cat", "Havana Brown"],
+      "correctIndex": 1,
       "educationalTip": "Longhaired cats benefit from gentle daily combing to prevent painful mats under the legs and behind the ears."
     },
     {
       "category": "CATS",
       "language": "EN",
       "statement": "What is the most reliable way to identify a lost indoor cat that slips outside?",
-      "options": ["A microchip registered with current contact details", "Calling its name once", "Hoping it remembers its address"],
-      "correctIndex": 0,
+      "options": ["Calling its name once", "Hoping it remembers its address", "A microchip registered with current contact details"],
+      "correctIndex": 2,
       "educationalTip": "Even strictly indoor cats should be microchipped in case a door or window is accidentally left open."
     },
     {
       "category": "CATS",
       "language": "EN",
       "statement": "What does a cat's pupil size reveal beyond light levels?",
-      "options": ["Nothing at all", "Wide dilated pupils in bright light often indicate high arousal—such as fear, excitement, or hunting focus", "Its exact age"],
-      "correctIndex": 1,
+      "options": ["Wide dilated pupils in bright light often indicate high arousal—such as fear, excitement, or hunting focus", "Nothing at all", "Its exact age"],
+      "correctIndex": 0,
       "educationalTip": "Dilated pupils paired with crouched posture mean your cat is either ready to pounce on a toy or feeling startled."
     },
     {
@@ -716,8 +716,8 @@
       "category": "CATS",
       "language": "EN",
       "statement": "What is the most rewarding part of earning a cat's affection?",
-      "options": ["Cats obey commands like soldiers", "Because cats choose their bonds freely, their purrs, slow blinks, and cuddles are genuine signs of trust", "Cats require zero care"],
-      "correctIndex": 1,
+      "options": ["Cats obey commands like soldiers", "Cats require zero care", "Because cats choose their bonds freely, their purrs, slow blinks, and cuddles are genuine signs of trust"],
+      "correctIndex": 2,
       "educationalTip": "Respecting a cat's boundaries turns you into their favorite safe person in the world!"
     },
     {
@@ -732,16 +732,16 @@
       "category": "CATS",
       "language": "EN",
       "statement": "Which large, plush British breed is famous for its round face, dense blue-gray coat, and calm, easygoing personality?",
-      "options": ["British Shorthair", "Cornish Rex", "Siamese"],
-      "correctIndex": 0,
+      "options": ["Cornish Rex", "British Shorthair", "Siamese"],
+      "correctIndex": 1,
       "educationalTip": "Calm breeds still need daily interactive play to stay mentally stimulated and maintain a healthy weight."
     },
     {
       "category": "CATS",
       "language": "EN",
       "statement": "Why do cats sometimes drink water by dipping a paw into the bowl and licking it off?",
-      "options": ["They forgot how to use their tongue", "To avoid touching their sensitive whiskers against narrow bowl edges or to gauge the water surface level", "To wash their claws"],
-      "correctIndex": 1,
+      "options": ["They forgot how to use their tongue", "To wash their claws", "To avoid touching their sensitive whiskers against narrow bowl edges or to gauge the water surface level"],
+      "correctIndex": 2,
       "educationalTip": "Switching to a wide, shallow ceramic bowl or pet water fountain often solves paw-dipping."
     },
     {
@@ -756,24 +756,24 @@
       "category": "CATS",
       "language": "EN",
       "statement": "Why do cats often bury their feces in a litter box, whereas dominant outdoor cats sometimes leave theirs uncovered?",
-      "options": ["Burying hides their scent from predators and dominant cats in the territory", "They dislike the smell of litter", "To exercise their front paws"],
-      "correctIndex": 0,
+      "options": ["They dislike the smell of litter", "Burying hides their scent from predators and dominant cats in the territory", "To exercise their front paws"],
+      "correctIndex": 1,
       "educationalTip": "Choose unscented, fine-grained clumping litter, as strong artificial perfumes can deter cats from using the box."
     },
     {
       "category": "CATS",
       "language": "EN",
       "statement": "Which cat breed has tightly curled, soft, wave-like fur (resembling corduroy) and large bat-like ears?",
-      "options": ["Cornish Rex", "Ragdoll", "Himalayan"],
-      "correctIndex": 0,
+      "options": ["Ragdoll", "Himalayan", "Cornish Rex"],
+      "correctIndex": 2,
       "educationalTip": "Rex breeds have very fine fur with little undercoat, so they love warm beds and cozy blankets."
     },
     {
       "category": "CATS",
       "language": "EN",
       "statement": "What is 'redirected aggression' in cats?",
-      "options": ["Attacking a toy mouse", "When a cat gets agitated by an outside trigger (like a stray cat through a window) and lashes out at a nearby person or housemate", "Purring loudly at dinner"],
-      "correctIndex": 1,
+      "options": ["When a cat gets agitated by an outside trigger (like a stray cat through a window) and lashes out at a nearby person or housemate", "Attacking a toy mouse", "Purring loudly at dinner"],
+      "correctIndex": 0,
       "educationalTip": "Never try to pick up or comfort an agitated cat right away—give it quiet time alone in a dim room to calm down."
     },
     {
@@ -788,16 +788,16 @@
       "category": "CATS",
       "language": "EN",
       "statement": "Why is sudden weight loss or increased thirst in an older cat an important reason to visit the vet?",
-      "options": ["It just means the cat is exercising more", "They are common early signs of treatable senior conditions like hyperthyroidism, diabetes, or kidney disease", "Cats naturally stop drinking water with age"],
-      "correctIndex": 1,
+      "options": ["It just means the cat is exercising more", "Cats naturally stop drinking water with age", "They are common early signs of treatable senior conditions like hyperthyroidism, diabetes, or kidney disease"],
+      "correctIndex": 2,
       "educationalTip": "Senior cats (age 10+) benefit from biannual vet exams and bloodwork to catch age-related issues early."
     },
     {
       "category": "CATS",
       "language": "EN",
       "statement": "What is the safest way to introduce two unfamiliar adult cats in the same home?",
-      "options": ["Put them face-to-face in the same room immediately", "Start with scent swapping in separate rooms, then visual contact through a baby gate, and finally supervised short visits", "Lock them in a carrier together"],
-      "correctIndex": 1,
+      "options": ["Start with scent swapping in separate rooms, then visual contact through a baby gate, and finally supervised short visits", "Put them face-to-face in the same room immediately", "Lock them in a carrier together"],
+      "correctIndex": 0,
       "educationalTip": "A slow, positive introduction over 1–3 weeks prevents territorial fear and sets the stage for peaceful coexistence."
     }
   ]

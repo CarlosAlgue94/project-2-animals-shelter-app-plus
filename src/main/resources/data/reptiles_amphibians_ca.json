@@ -4,15 +4,23 @@
       "category": "REPTILES_AMPHIBIANS",
       "language": "CA",
       "statement": "Què significa que els rèptils i amfibis són animals 'ectoterms' (de sang freda)?",
-      "options": ["Que la seva sang sempre està glaçada", "Que depenen de fonts de calor externes i gradients tèrmics al seu entorn per regular la temperatura corporal", "Que no tenen cor"],
-      "correctIndex": 1,
+      "options": [
+        "Que depenen de fonts de calor externes i gradients tèrmics al seu entorn per regular la temperatura corporal",
+        "Que la seva sang sempre està glaçada",
+        "Que no tenen cor"
+      ],
+      "correctIndex": 0,
       "educationalTip": "Proporciona sempre un gradient tèrmic (una zona càlida d'assolellament i una zona fresca de refugi) perquè puguin termoregular-se."
     },
     {
       "category": "REPTILES_AMPHIBIANS",
       "language": "CA",
       "statement": "Per què els rèptils diürns com els dragons barbuts i les tortugues de terra necessiten il·luminació UVB especialitzada?",
-      "options": ["Perquè els brillin les escates", "Els raigs UVB els permeten sintetitzar vitamina D3, indispensable per absorbir el calci i prevenir la malaltia òssia metabòlica", "Per evitar que s'evapori l'aigua"],
+      "options": [
+        "Perquè els brillin les escates",
+        "Els raigs UVB els permeten sintetitzar vitamina D3, indispensable per absorbir el calci i prevenir la malaltia òssia metabòlica",
+        "Per evitar que s'evapori l'aigua"
+      ],
       "correctIndex": 1,
       "educationalTip": "Substitueix les bombetes o tubs UVB cada 6–12 mesos segons el fabricant, encara que continuïn emetent llum visible."
     },
@@ -20,23 +28,35 @@
       "category": "REPTILES_AMPHIBIANS",
       "language": "CA",
       "statement": "Per què l'aigua de l'aixeta s'ha de tractar amb un condicionador anticlor abans d'usar-la per a granotes, salamandres o axolots?",
-      "options": ["Perquè l'aigua de l'aixeta no té oxigen", "El clor i les cloramines s'absorbeixen ràpidament a través de la pell permeable dels amfibis i són tòxics", "Els amfibis només beuen aigua destil·lada"],
-      "correctIndex": 1,
+      "options": [
+        "Perquè l'aigua de l'aixeta no té oxigen",
+        "Els amfibis només beuen aigua destil·lada",
+        "El clor i les cloramines s'absorbeixen ràpidament a través de la pell permeable dels amfibis i són tòxics"
+      ],
+      "correctIndex": 2,
       "educationalTip": "Els amfibis respiren i absorbeixen aigua directament per la pell: no facis servir mai aigua sense tractar ni sabons prop d'ells."
     },
     {
       "category": "REPTILES_AMPHIBIANS",
       "language": "CA",
       "statement": "Què és la 'Malaltia Òssia Metabòlica' (MOM / MBD) en rèptils en captivitat?",
-      "options": ["Un fong contagiós de la pell", "Un debilitament i deformació dolorosa dels ossos causada per manca de llum UVB, vitamina D3 o calci a la dieta", "El creixement normal de la closca"],
-      "correctIndex": 1,
+      "options": [
+        "Un debilitament i deformació dolorosa dels ossos causada per manca de llum UVB, vitamina D3 o calci a la dieta",
+        "Un fong contagiós de la pell",
+        "El creixement normal de la closca"
+      ],
+      "correctIndex": 0,
       "educationalTip": "Empolvorar els insectes amb calci i oferir il·luminació UVB adequada prevé aquesta malaltia."
     },
     {
       "category": "REPTILES_AMPHIBIANS",
       "language": "CA",
       "statement": "Per què els veterinaris d'exòtics desaconsellen fermament les 'pedres calefactores' elèctriques endollables?",
-      "options": ["Perquè els rèptils tenen por de les pedres", "Escalfen de manera desigual i sense termòstat fiable, provocant sovint cremades tèrmiques greus al ventre de l'animal", "Perquè gasten massa electricitat"],
+      "options": [
+        "Perquè els rèptils tenen por de les pedres",
+        "Escalfen de manera desigual i sense termòstat fiable, provocant sovint cremades tèrmiques greus al ventre de l'animal",
+        "Perquè gasten massa electricitat"
+      ],
       "correctIndex": 1,
       "educationalTip": "Fes servir làmpades de calor superiors o mantes tèrmiques externes connectades sempre a un termòstat."
     },
@@ -44,23 +64,35 @@
       "category": "REPTILES_AMPHIBIANS",
       "language": "CA",
       "statement": "Què és l''ècdisi' en serps, llangardaixos i amfibis?",
-      "options": ["Hivernar sota terra", "La muda natural de la capa externa de la pell a mesura que l'animal creix", "Pondre ous"],
-      "correctIndex": 1,
+      "options": [
+        "Hivernar sota terra",
+        "Pondre ous",
+        "La muda natural de la capa externa de la pell a mesura que l'animal creix"
+      ],
+      "correctIndex": 2,
       "educationalTip": "Oferir un refugi humit amb molsa esfagne humida ajuda els rèptils a mudar netament sense restes enganxades als dits ni a la cua."
     },
     {
       "category": "REPTILES_AMPHIBIANS",
       "language": "CA",
       "statement": "Quina característica fa únic l'axolot mexicà (Ambystoma mexicanum) respecte a la majoria de salamandres?",
-      "options": ["Viu en deserts secs", "Presenta neotènia: conserva les brànquies externes plomoses i la vida aquàtica en edat adulta sense fer metamorfosi terrestre", "Té escates com una serp"],
-      "correctIndex": 1,
+      "options": [
+        "Presenta neotènia: conserva les brànquies externes plomoses i la vida aquàtica en edat adulta sense fer metamorfosi terrestre",
+        "Viu en deserts secs",
+        "Té escates com una serp"
+      ],
+      "correctIndex": 0,
       "educationalTip": "Els axolots necessiten aigua fresca, neta i sense clor (16–18 °C) i fons llis o sorra molt fina perquè no s'empassin grava."
     },
     {
       "category": "REPTILES_AMPHIBIANS",
       "language": "CA",
       "statement": "Per què no s'ha d'agafar MAI un gec o un llangardaix per la cua?",
-      "options": ["Perquè tenen la cua verinosa", "Molts llangardaixos realitzen 'autotomia caudal': desprenen la cua com a defensa davant depredadors", "Perquè canvien de color per sempre"],
+      "options": [
+        "Perquè tenen la cua verinosa",
+        "Molts llangardaixos realitzen 'autotomia caudal': desprenen la cua com a defensa davant depredadors",
+        "Perquè canvien de color per sempre"
+      ],
       "correctIndex": 1,
       "educationalTip": "Recull sempre els llangardaixos suaument per sota del cos en lloc d'agafar-los des de dalt."
     },
@@ -68,23 +100,35 @@
       "category": "REPTILES_AMPHIBIANS",
       "language": "CA",
       "statement": "Com ajuda la 'llengua bífida' d'una serp a orientar-se i caçar?",
-      "options": ["Tastant sabors dolços", "Recollint partícules d'olor de l'aire i portant-les a l'òrgan de Jacobson al paladar per detectar la direcció de l'olor", "Picant les preses"],
-      "correctIndex": 1,
+      "options": [
+        "Tastant sabors dolços",
+        "Picant les preses",
+        "Recollint partícules d'olor de l'aire i portant-les a l'òrgan de Jacobson al paladar per detectar la direcció de l'olor"
+      ],
+      "correctIndex": 2,
       "educationalTip": "Treure la llengua ràpidament indica que la serp està explorant activament i captant informació olfactiva."
     },
     {
       "category": "REPTILES_AMPHIBIANS",
       "language": "CA",
       "statement": "Per què els ulls de les serps es tornen de color blau lletós o tèrbol durant uns dies abans de mudar la pell?",
-      "options": ["Perquè es queden cegues per sempre", "S'acumula líquid sota l'escata ocular vella ('espectacle') per estovar-la abans de la muda", "Perquè tenen cataractes"],
-      "correctIndex": 1,
+      "options": [
+        "S'acumula líquid sota l'escata ocular vella ('espectacle') per estovar-la abans de la muda",
+        "Perquè es queden cegues per sempre",
+        "Perquè tenen cataractes"
+      ],
+      "correctIndex": 0,
       "educationalTip": "Evita manipular una serp mentre té els ulls tèrbols: hi veu poc i se sent vulnerable."
     },
     {
       "category": "REPTILES_AMPHIBIANS",
       "language": "CA",
       "statement": "Què expressa un dragó barbut quan mou lentament una pota davantera fent cercles a l'aire ('arm waving')?",
-      "options": ["Que neda a l'aire", "Submissió pacífica o salutació per indicar que no busca conflicte", "Que té gana de fruita"],
+      "options": [
+        "Que neda a l'aire",
+        "Submissió pacífica o salutació per indicar que no busca conflicte",
+        "Que té gana de fruita"
+      ],
       "correctIndex": 1,
       "educationalTip": "En canvi, moure el cap amunt i avall ràpidament i inflar la barba negra indica dominància, territorialitat o estrès."
     },
@@ -92,15 +136,23 @@
       "category": "REPTILES_AMPHIBIANS",
       "language": "CA",
       "statement": "Per què no s'ha de confiar MAI en la llum solar que entra a través d'una finestra de vidre com a font d'UVB per a un rèptil?",
-      "options": ["Perquè fa massa claror", "El vidre estàndard filtra gairebé el 100% dels raigs UVB mentre reté una calor perillosa", "El vidre converteix els UVB en raigs X"],
-      "correctIndex": 1,
+      "options": [
+        "Perquè fa massa claror",
+        "El vidre converteix els UVB en raigs X",
+        "El vidre estàndard filtra gairebé el 100% dels raigs UVB mentre reté una calor perillosa"
+      ],
+      "correctIndex": 2,
       "educationalTip": "No posis mai un terrari de vidre a ple sol d'una finestra: fa efecte hivernacle i pot causar un cop de calor mortal."
     },
     {
       "category": "REPTILES_AMPHIBIANS",
       "language": "CA",
       "statement": "Quina és la diferència bàsica entre una tortuga de terra i una tortuga aquàtica?",
-      "options": ["Les de terra són herbívores terrestres amb potes robustes, mentre que les aquàtiques tenen membranes interdigitals i passen gran part del temps a l'aigua", "Les de terra no tenen closca", "Les aquàtiques escupen foc"],
+      "options": [
+        "Les de terra són herbívores terrestres amb potes robustes, mentre que les aquàtiques tenen membranes interdigitals i passen gran part del temps a l'aigua",
+        "Les de terra no tenen closca",
+        "Les aquàtiques escupen foc"
+      ],
       "correctIndex": 0,
       "educationalTip": "No posis mai una tortuga de terra en aigua fonda: a diferència de les aquàtiques, no saben nedar i es poden ofegar."
     },
@@ -108,7 +160,11 @@
       "category": "REPTILES_AMPHIBIANS",
       "language": "CA",
       "statement": "Quants anys poden viure moltes tortugues mediterrànies (com la tortuga mediterrània o la mora) en captivitat?",
-      "options": ["De 5 a 8 anys", "De 50 a 80 anys o més", "De 10 a 12 anys"],
+      "options": [
+        "De 5 a 8 anys",
+        "De 50 a 80 anys o més",
+        "De 10 a 12 anys"
+      ],
       "correctIndex": 1,
       "educationalTip": "Les tortugues sovint viuen més que els seus primers cuidadors: adoptar-ne una implica planificar la seva cura durant dècades."
     },
@@ -116,15 +172,23 @@
       "category": "REPTILES_AMPHIBIANS",
       "language": "CA",
       "statement": "Què és el 'gut-loading' (càrrega intestinal) dels insectes d'aliment (grills, paneroles dubia, tenebris)?",
-      "options": ["Congelar els insectes", "Alimentar els insectes amb verdures nutritives i dieta rica en calci 24 hores abans d'oferir-los al rèptil o amfibi", "Pintar els insectes de colors"],
-      "correctIndex": 1,
+      "options": [
+        "Congelar els insectes",
+        "Pintar els insectes de colors",
+        "Alimentar els insectes amb verdures nutritives i dieta rica en calci 24 hores abans d'oferir-los al rèptil o amfibi"
+      ],
+      "correctIndex": 2,
       "educationalTip": "Uns insectes ben nodrits transfereixen vitamines i minerals essencials directament a les mascotes insectívores."
     },
     {
       "category": "REPTILES_AMPHIBIANS",
       "language": "CA",
       "statement": "Quina característica distingeix els gecs lleopard de la majoria d'altres espècies de gecs?",
-      "options": ["Tenen parpelles mòbils (poden parpellejar i tancar els ulls per dormir) i no tenen làmines adhesives per enfilar-se pel vidre", "Viuen sota l'aigua", "Volen entre els arbres"],
+      "options": [
+        "Tenen parpelles mòbils (poden parpellejar i tancar els ulls per dormir) i no tenen làmines adhesives per enfilar-se pel vidre",
+        "Viuen sota l'aigua",
+        "Volen entre els arbres"
+      ],
       "correctIndex": 0,
       "educationalTip": "Els gecs lleopard són llangardaixos terrestres crepusculars que emmagatzemen reserves de greix a la seva cua gruixuda."
     },
@@ -132,7 +196,11 @@
       "category": "REPTILES_AMPHIBIANS",
       "language": "CA",
       "statement": "Per què s'han de rentar SEMPRE les mans abans i després de manipular amfibis com granotes o salamandres?",
-      "options": ["Per escalfar-se les mans", "Els greixos, cremes i sabons de la pell humana danyen la pell porosa dels amfibis, i rèptils/amfibis poden portar bacteris Salmonella", "Per fer-los relliscosos"],
+      "options": [
+        "Per escalfar-se les mans",
+        "Els greixos, cremes i sabons de la pell humana danyen la pell porosa dels amfibis, i rèptils/amfibis poden portar bacteris Salmonella",
+        "Per fer-los relliscosos"
+      ],
       "correctIndex": 1,
       "educationalTip": "Manipula els amfibis el mínim possible i només amb les mans netes mullades amb aigua sense clor o guants de nitril sense talc."
     },
@@ -140,23 +208,35 @@
       "category": "REPTILES_AMPHIBIANS",
       "language": "CA",
       "statement": "Què és el 'piramidisme' en tortugues de terra en captivitat?",
-      "options": ["Construir piràmides de sorra", "Creixement anormal en forma de piràmide de les plaques de la closca causat per baixa humitat crònica, deshidratació o dieta inadequada", "Envelliment normal"],
-      "correctIndex": 1,
+      "options": [
+        "Construir piràmides de sorra",
+        "Envelliment normal",
+        "Creixement anormal en forma de piràmide de les plaques de la closca causat per baixa humitat crònica, deshidratació o dieta inadequada"
+      ],
+      "correctIndex": 2,
       "educationalTip": "Oferir microclimes humits, banys tebis poc profunds regulars i herbes silvestres riques en fibra afavoreix una closca llisa."
     },
     {
       "category": "REPTILES_AMPHIBIANS",
       "language": "CA",
       "statement": "Per què és perillós alimentar rèptils i amfibis amb insectes capturats al jardí o al camp (com lluernes)?",
-      "options": ["Perquè són massa ràpids", "Poden contenir pesticides, paràsits o toxines naturals: les lluernes són mortalment tòxiques per als dragons barbuts i llangardaixos", "Els rèptils tenen al·lèrgia a l'exterior"],
-      "correctIndex": 1,
+      "options": [
+        "Poden contenir pesticides, paràsits o toxines naturals: les lluernes són mortalment tòxiques per als dragons barbuts i llangardaixos",
+        "Perquè són massa ràpids",
+        "Els rèptils tenen al·lèrgia a l'exterior"
+      ],
+      "correctIndex": 0,
       "educationalTip": "Aconsegueix sempre insectes d'aliment criats en captivitat de proveïdors fiables."
     },
     {
       "category": "REPTILES_AMPHIBIANS",
       "language": "CA",
       "statement": "Com s'enfilen els gecs crestats (Correlophus ciliatus) per vidres verticals llisos i branques?",
-      "options": ["Amb urpes afilades d'àguila", "Mitjançant estructures microscòpiques (setes) als dits que generen adhesió molecular de van der Waals", "Segregant cola enganxosa"],
+      "options": [
+        "Amb urpes afilades d'àguila",
+        "Mitjançant estructures microscòpiques (setes) als dits que generen adhesió molecular de van der Waals",
+        "Segregant cola enganxosa"
+      ],
       "correctIndex": 1,
       "educationalTip": "Els gecs crestats són arborícoles de Nova Caledònia i necessiten terraris alts amb branques, fullatge i dieta completa per a gecs."
     },
@@ -164,23 +244,35 @@
       "category": "REPTILES_AMPHIBIANS",
       "language": "CA",
       "statement": "Per què s'ha d'evitar la sorra càlcica solta ('calci-sand') com a substrat per a gecs lleopard i dragons barbuts?",
-      "options": ["Perquè fa olor de menta", "Poden llepar-la o ingerir-la accidentalment en caçar insectes, provocant obstruccions intestinals mortals", "Es fon sota les làmpades"],
-      "correctIndex": 1,
+      "options": [
+        "Perquè fa olor de menta",
+        "Es fon sota les làmpades",
+        "Poden llepar-la o ingerir-la accidentalment en caçar insectes, provocant obstruccions intestinals mortals"
+      ],
+      "correctIndex": 2,
       "educationalTip": "Fes servir substrats segurs com rajola de pissarra rugosa, paper absorbent o mescles naturalistes ben estudiades."
     },
     {
       "category": "REPTILES_AMPHIBIANS",
       "language": "CA",
       "statement": "Què és la 'brumació' en els rèptils?",
-      "options": ["Mudar les dents", "Un període de repòs hivernal en rèptils de climes temperats on baixen el metabolisme, el ritme cardíac i la gana pel fred", "Canviar el dibuix de la pell"],
-      "correctIndex": 1,
+      "options": [
+        "Un període de repòs hivernal en rèptils de climes temperats on baixen el metabolisme, el ritme cardíac i la gana pel fred",
+        "Mudar les dents",
+        "Canviar el dibuix de la pell"
+      ],
+      "correctIndex": 0,
       "educationalTip": "Fes revisar sempre el rèptil per un veterinari d'exòtics abans d'una brumació: un animal malalt o amb paràsits no ha de brumar."
     },
     {
       "category": "REPTILES_AMPHIBIANS",
       "language": "CA",
       "statement": "Per què NO s'han de donar rosegadors vius a les serps quan hi ha preses descongelades disponibles?",
-      "options": ["Els rosegadors vius tenen pitjor gust", "Un ratolí o rata espantat pot mossegar greument els ulls, el musell o la columna de la serp", "Les serps només mengen carn cuita"],
+      "options": [
+        "Els rosegadors vius tenen pitjor gust",
+        "Un ratolí o rata espantat pot mossegar greument els ulls, el musell o la columna de la serp",
+        "Les serps només mengen carn cuita"
+      ],
       "correctIndex": 1,
       "educationalTip": "Descongela les preses en aigua tèbia i ofereix-les amb pinces llargues per protegir tant la serp com els teus dits."
     },
@@ -188,23 +280,35 @@
       "category": "REPTILES_AMPHIBIANS",
       "language": "CA",
       "statement": "Quins són els dos motius principals pels quals els camaleons necessiten terraris de malla ventilada en lloc de peixeres tancades de vidre?",
-      "options": ["Odien veure el seu reflex", "Són molt propensos a infeccions respiratòries en aire estancat i beuen gotes d'aigua de les fulles en lloc de bols", "El vidre bloqueja el canvi de color"],
-      "correctIndex": 1,
+      "options": [
+        "Odien veure el seu reflex",
+        "El vidre bloqueja el canvi de color",
+        "Són molt propensos a infeccions respiratòries en aire estancat i beuen gotes d'aigua de les fulles en lloc de bols"
+      ],
+      "correctIndex": 2,
       "educationalTip": "Els sistemes de pluja automàtica o degotejadors sobre plantes naturals segures garanteixen la seva hidratació."
     },
     {
       "category": "REPTILES_AMPHIBIANS",
       "language": "CA",
       "statement": "Per què la closca d'una tortuga es considera una part viva del seu esquelet?",
-      "options": ["És només una motxilla extraïble", "Està fusionada directament amb la columna vertebral i les costelles, amb nervis i reg sanguini sota les plaques de queratina", "Està feta de fang sec"],
-      "correctIndex": 1,
+      "options": [
+        "Està fusionada directament amb la columna vertebral i les costelles, amb nervis i reg sanguini sota les plaques de queratina",
+        "És només una motxilla extraïble",
+        "Està feta de fang sec"
+      ],
+      "correctIndex": 0,
       "educationalTip": "No foradis, pintis ni envernissis mai la closca d'una tortuga: qualsevol dany provoca dolor i infeccions greus."
     },
     {
       "category": "REPTILES_AMPHIBIANS",
       "language": "CA",
       "statement": "Què significa que una pitó bola (Python regius) s'enrotlli formant una esfera compacta amb el cap amagat a dins?",
-      "options": ["Que es prepara per atacar", "És una postura defensiva tímida i no agressiva quan se sent nerviosa o insegura", "Que fa exercici muscular"],
+      "options": [
+        "Que es prepara per atacar",
+        "És una postura defensiva tímida i no agressiva quan se sent nerviosa o insegura",
+        "Que fa exercici muscular"
+      ],
       "correctIndex": 1,
       "educationalTip": "Deixa la pitó tranquil·la dins d'un amagatall ajustat perquè recuperi la sensació de seguretat."
     },
@@ -212,23 +316,35 @@
       "category": "REPTILES_AMPHIBIANS",
       "language": "CA",
       "statement": "Per què les tortugues aquàtiques com les d'orelles vermelles necessiten aquaris molt grans i filtració potent?",
-      "options": ["Generen molts residus a l'aigua i creixen força (20–30 cm), necessitant uns 38 litres d'aigua per cada 2,5 cm de closca", "Neden a 100 km/h", "Respiren per brànquies"],
-      "correctIndex": 0,
+      "options": [
+        "Neden a 100 km/h",
+        "Respiren per brànquies",
+        "Generen molts residus a l'aigua i creixen força (20–30 cm), necessitant uns 38 litres d'aigua per cada 2,5 cm de closca"
+      ],
+      "correctIndex": 2,
       "educationalTip": "També necessiten una plataforma completament seca sota làmpada de calor i UVB per eixugar del tot la closca."
     },
     {
       "category": "REPTILES_AMPHIBIANS",
       "language": "CA",
       "statement": "Per què s'ha d'esperar 48 hores després d'alimentar una serp abans de manipular-la?",
-      "options": ["Perquè tenen son", "Manipular una serp amb l'estómac ple pot provocar regurgitació per estrès, cosa que danya el seu esòfag", "Canvia el color de les escates"],
-      "correctIndex": 1,
+      "options": [
+        "Manipular una serp amb l'estómac ple pot provocar regurgitació per estrès, cosa que danya el seu esòfag",
+        "Perquè tenen son",
+        "Canvia el color de les escates"
+      ],
+      "correctIndex": 0,
       "educationalTip": "Deixa que la serp digereixi tranquil·la al seu refugi càlid durant almenys dos dies sencers després de menjar."
     },
     {
       "category": "REPTILES_AMPHIBIANS",
       "language": "CA",
       "statement": "Què és l''estomatitis infecciosa' (mouth rot) en els rèptils?",
-      "options": ["Perdre les dents de llet", "Una infecció bacteriana de les genives i la boca que causa inflamació, pus o rebuig del menjar, sovint per estrès o fred", "Un canvi normal de color"],
+      "options": [
+        "Perdre les dents de llet",
+        "Una infecció bacteriana de les genives i la boca que causa inflamació, pus o rebuig del menjar, sovint per estrès o fred",
+        "Un canvi normal de color"
+      ],
       "correctIndex": 1,
       "educationalTip": "Mantén temperatures i higiene correctes i acudeix al veterinari d'exòtics si notes inflamació a la boca."
     },
@@ -236,23 +352,35 @@
       "category": "REPTILES_AMPHIBIANS",
       "language": "CA",
       "statement": "Com funciona realment el canvi ràpid de color d'un camaleó?",
-      "options": ["Copiant qualsevol paper pintat", "Expandint o contraient cèl·lules pigmentàries i nanocristalls (iridòfors) de la pell segons l'estat d'ànim, temperatura, llum i comunicació", "Menjant insectes de colors"],
-      "correctIndex": 1,
+      "options": [
+        "Copiant qualsevol paper pintat",
+        "Menjant insectes de colors",
+        "Expandint o contraient cèl·lules pigmentàries i nanocristalls (iridòfors) de la pell segons l'estat d'ànim, temperatura, llum i comunicació"
+      ],
+      "correctIndex": 2,
       "educationalTip": "Els colors foscos i apagats en un camaleó solen indicar estrès, fred o malaltia."
     },
     {
       "category": "REPTILES_AMPHIBIANS",
       "language": "CA",
       "statement": "Per què molts amfibis tenen dues etapes vitals diferenciades (com capgròs i granota)?",
-      "options": ["Perquè s'avorreixen de l'aigua", "La metamorfosi permet passar d'una larva aquàtica amb brànquies a un adult terrestre o semiaquàtic amb pulmons i respiració cutània", "Perquè muden els ossos"],
-      "correctIndex": 1,
-      "educationalTip": "Amfibi significa 'doble vida', reflectint la seva dependència d'hàbitats aquàtics nets i terrestres humits."
+      "options": [
+        "La metamorfosi permet passar d'una larva aquàtica amb brànquies a un adult terrestre o semiaquàtic amb pulmons i respiració cutània",
+        "Perquè s'avorreixen de l'aigua",
+        "Perquè muden els ossos"
+      ],
+      "correctIndex": 0,
+      "educationalTip": "Amfibi significa 'doble vida', reflectint la seva dependència d'hàbitats aquáticos nets i terrestres humits."
     },
     {
       "category": "REPTILES_AMPHIBIANS",
       "language": "CA",
       "statement": "Què has de fer si un gec crestat desprèn la cua?",
-      "options": ["Intentar enganxar-li de nou", "Mantenir el terrari molt net (amb paper absorbent) mentre cicatritza, sabent que els gecs crestats NO regeneren la cua", "Deixar d'alimentar-lo"],
+      "options": [
+        "Intentar enganxar-li de nou",
+        "Mantenir el terrari molt net (amb paper absorbent) mentre cicatritza, sabent que els gecs crestats NO regeneren la cua",
+        "Deixar d'alimentar-lo"
+      ],
       "correctIndex": 1,
       "educationalTip": "A diferència dels gecs lleopard, els gecs crestats viuen perfectament sans i àgils sense regenerar la cua."
     },
@@ -260,23 +388,35 @@
       "category": "REPTILES_AMPHIBIANS",
       "language": "CA",
       "statement": "Per què tot dispositiu de calefacció d'un terrari ha d'estar controlat per un termòstat?",
-      "options": ["Per estalviar piles", "Les mantes i làmpades sense regular es poden sobreescalfar en dies càlids i causar cremades greus o cops de calor", "Per canviar el color de la llum"],
-      "correctIndex": 1,
+      "options": [
+        "Per estalviar piles",
+        "Per canviar el color de la llum",
+        "Les mantes i làmpades sense regular es poden sobreescalfar en dies càlids i causar cremades greus o cops de calor"
+      ],
+      "correctIndex": 2,
       "educationalTip": "Fes servir termòmetres i higròmetres digitals amb sonda tant a la zona càlida com a la freda."
     },
     {
       "category": "REPTILES_AMPHIBIANS",
       "language": "CA",
       "statement": "Com evoluciona la dieta d'un dragó barbut de cria a adult?",
-      "options": ["100% grills tota la vida", "Les cries mengen sobretot insectes (~70–80%) per créixer, mentre que els adults passen a menjar sobretot fulles verdes i verdures (~70–80%)", "Només pa amb llet"],
-      "correctIndex": 1,
+      "options": [
+        "Les cries mengen sobretot insectes (~70–80%) per créixer, mentre que els adults passen a menjar sobretot fulles verdes i verdures (~70–80%)",
+        "100% grills tota la vida",
+        "Només pa amb llet"
+      ],
+      "correctIndex": 0,
       "educationalTip": "Fulles segures per a dragons barbuts inclouen escarola, fulles de dent de lleó, canonge, nap i carbassó."
     },
     {
       "category": "REPTILES_AMPHIBIANS",
       "language": "CA",
       "statement": "Per què els rèptils i amfibis capturats de la natura són una mala opció en comparació amb els criats en captivitat?",
-      "options": ["Els criats en captivitat són més dòcils", "Els animals silvestres pateixen estrès extrem, porten molts paràsits, s'adapten malament i es malmeten els ecosistemes", "Els silvestres no mengen mai"],
+      "options": [
+        "Els criats en captivitat són més dòcils",
+        "Els animals silvestres pateixen estrès extrem, porten molts paràsits, s'adapten malament i es malmeten els ecosistemes",
+        "Els silvestres no mengen mai"
+      ],
       "correctIndex": 1,
       "educationalTip": "Tria sempre animals criats en captivitat de forma ètica o adopta a través de protectores d'exòtics."
     },
@@ -284,23 +424,35 @@
       "category": "REPTILES_AMPHIBIANS",
       "language": "CA",
       "statement": "Què és la 'necrosi de la cua' (tail rot) en llangardaixos com dragons barbuts i gecs?",
-      "options": ["Una muda normal", "Enfosquiment i assecament de la punta de la cua causat per restes de muda que tallen la circulació o per una mossegada", "Moure la cua content"],
-      "correctIndex": 1,
+      "options": [
+        "Una muda normal",
+        "Moure la cua content",
+        "Enfosquiment i assecament de la punta de la cua causat per restes de muda que tallen la circulació o per una mossegada"
+      ],
+      "correctIndex": 2,
       "educationalTip": "Revisa sempre els dits i la punta de la cua després de cada muda per comprovar que no queden anells de pell vella."
     },
     {
       "category": "REPTILES_AMPHIBIANS",
       "language": "CA",
       "statement": "Per què les serps del blat de moro (Pantherophis guttatus) són populars entre cuidadors principiants responsables?",
-      "options": ["Perquè són diminutes com cucs de terra", "Són colúbrids dòcils, resistents, criats en captivitat, amb necessitats tèrmiques senzilles i bona gana", "Perquè mengen verdures"],
-      "correctIndex": 1,
+      "options": [
+        "Són colúbrids dòcils, resistents, criats en captivitat, amb necessitats tèrmiques senzilles i bona gana",
+        "Perquè són diminutes com cucs de terra",
+        "Perquè mengen verdures"
+      ],
+      "correctIndex": 0,
       "educationalTip": "Les serps del blat de moro són grans escapistes: assegura sempre la tapa del terrari amb tanques de seguretat."
     },
     {
       "category": "REPTILES_AMPHIBIANS",
       "language": "CA",
       "statement": "Com s'empassen les granotes les preses grans?",
-      "options": ["Mastegant amb queixals", "Retraient els globus oculars cap al paladar per ajudar a empènyer l'aliment cap a la gola", "Dissolent el menjar fora del cos"],
+      "options": [
+        "Mastegant amb queixals",
+        "Retraient els globus oculars cap al paladar per ajudar a empènyer l'aliment cap a la gola",
+        "Dissolent el menjar fora del cos"
+      ],
       "correctIndex": 1,
       "educationalTip": "Veure una granota parpellejar fort en empassar mostra aquesta curiosa adaptació anatòmica!"
     },
@@ -308,23 +460,35 @@
       "category": "REPTILES_AMPHIBIANS",
       "language": "CA",
       "statement": "Per què la 'podridura de la closca' (shell rot) és un risc per a tortugues aquàtiques i d'ambients humits?",
-      "options": ["Perquè la closca es dissol amb la pluja", "Es desenvolupen infeccions bacterianes o fúngiques quan no tenen una zona seca per assecar-se o viuen sobre substrat brut i mullat", "Passa per menjar pastanagues"],
-      "correctIndex": 1,
+      "options": [
+        "Perquè la closca es dissol amb la pluja",
+        "Passa per menjar pastanagues",
+        "Es desenvolupen infeccions bacterianes o fúngiques quan no tenen una zona seca per assecar-se o viuen sobre substrat brut i mullat"
+      ],
+      "correctIndex": 2,
       "educationalTip": "Una plataforma càlida completament seca i aigua neta filtrada mantenen sana la closca."
     },
     {
       "category": "REPTILES_AMPHIBIANS",
       "language": "CA",
       "statement": "Per què no s'ha de posar MAI grava d'aquari més petita que el cap d'un axolot al seu tanc?",
-      "options": ["Perquè tenyeix l'aigua de verd", "Els axolots cacen per succió i s'empassen pedretes fàcilment, provocant obstruccions intestinals mortals", "La grava els ratlla les brànquies"],
-      "correctIndex": 1,
+      "options": [
+        "Els axolots cacen per succió i s'empassen pedretes fàcilment, provocant obstruccions intestinals mortals",
+        "Perquè tenyeix l'aigua de verd",
+        "La grava els ratlla les brànquies"
+      ],
+      "correctIndex": 0,
       "educationalTip": "Fes servir fons de vidre nu, còdols grans més grossos que el seu cap o sorra molt fina."
     },
     {
       "category": "REPTILES_AMPHIBIANS",
       "language": "CA",
       "statement": "Què és el 'tercer ull' (ull parietal) situat a la part superior del cap dels dragons barbuts, iguanes i molts llangardaixos?",
-      "options": ["Un ull de recanvi per llegir", "Un òrgan fotosensible que detecta ombres de depredadors aeris i regula els ritmes circadians i l'assolellament", "Una banya per lluitar"],
+      "options": [
+        "Un ull de recanvi per llegir",
+        "Un òrgan fotosensible que detecta ombres de depredadors aeris i regula els ritmes circadians i l'assolellament",
+        "Una banya per lluitar"
+      ],
       "correctIndex": 1,
       "educationalTip": "Evita acostar la mà directament des de dalt d'un llangardaix: fer ombra sobre l'ull parietal activa el reflex de fugida."
     },
@@ -332,23 +496,35 @@
       "category": "REPTILES_AMPHIBIANS",
       "language": "CA",
       "statement": "Per què l'alvocat, el ruibarbre i les lluernes NO s'han de donar MAI a dragons barbuts ni tortugues?",
-      "options": ["Perquè són amargants", "Contenen toxines potents que poden provocar insuficiència cardíaca ràpida o dany orgànic greu", "Provoquen hiperactivitat"],
-      "correctIndex": 1,
+      "options": [
+        "Perquè són amargants",
+        "Provoquen hiperactivitat",
+        "Contenen toxines potents que poden provocar insuficiència cardíaca ràpida o dany orgànic greu"
+      ],
+      "correctIndex": 2,
       "educationalTip": "Ofereix només fulles verdes segures verificades, carbasses i insectes criats en captivitat."
     },
     {
       "category": "REPTILES_AMPHIBIANS",
       "language": "CA",
       "statement": "Com es desplacen les serps sense tenir potes?",
-      "options": ["Rodolant només de costat", "Utilitzant escates ventrals especialitzades i ones coordinades de músculs potents al llarg de la columna flexible", "Saltant"],
-      "correctIndex": 1,
+      "options": [
+        "Utilitzant escates ventrals especialitzades i ones coordinades de músculs potents al llarg de la columna flexible",
+        "Rodolant només de costat",
+        "Saltant"
+      ],
+      "correctIndex": 0,
       "educationalTip": "Proporciona branques per enfilar-se, refugis amb textura i elements d'enriquiment perquè exercitin la musculatura."
     },
     {
       "category": "REPTILES_AMPHIBIANS",
       "language": "CA",
       "statement": "Per què les granotes arborícoles de White (Litoria caerulea) són apreciades pels aficionats als amfibis?",
-      "options": ["Perquè viuen als deserts", "Són granotes nocturnes resistents, tranquil·les, amb una expressió característica que sembla un somriure", "No necessiten mai aigua"],
+      "options": [
+        "Perquè viuen als deserts",
+        "Són granotes nocturnes resistents, tranquil·les, amb una expressió característica que sembla un somriure",
+        "No necessiten mai aigua"
+      ],
       "correctIndex": 1,
       "educationalTip": "Tenen tendència a l'obesitat si mengen massa: alimenta els adults 2–3 cops per setmana amb insectes adequats."
     },
@@ -356,23 +532,35 @@
       "category": "REPTILES_AMPHIBIANS",
       "language": "CA",
       "statement": "Què és el 'cicle del nitrogen' en l'aquari d'una tortuga aquàtica, granota o axolot?",
-      "options": ["Bombejar gas nitrogen a l'aigua", "Bacteris beneficiosos del filtre que transformen l'amoníac tòxic dels residus en nitrat menys nociu per mantenir l'aigua segura", "Canviar el color del tanc"],
-      "correctIndex": 1,
+      "options": [
+        "Bombejar gas nitrogen a l'aigua",
+        "Canviar el color del tanc",
+        "Bacteris beneficiosos del filtre que transformen l'amoníac tòxic dels residus en nitrat menys nociu per mantenir l'aigua segura"
+      ],
+      "correctIndex": 2,
       "educationalTip": "Analitza regularment l'amoníac, els nitrits i els nitrats de l'aigua i fes canvis parcials setmanals."
     },
     {
       "category": "REPTILES_AMPHIBIANS",
       "language": "CA",
       "statement": "Per què dos mascles de dragó barbut, camaleó o gec lleopard NO s'han d'allotjar MAI junts?",
-      "options": ["Perquè comparteixen malament el menjar", "Són estrictament territorials i es barallen, causant mossegades greus, pèrdua de cua o estrès crònic", "Perquè fan massa soroll"],
-      "correctIndex": 1,
+      "options": [
+        "Són estrictament territorials i es barallen, causant mossegades greus, pèrdua de cua o estrès crònic",
+        "Perquè comparteixen malament el menjar",
+        "Perquè fan massa soroll"
+      ],
+      "correctIndex": 0,
       "educationalTip": "Gairebé tots els rèptils viuen molt millor allotjats de manera individual al seu propi terrari."
     },
     {
       "category": "REPTILES_AMPHIBIANS",
       "language": "CA",
       "statement": "Què és la 'impactació' en rèptils i amfibis?",
-      "options": ["Xocar contra el vidre", "Una obstrucció perillosa del tracte digestiu causada per empassar substrat solt, preses massa grans o deshidratació", "Mudar la pell"],
+      "options": [
+        "Xocar contra el vidre",
+        "Una obstrucció perillosa del tracte digestiu causada per empassar substrat solt, preses massa grans o deshidratació",
+        "Mudar la pell"
+      ],
       "correctIndex": 1,
       "educationalTip": "Ofereix preses d'una amplada no superior a la distància entre els ulls del llangardaix o de la granota."
     },
@@ -380,23 +568,35 @@
       "category": "REPTILES_AMPHIBIANS",
       "language": "CA",
       "statement": "Per què les tortugues de terra necessiten un recinte exterior segur (quan fa bon temps) o un recinte interior molt ampli en lloc d'un aquari petit de vidre?",
-      "options": ["Odien les parets de vidre", "Els tancs de vidre tenen poca ventilació i són massa petits per a herbívors actius que caminen llargues distàncies cada dia", "Les tortugues escalen el vidre"],
-      "correctIndex": 1,
+      "options": [
+        "Odien les parets de vidre",
+        "Les tortugues escalen el vidre",
+        "Els tancs de vidre tenen poca ventilació i són massa petits per a herbívors actius que caminen llargues distàncies cada dia"
+      ],
+      "correctIndex": 2,
       "educationalTip": "Les 'taules per a tortugues' obertes per dalt o els recintes exteriors amb malla antidepredadors són molt més adequats."
     },
     {
       "category": "REPTILES_AMPHIBIANS",
       "language": "CA",
       "statement": "Com detecten les pitons bola, les boes i els cròtals les preses de sang calenta en la foscor absoluta?",
-      "options": ["Amb orelles de radar", "Mitjançant fossetes termoreceptores labials o loreals al cap que capten la radiació infraroja", "Brillant a la foscor"],
-      "correctIndex": 1,
+      "options": [
+        "Mitjançant fossetes termoreceptores labials o loreals al cap que capten la radiació infraroja",
+        "Amb orelles de radar",
+        "Brillant a la foscor"
+      ],
+      "correctIndex": 0,
       "educationalTip": "Entebir lleugerament la presa descongelada ajuda aquestes serps a apuntar amb precisió a les pinces."
     },
     {
       "category": "REPTILES_AMPHIBIANS",
       "language": "CA",
       "statement": "Què indica que els ulls d'un camaleó es vegin enfonsats dins el cap?",
-      "options": ["Que fa l'ullet", "Un signe clàssic de deshidratació o malaltia: ofereix gotes d'aigua immediatament i consulta un veterinari d'exòtics", "Que dorm"],
+      "options": [
+        "Que fa l'ullet",
+        "Un signe clàssic de deshidratació o malaltia: ofereix gotes d'aigua immediatament i consulta un veterinari d'exòtics",
+        "Que dorm"
+      ],
       "correctIndex": 1,
       "educationalTip": "Un camaleó sa té els ulls plens, prominents i amb moviment independent."
     },
@@ -404,23 +604,35 @@
       "category": "REPTILES_AMPHIBIANS",
       "language": "CA",
       "statement": "Per què els termòmetres analògics adhesius de rodona s'han de substituir per termòmetres digitals amb sonda o pistoles infraroges?",
-      "options": ["Els analògics pesen massa", "Només mesuren de manera imprecisa la temperatura del vidre, i l'adhesiu pot ferir el rèptil si es desenganxa", "Els digitals escalfen el terrari"],
-      "correctIndex": 1,
+      "options": [
+        "Els analògics pesen massa",
+        "Els digitals escalfen el terrari",
+        "Només mesuren de manera imprecisa la temperatura del vidre, i l'adhesiu pot ferir el rèptil si es desenganxa"
+      ],
+      "correctIndex": 2,
       "educationalTip": "No facis servir mai cinta adhesiva dins d'un terrari de rèptils o amfibis."
     },
     {
       "category": "REPTILES_AMPHIBIANS",
       "language": "CA",
       "statement": "Què és la 'retenció d'ous' (distòcia) en rèptils femella?",
-      "options": ["Enganxar els ous entre si", "Quan una femella gràvida no pot expulsar els ous (fins i tot sense fecundar) per manca de caixa de posta humida, falta de calci o estrès", "Covar els ous com una gallina"],
-      "correctIndex": 1,
+      "options": [
+        "Quan una femella gràvida no pot expulsar els ous (fins i tot sense fecundar) per manca de caixa de posta humida, falta de calci o estrès",
+        "Enganxar els ous entre si",
+        "Covar els ous com una gallina"
+      ],
+      "correctIndex": 0,
       "educationalTip": "Les femelles de llangardaix i serp poden pondre ous infèrtils sense mascle: ofereix sempre un recipient humit profund per a la posta."
     },
     {
       "category": "REPTILES_AMPHIBIANS",
       "language": "CA",
       "statement": "Per què són nocturnes les granotes d'ulls vermells (Agalychnis callidryas)?",
-      "options": ["Odien les fulles verdes", "Dormir enganxades sota les fulles de dia amaga els seus ulls vermells brillants i els flancs blaus dels depredadors diürns", "Només hi veuen de nit"],
+      "options": [
+        "Odien les fulles verdes",
+        "Dormir enganxades sota les fulles de dia amaga els seus ulls vermells brillants i els flancs blaus dels depredadors diürns",
+        "Només hi veuen de nit"
+      ],
       "correctIndex": 1,
       "educationalTip": "Si s'espanten de nit, obren de cop els ulls vermells i les potes taronges per desconcertar els depredadors."
     },
@@ -428,23 +640,35 @@
       "category": "REPTILES_AMPHIBIANS",
       "language": "CA",
       "statement": "Què ha de fer un cuidador responsable si una tortuga aquàtica es fa massa gran per al seu aquari?",
-      "options": ["Alliberar-la en un estany o riu local", "Ampliar el seu hàbitat o contactar amb un centre de rescat autoritzat; no alliberis MAI mascotes a la natura", "Posar-la en una galleda"],
-      "correctIndex": 1,
+      "options": [
+        "Alliberar-la en un estany o riu local",
+        "Posar-la en una galleda",
+        "Ampliar el seu hàbitat o contactar amb un centre de rescat autoritzat; no alliberis MAI mascotes a la natura"
+      ],
+      "correctIndex": 2,
       "educationalTip": "Les tortugues alliberades com la de Florida es converteixen en espècies invasores que transmeten malalties i desplacen la fauna autòctona."
     },
     {
       "category": "REPTILES_AMPHIBIANS",
       "language": "CA",
       "statement": "Com eliminen els rèptils els residus d'àcid úric sense perdre massa aigua?",
-      "options": ["Suant-los", "Excreten 'urats' sòlids de color blanc guix juntament amb les femtes fosques", "No produeixen residus"],
-      "correctIndex": 1,
+      "options": [
+        "Excreten 'urats' sòlids de color blanc guix juntament amb les femtes fosques",
+        "Suant-los",
+        "No produeixen residus"
+      ],
+      "correctIndex": 0,
       "educationalTip": "Uns urats sans són blancs i tous; si són grocs o molt durs poden indicar deshidratació."
     },
     {
       "category": "REPTILES_AMPHIBIANS",
       "language": "CA",
       "statement": "Per què els gecs crestats i gàrgola tenen cua prènsil?",
-      "options": ["Per cavar túnels profunds", "Per enrotllar-la al voltant de les branques com una cinquena extremitat i mantenir l'equilibri als arbres", "Per emmagatzemar greix com els gecs lleopard"],
+      "options": [
+        "Per cavar túnels profunds",
+        "Per enrotllar-la al voltant de les branques com una cinquena extremitat i mantenir l'equilibri als arbres",
+        "Per emmagatzemar greix com els gecs lleopard"
+      ],
       "correctIndex": 1,
       "educationalTip": "Col·loca lianes horitzontals i diagonals, escorça de surera i fullatge en terraris de gecs arborícoles."
     },
@@ -452,23 +676,35 @@
       "category": "REPTILES_AMPHIBIANS",
       "language": "CA",
       "statement": "Quin és un signe habitual d''infecció respiratòria' en serps, tortugues i llangardaixos?",
-      "options": ["Esternudar un cop l'any", "Xiulets en respirar, respirar amb la boca oberta, bombolles als narius o aixecar el cap amunt, sovint per temperatures massa baixes", "Treure la llengua"],
-      "correctIndex": 1,
+      "options": [
+        "Esternudar un cop l'any",
+        "Treure la llengua",
+        "Xiulets en respirar, respirar amb la boca oberta, bombolles als narius o aixecar el cap amunt, sovint per temperatures massa baixes"
+      ],
+      "correctIndex": 2,
       "educationalTip": "Si sents xiulets o veus bombolles nasals, revisa la temperatura del terrari i consulta ràpidament el veterinari d'exòtics."
     },
     {
       "category": "REPTILES_AMPHIBIANS",
       "language": "CA",
       "statement": "Per què els axolots tenen brànquies externes plomoses als costats del cap?",
-      "options": ["Són antenes decoratives", "Absorbeixen l'oxigen dissolt directament de l'aigua freda", "Capten ones de ràdio"],
-      "correctIndex": 1,
+      "options": [
+        "Absorbeixen l'oxigen dissolt directament de l'aigua freda",
+        "Són antenes decoratives",
+        "Capten ones de ràdio"
+      ],
+      "correctIndex": 0,
       "educationalTip": "Les brànquies corbades cap endavant o la punta de la cua doblegada en un axolot indiquen estrès o massa corrent del filtre."
     },
     {
       "category": "REPTILES_AMPHIBIANS",
       "language": "CA",
       "statement": "Per què els terraris de rèptils han d'incloure com a mínim dos refugis idèntics: un a la zona càlida i un a la zona fresca?",
-      "options": ["Perquè tingui habitació de convidats", "Perquè el rèptil no hagi de triar mai entre sentir-se protegit i estar a la temperatura adequada", "Per bloquejar la llum UVB"],
+      "options": [
+        "Perquè tingui habitació de convidats",
+        "Perquè el rèptil no hagi de triar mai entre sentir-se protegit i estar a la temperatura adequada",
+        "Per bloquejar la llum UVB"
+      ],
       "correctIndex": 1,
       "educationalTip": "Els refugis ajustats on el cos toca les parets fan que serps i gecs se sentin molt segurs."
     },
@@ -476,23 +712,35 @@
       "category": "REPTILES_AMPHIBIANS",
       "language": "CA",
       "statement": "Quina alimentació necessiten les tortugues de terra herbívores adultes (com la mediterrània o la russa)?",
-      "options": ["Pinso de gos i plàtans", "Herbes silvestres riques en fibra (dent de lleó, plantatge, trèvol), fulles verdes fosques i flors comestibles, amb molt poca fruita i proteïna", "Pa i formatge"],
-      "correctIndex": 1,
+      "options": [
+        "Pinso de gos i plàtans",
+        "Pa i formatge",
+        "Herbes silvestres riques en fibra (dent de lleó, plantatge, trèvol), fulles verdes fosques i flors comestibles, amb molt poca fruita i proteïna"
+      ],
+      "correctIndex": 2,
       "educationalTip": "Les dietes riques en proteïna o sucres causen creixement anormal de la closca i dany renal."
     },
     {
       "category": "REPTILES_AMPHIBIANS",
       "language": "CA",
       "statement": "Per què les pitons bola de vegades fan 'vagues de fam' temporals durant setmanes?",
-      "options": ["Perquè odien el cuidador", "Instints estacionals, una muda propera o petits canvis ambientals poden pausar el seu metabolisme ectoterm lent", "Perquè s'han tornat vegetarianes"],
-      "correctIndex": 1,
+      "options": [
+        "Instints estacionals, una muda propera o petits canvis ambientals poden pausar el seu metabolisme ectoterm lent",
+        "Perquè odien el cuidador",
+        "Perquè s'han tornat vegetarianes"
+      ],
+      "correctIndex": 0,
       "educationalTip": "Revisa temperatures, humitat i refugis, controla el pes i consulta el veterinari si perd pes de manera apreciable."
     },
     {
       "category": "REPTILES_AMPHIBIANS",
       "language": "CA",
       "statement": "Com obtenen les toxines cutànies les granotes fletxa verinoses a la natura, i són tòxiques les nascudes en captivitat?",
-      "options": ["Neixen mortals per sempre", "A la selva sintetitzen toxines a partir d'insectes rics en alcaloides; les criades en captivitat amb mosques de la fruita no són tòxiques", "Beuen verí"],
+      "options": [
+        "Neixen mortals per sempre",
+        "A la selva sintetitzen toxines a partir d'insectes rics en alcaloides; les criades en captivitat amb mosques de la fruita no són tòxiques",
+        "Beuen verí"
+      ],
       "correctIndex": 1,
       "educationalTip": "Les granotes fletxa criades en captivitat són amfibis diürns fascinants per observar en vivaris plantats bioactius."
     },
@@ -500,23 +748,35 @@
       "category": "REPTILES_AMPHIBIANS",
       "language": "CA",
       "statement": "Què és un 'vivari bioactiu' per a rèptils i amfibis?",
-      "options": ["Una caixa de plàstic amb piles", "Un hàbitat naturalista amb plantes vives, substrat orgànic i un equip de neteja (col·lèmbols i isòpodes) que recicla residus", "Un tanc amb música"],
-      "correctIndex": 1,
+      "options": [
+        "Una caixa de plàstic amb piles",
+        "Un tanc amb música",
+        "Un hàbitat naturalista amb plantes vives, substrat orgànic i un equip de neteja (col·lèmbols i isòpodes) que recicla residus"
+      ],
+      "correctIndex": 2,
       "educationalTip": "Els sistemes bioactius mantenen la humitat estable i fomenten conductes naturals d'exploració."
     },
     {
       "category": "REPTILES_AMPHIBIANS",
       "language": "CA",
       "statement": "Per què s'han d'evitar les bombetes nocturnes de llum vermella o blava per als rèptils?",
-      "options": ["Perquè atreuen mosquits", "Els rèptils veuen la llum de colors, cosa que altera el seu cicle natural de dia i nit i el descans", "Perquè congelen el terrari"],
-      "correctIndex": 1,
+      "options": [
+        "Els rèptils veuen la llum de colors, cosa que altera el seu cicle natural de dia i nit i el descans",
+        "Perquè atreuen mosquits",
+        "Perquè congelen el terrari"
+      ],
+      "correctIndex": 0,
       "educationalTip": "Si cal calor nocturna, utilitza emissors sense llum com una làmpada ceràmica (CHE) o projector de calor profunda (DHP)."
     },
     {
       "category": "REPTILES_AMPHIBIANS",
       "language": "CA",
       "statement": "Per a què serveix una menjadora ceràmica amb vora corbada cap endins per a llangardaixos insectívors?",
-      "options": ["Per fer remolins d'aigua", "Per evitar que s'escapin els cucs o paneroles i impedir que el llangardaix empassi substrat en caçar", "Per pesar el llangardaix"],
+      "options": [
+        "Per fer remolins d'aigua",
+        "Per evitar que s'escapin els cucs o paneroles i impedir que el llangardaix empassi substrat en caçar",
+        "Per pesar el llangardaix"
+      ],
       "correctIndex": 1,
       "educationalTip": "Les menjadores antifuga mantenen l'alimentació neta, còmoda i segura."
     },
@@ -524,23 +784,35 @@
       "category": "REPTILES_AMPHIBIANS",
       "language": "CA",
       "statement": "Per què les serps no tenen parpelles mòbils?",
-      "options": ["Perquè no dormen mai", "Cada ull està protegit per una escata transparent fusionada anomenada 'espectacle' que es muda juntament amb la pell", "Els seus ulls són de vidre"],
-      "correctIndex": 1,
+      "options": [
+        "Perquè no dormen mai",
+        "Els seus ulls són de vidre",
+        "Cada ull està protegit per una escata transparent fusionada anomenada 'espectacle' que es muda juntament amb la pell"
+      ],
+      "correctIndex": 2,
       "educationalTip": "Després de cada muda d'una serp, comprova a la pell vella que hagin sortit les dues càpsules oculars transparents."
     },
     {
       "category": "REPTILES_AMPHIBIANS",
       "language": "CA",
       "statement": "Què és la 'podridura d'escates' (dermatitis vesicular) en serps i llangardaixos?",
-      "options": ["Descoloriment normal", "Una infecció bacteriana de la pell causada per viure sobre substrat constantment mullat i brut", "Creixement de banyes noves"],
-      "correctIndex": 1,
+      "options": [
+        "Una infecció bacteriana de la pell causada per viure sobre substrat constantment mullat i brut",
+        "Descoloriment normal",
+        "Creixement de banyes noves"
+      ],
+      "correctIndex": 0,
       "educationalTip": "Mantén la superfície del substrat eixuta (oferint humitat dins d'un refugi humit específic) i neteja els excrements aviat."
     },
     {
       "category": "REPTILES_AMPHIBIANS",
       "language": "CA",
       "statement": "En què es diferencien les salamandres i tritons dels llangardaixos malgrat tenir una silueta semblant?",
-      "options": ["Les salamandres tenen pèl", "Les salamandres són amfibis amb pell humida i permeable sense escates ni urpes, mentre que els llangardaixos són rèptils amb escates seques i urpes", "Els llangardaixos només viuen al mar"],
+      "options": [
+        "Les salamandres tenen pèl",
+        "Les salamandres són amfibis amb pell humida i permeable sense escates ni urpes, mentre que els llangardaixos són rèptils amb escates seques i urpes",
+        "Els llangardaixos només viuen al mar"
+      ],
       "correctIndex": 1,
       "educationalTip": "No confonguis mai una salamandra amb un llangardaix: les seves necessitats d'humitat i temperatura són totalment diferents."
     },
@@ -548,23 +820,35 @@
       "category": "REPTILES_AMPHIBIANS",
       "language": "CA",
       "statement": "Per què la temperatura superficial del 'punt d'assolellament' es mesura diferent de la temperatura ambient de l'aire?",
-      "options": ["L'aire pesa més que les pedres", "Les superfícies sota el focus absorbeixen calor radiant i s'escalfen molt més que l'aire; una pistola infraroja mesura la temperatura exacta de la roca", "Els termòmetres es trenquen sota la llum"],
-      "correctIndex": 1,
+      "options": [
+        "L'aire pesa més que les pedres",
+        "Els termòmetres es trenquen sota la llum",
+        "Les superfícies sota el focus absorbeixen calor radiant i s'escalfen molt més que l'aire; una pistola infraroja mesura la temperatura exacta de la roca"
+      ],
+      "correctIndex": 2,
       "educationalTip": "Una pistola termòmetre infraroja permet comprovar a l'instant la temperatura de la roca calenta, l'aigua i la zona fresca."
     },
     {
       "category": "REPTILES_AMPHIBIANS",
       "language": "CA",
       "statement": "Què significa que un dragó barbut obri la boca mentre pren la calor sota el focus?",
-      "options": ["Que rugeix com un dinosaure", "Regula la seva temperatura corporal alliberant excés de calor, de manera semblant al panteix d'un gos", "Que s'ofega"],
-      "correctIndex": 1,
+      "options": [
+        "Regula la seva temperatura corporal alliberant excés de calor, de manera semblant al panteix d'un gos",
+        "Que rugeix com un dinosaure",
+        "Que s'ofega"
+      ],
+      "correctIndex": 0,
       "educationalTip": "Obrir la boca sota el focus és termoregulació normal; fer-ho a la zona freda pot indicar sobreescalfament o problema respiratori."
     },
     {
       "category": "REPTILES_AMPHIBIANS",
       "language": "CA",
       "statement": "Per què els rèptils necessiten enriquiment ambiental (branques, escorça de surera, túnels, textures variades)?",
-      "options": ["Només els mamífers s'avorreixen", "Explorar olors noves, estructures per enfilar-se i reptes de recerca manté els rèptils àgils i mentalment actius", "Per amagar-los de la vista"],
+      "options": [
+        "Només els mamífers s'avorreixen",
+        "Explorar olors noves, estructures per enfilar-se i reptes de recerca manté els rèptils àgils i mentalment actius",
+        "Per amagar-los de la vista"
+      ],
       "correctIndex": 1,
       "educationalTip": "Canviar de lloc branques segures o afegir un tub de surera desperta la curiositat natural de serps i llangardaixos."
     },
@@ -572,23 +856,35 @@
       "category": "REPTILES_AMPHIBIANS",
       "language": "CA",
       "statement": "Què has de fer si una serp s'enrotlla al voltant del braç durant la manipulació?",
-      "options": ["Estirar-la fort pel cap", "Desenrotllar-la amb calma començant per la punta de la cua, i no posar mai una constrictora gran al voltant del coll", "Ruixar-la amb aigua freda"],
-      "correctIndex": 1,
+      "options": [
+        "Estirar-la fort pel cap",
+        "Ruixar-la amb aigua freda",
+        "Desenrotllar-la amb calma començant per la punta de la cua, i no posar mai una constrictora gran al voltant del coll"
+      ],
+      "correctIndex": 2,
       "educationalTip": "Les serps s'agafen al braç simplement per sentir-se subjectes i no caure: sostén el seu cos amb les dues mans."
     },
     {
       "category": "REPTILES_AMPHIBIANS",
       "language": "CA",
       "statement": "Per què els rèptils i amfibis són compromisos a llarg termini i no 'mascotes fàcils de baix manteniment'?",
-      "options": ["Perquè s'han de passejar amb corretja cada dia", "Viuen entre 10 i més de 50 anys i depenen totalment de calefacció precisa, UVB, humitat i veterinari d'exòtics", "Perquè borden de nit"],
-      "correctIndex": 1,
+      "options": [
+        "Viuen entre 10 i més de 50 anys i depenen totalment de calefacció precisa, UVB, humitat i veterinari d'exòtics",
+        "Perquè s'han de passejar amb corretja cada dia",
+        "Perquè borden de nit"
+      ],
+      "correctIndex": 0,
       "educationalTip": "Preparar tot l'hàbitat amb paràmetres comprovats abans d'adoptar garanteix dècades de benestar."
     },
     {
       "category": "REPTILES_AMPHIBIANS",
       "language": "CA",
       "statement": "Quin paper tenen els 'col·lèmbols' i els 'isòpodes' en un terrari bioactiu?",
-      "options": ["Són plagues tòxiques", "Són detritívors beneficiosos que descomponen excrements, mudes i fulles seques, mantenint sa el substrat", "Mosseguen els rèptils"],
+      "options": [
+        "Són plagues tòxiques",
+        "Són detritívors beneficiosos que descomponen excrements, mudes i fulles seques, mantenint sa el substrat",
+        "Mosseguen els rèptils"
+      ],
       "correctIndex": 1,
       "educationalTip": "Fins i tot en terraris bioactius cal retirar manualment els residus grans i renovar l'aigua cada dia."
     },
@@ -596,23 +892,35 @@
       "category": "REPTILES_AMPHIBIANS",
       "language": "CA",
       "statement": "Com absorbeixen l'aigua les granotes i els gripaus terrestres?",
-      "options": ["Perquè no tenen boca", "No beuen per la boca com els mamífers: seuen en aigua poc fonda i l'absorbeixen per una zona vascularitzada del ventre ('pegat pèlvic')", "Per refredar-se els peus"],
-      "correctIndex": 1,
+      "options": [
+        "Perquè no tenen boca",
+        "Per refredar-se els peus",
+        "No beuen per la boca com els mamífers: seuen en aigua poc fonda i l'absorbeixen per una zona vascularitzada del ventre ('pegat pèlvic')"
+      ],
+      "correctIndex": 2,
       "educationalTip": "Proporciona un plat poc profund i fàcil de sortir amb aigua sense clor perquè es puguin hidratar."
     },
     {
       "category": "REPTILES_AMPHIBIANS",
       "language": "CA",
       "statement": "Què és el 'stargazing' (mirar els estels) en serps i llangardaixos?",
-      "options": ["Gaudir de l'astronomia de nit", "Un símptoma neurològic greu en què l'animal retorça el cap cap amunt de manera anormal i requereix atenció veterinària immediata", "Estirar-se després de menjar"],
-      "correctIndex": 1,
+      "options": [
+        "Un símptoma neurològic greu en què l'animal retorça el cap cap amunt de manera anormal i requereix atenció veterinària immediata",
+        "Gaudir de l'astronomia de nit",
+        "Estirar-se després de menjar"
+      ],
+      "correctIndex": 0,
       "educationalTip": "Fes sempre quarantena als rèptils nous en una sala separada durant 60–90 dies."
     },
     {
       "category": "REPTILES_AMPHIBIANS",
       "language": "CA",
       "statement": "Per què és tan important fer una quarantena de 60–90 dies a qualsevol rèptil o amfibi acabat d'adoptar?",
-      "options": ["Per ensenyar-li el seu nom", "Per evitar que àcars ocults, paràsits interns o malalties víriques s'encomanin als altres animals de casa", "Per estalviar calefacció"],
+      "options": [
+        "Per ensenyar-li el seu nom",
+        "Per evitar que àcars ocults, paràsits interns o malalties víriques s'encomanin als altres animals de casa",
+        "Per estalviar calefacció"
+      ],
       "correctIndex": 1,
       "educationalTip": "Fes servir paper absorbent com a substrat durant la quarantena per controlar fàcilment les deposicions i detectar àcars."
     },
@@ -620,23 +928,35 @@
       "category": "REPTILES_AMPHIBIANS",
       "language": "CA",
       "statement": "Com respiren les tortugues aquàtiques silvestres mentre brumen sota l'aigua a l'hivern?",
-      "options": ["Per brànquies com els taurons", "Alentint molt el metabolisme i absorbint oxigen dissolt a través dels vasos sanguinis de la gola i la cloaca", "Aguanten la respiració 6 mesos"],
-      "correctIndex": 1,
+      "options": [
+        "Per brànquies com els taurons",
+        "Aguanten la respiració 6 mesos",
+        "Alentint molt el metabolisme i absorbint oxigen dissolt a través dels vasos sanguinis de la gola i la cloaca"
+      ],
+      "correctIndex": 2,
       "educationalTip": "Les tortugues mantingudes en interior a temperatura càlida tot l'any no necessiten brumar."
     },
     {
       "category": "REPTILES_AMPHIBIANS",
       "language": "CA",
       "statement": "Per què s'ha de tenir en compte la malla metàl·lica superior del terrari en col·locar les làmpades UVB?",
-      "options": ["La malla reflecteix la calor cap amunt", "La malla metàl·lica fina pot bloquejar entre un 30% i un 50% de la radiació UVB, exigint ajustar la distància o usar tubs T5 HO", "Els rèptils roseguen el vidre"],
-      "correctIndex": 1,
+      "options": [
+        "La malla metàl·lica fina pot bloquejar entre un 30% i un 50% de la radiació UVB, exigint ajustar la distància o usar tubs T5 HO",
+        "La malla reflecteix la calor cap amunt",
+        "Els rèptils roseguen el vidre"
+      ],
+      "correctIndex": 0,
       "educationalTip": "Segueix les taules de distància d'índex UV recomanades per a cada espècie i tipus de tub."
     },
     {
       "category": "REPTILES_AMPHIBIANS",
       "language": "CA",
       "statement": "Quina és la millor manera de guanyar-se la confiança d'un llangardaix tímid com un gec lleopard o un dragó barbut?",
-      "options": ["Perseguir-lo pel terrari fins que es cansi", "Deixar la mà quieta amb calma dins del terrari, parlar suaument i oferir insectes amb pinces al seu ritme", "Picar al vidre"],
+      "options": [
+        "Perseguir-lo pel terrari fins que es cansi",
+        "Deixar la mà quieta amb calma dins del terrari, parlar suaument i oferir insectes amb pinces al seu ritme",
+        "Picar al vidre"
+      ],
       "correctIndex": 1,
       "educationalTip": "Sessions curtes, tranquil·les i positives construeixen confiança de manera progressiva."
     },
@@ -644,23 +964,35 @@
       "category": "REPTILES_AMPHIBIANS",
       "language": "CA",
       "statement": "En què es diferencia la muda de pell d'una serp de la d'un llangardaix?",
-      "options": ["Les serps solen mudar tota la pell d'una sola peça sencera del revés, mentre que els llangardaixos muden a trossos", "Els llangardaixos no muden mai", "Les serps només muden la cua"],
-      "correctIndex": 0,
+      "options": [
+        "Els llangardaixos no muden mai",
+        "Les serps només muden la cua",
+        "Les serps solen mudar tota la pell d'una sola peça sencera del revés, mentre que els llangardaixos muden a trossos"
+      ],
+      "correctIndex": 2,
       "educationalTip": "Una muda de serp sencera d'una peça (incloent-hi les escates oculars i la punta de la cua) indica una hidratació òptima."
     },
     {
       "category": "REPTILES_AMPHIBIANS",
       "language": "CA",
       "statement": "Per què els amfibis es consideren 'espècies bioindicadores' arreu del planeta?",
-      "options": ["Perquè brillen prop de la contaminació", "La seva pell permeable i el cicle de vida aquàtic-terrestre els fan molt vulnerables a la contaminació i la pèrdua d'hàbitat", "Perquè migren pels oceans"],
-      "correctIndex": 1,
+      "options": [
+        "La seva pell permeable i el cicle de vida aquàtic-terrestre els fan molt vulnerables a la contaminació i la pèrdua d'hàbitat",
+        "Perquè brillen prop de la contaminació",
+        "Perquè migren pels oceans"
+      ],
+      "correctIndex": 0,
       "educationalTip": "Protegir les zones humides i adoptar animals criats en captivitat ajuda a conservar els amfibis silvestres."
     },
     {
       "category": "REPTILES_AMPHIBIANS",
       "language": "CA",
       "statement": "Què NO s'ha de fer MAI amb l'aigua sobrant o el substrat d'un terrari o aquari d'exòtics?",
-      "options": ["Abocar l'aigua pel desguàs interior", "Abocar aigua, plantes, cargols o substrat a rius o basses naturals on patògens exòtics (com el fong quítrid) poden infectar amfibis autòctons", "Compostar paper net"],
+      "options": [
+        "Abocar l'aigua pel desguàs interior",
+        "Abocar aigua, plantes, cargols o substrat a rius o basses naturals on patògens exòtics (com el fong quítrid) poden infectar amfibis autòctons",
+        "Compostar paper net"
+      ],
       "correctIndex": 1,
       "educationalTip": "La tinença responsable també protegeix la fauna silvestre local de malalties introduïdes."
     },
@@ -668,23 +1000,35 @@
       "category": "REPTILES_AMPHIBIANS",
       "language": "CA",
       "statement": "Com es netegen els ulls els gecs que no tenen parpelles mòbils (com el gec crestat o el gec diürn)?",
-      "options": ["Ploren constantment", "Es netegen l'escata transparent de l'ull llepant-la amb la seva llengua llarga i flexible", "Es freguen els ulls a la sorra"],
-      "correctIndex": 1,
+      "options": [
+        "Ploren constantment",
+        "Es freguen els ulls a la sorra",
+        "Es netegen l'escata transparent de l'ull llepant-la amb la seva llengua llarga i flexible"
+      ],
+      "correctIndex": 2,
       "educationalTip": "Veure un gec crestat netejant-se l'ull amb la llengua és una de les escenes més curioses de la natura!"
     },
     {
       "category": "REPTILES_AMPHIBIANS",
       "language": "CA",
       "statement": "Per què sovint cal un ventilador d'aquari o refredador (chiller) per als axolots en climes càlids?",
-      "options": ["Als axolots els encanten els glaçons", "Les temperatures de l'aigua per sobre de 20–21 °C provoquen estrès greu, baixada de defenses i infeccions per fongs", "L'aigua calenta els converteix en granotes"],
-      "correctIndex": 1,
+      "options": [
+        "Les temperatures de l'aigua per sobre de 20–21 °C provoquen estrès greu, baixada de defenses i infeccions per fongs",
+        "Als axolots els encanten els glaçons",
+        "L'aigua calenta els converteix en granotes"
+      ],
+      "correctIndex": 0,
       "educationalTip": "Mantén l'aquari de l'axolot lluny de radiadors i finestres assolellades."
     },
     {
       "category": "REPTILES_AMPHIBIANS",
       "language": "CA",
       "statement": "Què és la 'ràtio calci-fòsfor' en la nutrició dels rèptils?",
-      "options": ["El pes del plat de menjar", "Els rèptils necessiten aproximadament el doble de calci que de fòsfor (ràtio 2:1) perquè el calci s'absorbeixi correctament als ossos", "El nombre d'insectes per setmana"],
+      "options": [
+        "El pes del plat de menjar",
+        "Els rèptils necessiten aproximadament el doble de calci que de fòsfor (ràtio 2:1) perquè el calci s'absorbeixi correctament als ossos",
+        "El nombre d'insectes per setmana"
+      ],
       "correctIndex": 1,
       "educationalTip": "La majoria d'insectes d'aliment tenen molt fòsfor, per això cal empolvorar-los amb calci pur."
     },
@@ -692,23 +1036,35 @@
       "category": "REPTILES_AMPHIBIANS",
       "language": "CA",
       "statement": "Per què les tortugues de terra necessiten un os de sípia o bloc de calci al seu recinte?",
-      "options": ["Per esmolar-se les urpes", "Rosegar l'os de sípia aporta calci extra i ajuda a desgastar de manera natural el seu bec de queratina", "Per surar-hi a sobre"],
-      "correctIndex": 1,
+      "options": [
+        "Per esmolar-se les urpes",
+        "Per surar-hi a sobre",
+        "Rosegar l'os de sípia aporta calci extra i ajuda a desgastar de manera natural el seu bec de queratina"
+      ],
+      "correctIndex": 2,
       "educationalTip": "Servir el menjar sobre una rajola plana de pissarra també ajuda a mantenir el bec i les ungles ben llimats."
     },
     {
       "category": "REPTILES_AMPHIBIANS",
       "language": "CA",
       "statement": "Com actua la 'constricció' d'una pitó bola o d'una serp del blat de moro sobre la presa?",
-      "options": ["Tritura tots els ossos en pols", "Enrotlla els seus anells fermament al voltant de la presa per aturar la circulació sanguínia", "Injecta verí"],
-      "correctIndex": 1,
+      "options": [
+        "Enrotlla els seus anells fermament al voltant de la presa per aturar la circulació sanguínia",
+        "Tritura tots els ossos en pols",
+        "Injecta verí"
+      ],
+      "correctIndex": 0,
       "educationalTip": "Ni la pitó bola ni la serp del blat de moro són verinoses: són constrictores inofensives."
     },
     {
       "category": "REPTILES_AMPHIBIANS",
       "language": "CA",
       "statement": "Per què molts amfibis canten o rauquen principalment de nit o després de ploure?",
-      "options": ["Perquè tenen por del sol", "L'alta humitat evita que la seva pell humida s'assequi mentre els mascles criden les femelles i marquen territori", "La pluja els fa mal a les orelles"],
+      "options": [
+        "Perquè tenen por del sol",
+        "L'alta humitat evita que la seva pell humida s'assequi mentre els mascles criden les femelles i marquen territori",
+        "La pluja els fa mal a les orelles"
+      ],
       "correctIndex": 1,
       "educationalTip": "Només els mascles de granota tenen sacs vocals per emetre cants potents."
     },
@@ -716,23 +1072,35 @@
       "category": "REPTILES_AMPHIBIANS",
       "language": "CA",
       "statement": "Què s'ha de fer si a un rèptil li queda pell de muda enganxada als dits?",
-      "options": ["Fregar-lo amb sabó i raspall", "Un bany de 15 minuts en aigua tèbia poc profunda i retirar suaument la pell estovada amb un bastonet humit, sense estirar mai en sec", "Arrancar la pell seca amb pinces"],
-      "correctIndex": 1,
+      "options": [
+        "Fregar-lo amb sabó i raspall",
+        "Arrancar la pell seca amb pinces",
+        "Un bany de 15 minuts en aigua tèbia poc profunda i retirar suaument la pell estovada amb un bastonet humit, sense estirar mai en sec"
+      ],
+      "correctIndex": 2,
       "educationalTip": "Estirar la pell seca per força pot arrencar les escates noves de sota i fer ferides."
     },
     {
       "category": "REPTILES_AMPHIBIANS",
       "language": "CA",
       "statement": "Per què convé localitzar un veterinari d'exòtics especialitzat en rèptils i amfibis ABANS d'adoptar?",
-      "options": ["Per comprar pinso", "Les clíniques convencionals de gossos i gats sovint no disposen d'equipament ni formació específica per a rèptils i amfibis", "Per treure llicència de gos"],
-      "correctIndex": 1,
+      "options": [
+        "Les clíniques convencionals de gossos i gats sovint no disposen d'equipament ni formació específica per a rèptils i amfibis",
+        "Per comprar pinso",
+        "Per treure llicència de gos"
+      ],
+      "correctIndex": 0,
       "educationalTip": "Una revisió anual i anàlisi coprològica de paràsits mantenen el teu rèptil o amfibi sa."
     },
     {
       "category": "REPTILES_AMPHIBIANS",
       "language": "CA",
       "statement": "Com beuen aigua les serps al seu terrari?",
-      "options": ["Llepant amb la llengua bífida com un gos", "Submergint lleugerament el musell i aspirant l'aigua per succió muscular de la gola", "A través de les escates"],
+      "options": [
+        "Llepant amb la llengua bífida com un gos",
+        "Submergint lleugerament el musell i aspirant l'aigua per succió muscular de la gola",
+        "A través de les escates"
+      ],
       "correctIndex": 1,
       "educationalTip": "Col·loca un bol d'aigua estable prou ample perquè la serp hi pugui remullar el cos si ho desitja."
     },
@@ -740,23 +1108,35 @@
       "category": "REPTILES_AMPHIBIANS",
       "language": "CA",
       "statement": "Què és la 'hipervitaminosi A' en rèptils i amfibis?",
-      "options": ["Menjar masses pastanagues", "Toxicitat causada per un excés de suplements sintètics de vitamina A, que provoca descamació de la pell i dany orgànic", "Falta de llum UVB"],
-      "correctIndex": 1,
+      "options": [
+        "Menjar masses pastanagues",
+        "Falta de llum UVB",
+        "Toxicitat causada per un excés de suplements sintètics de vitamina A, que provoca descamació de la pell i dany orgànic"
+      ],
+      "correctIndex": 2,
       "educationalTip": "Administra multivitamínics amb moderació (habitualment un cop per setmana o cada quinze dies) juntament amb el calci."
     },
     {
       "category": "REPTILES_AMPHIBIANS",
       "language": "CA",
       "statement": "Per què els gecs crestats són bons companys per a cuidadors que prefereixen alimentar amb pocs insectes?",
-      "options": ["Mengen pinso sec de gos", "A la natura mengen fruita madura, nèctar i insectes, i les farinetes completes formulades per a gecs cobreixen la seva nutrició base", "Viuen de l'aire"],
-      "correctIndex": 1,
+      "options": [
+        "A la natura mengen fruita madura, nèctar i insectes, i les farinetes completes formulades per a gecs cobreixen la seva nutrició base",
+        "Mengen pinso sec de gos",
+        "Viuen de l'aire"
+      ],
+      "correctIndex": 0,
       "educationalTip": "Oferir ocasionalment insectes empolvorats amb calci complementa la seva dieta i els estimula a caçar."
     },
     {
       "category": "REPTILES_AMPHIBIANS",
       "language": "CA",
       "statement": "Quin és el factor més important per mantenir sa qualsevol rèptil o amfibi?",
-      "options": ["Decoracions cares de vidre", "Replicar fidelment el seu microclima natural: temperatures exactes, UVB, humitat, aigua neta i nutrició específica", "Manipular-lo cada hora"],
+      "options": [
+        "Decoracions cares de vidre",
+        "Replicar fidelment el seu microclima natural: temperatures exactes, UVB, humitat, aigua neta i nutrició específica",
+        "Manipular-lo cada hora"
+      ],
       "correctIndex": 1,
       "educationalTip": "Quan reprodueixes amb precisió el seu hàbitat natural, els rèptils i amfibis prosperen durant dècades!"
     },
@@ -764,23 +1144,35 @@
       "category": "REPTILES_AMPHIBIANS",
       "language": "CA",
       "statement": "Per què els camaleons tenen ulls que es mouen de manera independent en dues direccions diferents alhora?",
-      "options": ["Perquè tenen els ulls solts", "Per vigilar 360 graus cercant depredadors i preses simultàniament, i després enfocar tots dos ulls endavant abans de llançar la llengua", "Per dormir amb un ull obert"],
-      "correctIndex": 1,
+      "options": [
+        "Perquè tenen els ulls solts",
+        "Per dormir amb un ull obert",
+        "Per vigilar 360 graus cercant depredadors i preses simultàniament, i després enfocar tots dos ulls endavant abans de llançar la llengua"
+      ],
+      "correctIndex": 2,
       "educationalTip": "La llengua balística d'un camaleó pot projectar-se més del doble de la longitud del seu cos en una fracció de segon!"
     },
     {
       "category": "REPTILES_AMPHIBIANS",
       "language": "CA",
       "statement": "Què has de revisar primer si un rèptil deixa de menjar sobtadament?",
-      "options": ["Si fan el seu programa preferit a la tele", "Les temperatures del terrari (zona càlida i fresca), la humitat, si està a punt de mudar i possibles fonts d'estrès", "Si necessita un jersei"],
-      "correctIndex": 1,
+      "options": [
+        "Les temperatures del terrari (zona càlida i fresca), la humitat, si està a punt de mudar i possibles fonts d'estrès",
+        "Si fan el seu programa preferit a la tele",
+        "Si necessita un jersei"
+      ],
+      "correctIndex": 0,
       "educationalTip": "Com que els rèptils depenen de la calor per digerir, una baixada d'uns pocs graus pot aturar la seva gana."
     },
     {
       "category": "REPTILES_AMPHIBIANS",
       "language": "CA",
       "statement": "Per què els rèptils i amfibis s'han d'entendre com a 'companys d'observació' més que mascotes per abraçar?",
-      "options": ["Perquè no són intel·ligents", "No busquen afecte social com els mamífers, de manera que respectar la tranquil·litat del seu hàbitat els manté més sans", "Perquè odien els humans"],
+      "options": [
+        "Perquè no són intel·ligents",
+        "No busquen afecte social com els mamífers, de manera que respectar la tranquil·litat del seu hàbitat els manté més sans",
+        "Perquè odien els humans"
+      ],
       "correctIndex": 1,
       "educationalTip": "Gaudir observant les seves fascinants conductes naturals és l'essència de cuidar rèptils i amfibis amb responsabilitat!"
     },
@@ -788,16 +1180,24 @@
       "category": "REPTILES_AMPHIBIANS",
       "language": "CA",
       "statement": "Què passa si un axolot pateix una petita lesió a un filament branquial, un dit o la punta de la cua?",
-      "options": ["No es cura mai", "Posseeix una capacitat regenerativa extraordinària i pot regenerar extremitats, brànquies i fins i tot parts d'òrgans en aigua freda i neta", "Es converteix en salamandra"],
-      "correctIndex": 1,
+      "options": [
+        "No es cura mai",
+        "Es converteix en salamandra",
+        "Posseeix una capacitat regenerativa extraordinària i pot regenerar extremitats, brànquies i fins i tot parts d'òrgans en aigua freda i neta"
+      ],
+      "correctIndex": 2,
       "educationalTip": "Malgrat la seva sorprenent regeneració, prevenir lesions amb decoració llisa i companys tranquils és fonamental."
     },
     {
       "category": "REPTILES_AMPHIBIANS",
       "language": "CA",
       "statement": "Per què s'han d'adoptar o adquirir sempre rèptils i amfibis criats en captivitat de criadors ètics o protectores?",
-      "options": ["Perquè costen més", "Protegeix els ecosistemes silvestres de l'espoli i garanteix animals més sans, sense paràsits i adaptats a la cura humana", "No necessiten làmpades de calor"],
-      "correctIndex": 1,
+      "options": [
+        "Protegeix els ecosistemes silvestres de l'espoli i garanteix animals més sans, sense paràsits i adaptats a la cura humana",
+        "Perquè costen més",
+        "No necessiten làmpades de calor"
+      ],
+      "correctIndex": 0,
       "educationalTip": "Les protectores d'exòtics acullen dragons barbuts, gecs lleopard, serps del blat de moro i tortugues que busquen llars responsables!"
     }
   ]

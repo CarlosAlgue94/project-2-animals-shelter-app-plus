@@ -4,79 +4,119 @@
       "category": "SMALL_MAMMALS",
       "language": "CA",
       "statement": "Què ha de representar aproximadament el 80–85% de la dieta diària d'un conill domèstic adult?",
-      "options": ["Fruita dolça i pastanagues", "Fenc d'herba il·limitat (com fenc de fleol o de prat)", "Mescla seca de llavors i cereals tipus muesli"],
-      "correctIndex": 1,
+      "options": [
+        "Mescla seca de llavors i cereals tipus muesli",
+        "Fruita dolça i pastanagues",
+        "Fenc d'herba il·limitat (com fenc de fleol o de prat)"
+      ],
+      "correctIndex": 2,
       "educationalTip": "El fenc il·limitat desgasta les dents de creixement continu del conill i manté actiu el seu trànsit digestiu."
     },
     {
       "category": "SMALL_MAMMALS",
       "language": "CA",
       "statement": "Quina vitamina essencial no poden sintetitzar els cobais per si mateixos i necessiten rebre cada dia a través de verdures fresques?",
-      "options": ["Vitamina C", "Vitamina D", "Vitamina K"],
-      "correctIndex": 0,
+      "options": [
+        "Vitamina K",
+        "Vitamina D",
+        "Vitamina C"
+      ],
+      "correctIndex": 2,
       "educationalTip": "El pebrot, les fulles verdes fosques i el pinso de cobai enriquit amb vitamina C estabilitzada prevenen l'escorbut."
     },
     {
       "category": "SMALL_MAMMALS",
       "language": "CA",
       "statement": "Com mantenen les xinxilles el seu pelatge ultradens net i lliure d'excés de greix?",
-      "options": ["Nedant en banys d'aigua tèbia", "Rebolcant-se en sorra volcànica fina diverses vegades per setmana", "Llepant-se com els gats"],
-      "correctIndex": 1,
+      "options": [
+        "Llepant-se com els gats",
+        "Nedant en aigua tèbia",
+        "Amb banys de sorra volcànica fina"
+      ],
+      "correctIndex": 2,
       "educationalTip": "No mullis mai una xinxilla amb aigua: el seu pèl dens reté la humitat i pot desenvolupar infeccions per fongs."
     },
     {
       "category": "SMALL_MAMMALS",
       "language": "CA",
       "statement": "Què és l''estasi gastrointestinal' (GI stasis) en conills i cobais?",
-      "options": ["Una migdiada inofensiva", "Una aturada o alentiment perillós del moviment intestinal que requereix atenció veterinària urgent", "La muda estacional normal"],
-      "correctIndex": 1,
+      "options": [
+        "Aturada intestinal perillosa i urgent",
+        "Una migdiada inofensiva",
+        "La muda estacional normal"
+      ],
+      "correctIndex": 0,
       "educationalTip": "Si un conill o cobai deixa de menjar o de fer deposicions durant més de 8–12 hores, tracta-ho com una urgència."
     },
     {
       "category": "SMALL_MAMMALS",
       "language": "CA",
       "statement": "Per què els hàmsters (especialment els sirians) no s'han d'allotjar mai junts en parella o grup quan són adults?",
-      "options": ["Perquè comparteixen massa el menjar", "Els hàmsters sirians són estrictament solitaris i es barallen violentament, sovint fins a la mort", "Perquè dormen a hores oposades"],
-      "correctIndex": 1,
+      "options": [
+        "Perquè comparteixen massa el menjar",
+        "Perquè dormen a hores oposades",
+        "Són estrictament solitaris i es barallen"
+      ],
+      "correctIndex": 2,
       "educationalTip": "Allotja sempre els hàmsters sirians individualment en hàbitats amplis amb llit profund per excavar."
     },
     {
       "category": "SMALL_MAMMALS",
       "language": "CA",
       "statement": "Què expressa un conill feliç quan fa un salt a l'aire girant el cos en ple vol (anomenat 'binky')?",
-      "options": ["Alegria pura i entusiasme", "Un dolor abdominal intens", "Agressivitat davant depredadors"],
-      "correctIndex": 0,
+      "options": [
+        "Agressivitat davant depredadors",
+        "Un dolor abdominal intens",
+        "Alegria pura i entusiasme"
+      ],
+      "correctIndex": 2,
       "educationalTip": "Posar catifes antilliscants i espai ampli anima els conills a córrer i fer 'binkies' amb seguretat."
     },
     {
       "category": "SMALL_MAMMALS",
       "language": "CA",
       "statement": "Per què són perilloses les rodes d'exercici de reixeta o barrots metàl·lics per a hàmsters, ratolins i rates?",
-      "options": ["Perquè grinyolen massa", "Els dits i la cua hi poden quedar atrapats i patir fractures o pododermatitis", "Els rosegadors no poden córrer sobre metall"],
-      "correctIndex": 1,
+      "options": [
+        "Poden atrapar dits i cua i causar fractures",
+        "Perquè grinyolen massa",
+        "Els rosegadors no corren sobre metall"
+      ],
+      "correctIndex": 0,
       "educationalTip": "Tria una roda gran de superfície contínua i llisa perquè la columna de l'animal es mantingui recta en córrer."
     },
     {
       "category": "SMALL_MAMMALS",
       "language": "CA",
       "statement": "Què són els 'cecòtrofs' en conills i cobais?",
-      "options": ["Un paràsit de les orelles", "Deposicions toves riques en nutrients que tornen a ingerir directament per absorbir vitamines del grup B i proteïnes", "Pedres a la bufeta"],
-      "correctIndex": 1,
+      "options": [
+        "Deposicions toves nutritives que reingereixen",
+        "Pedres a la bufeta",
+        "Un paràsit de les orelles"
+      ],
+      "correctIndex": 0,
       "educationalTip": "Menjar cecòtrofs és completament normal i indispensable per a aquests herbívors."
     },
     {
       "category": "SMALL_MAMMALS",
       "language": "CA",
       "statement": "Per què els encenalls de cedre i pi aromàtic són perillosos com a substrat per a petits mamífers?",
-      "options": ["Perquè són massa cars", "Els fenols aromàtics de les fustes toves irriten les vies respiratòries i poden danyar el fetge", "Se'ls mengen tots"],
-      "correctIndex": 1,
+      "options": [
+        "Se'ls mengen tots",
+        "Perquè són massa cars",
+        "Els seus fenols irriten vies respiratòries i fetge"
+      ],
+      "correctIndex": 2,
       "educationalTip": "Fes servir substrat de paper sense pols, encenalls d'àlber (aspen) o empapadors amb tela polar."
     },
     {
       "category": "SMALL_MAMMALS",
       "language": "CA",
       "statement": "Quin so fan els cobais quan s'emocionen, per exemple en sentir obrir la nevera o cruixir una bossa de verdura?",
-      "options": ["Xiulets aguts ('uiic-uiic!')", "Lladrucs", "Bufecs"],
+      "options": [
+        "Xiulets aguts ('uiic-uiic!')",
+        "Lladrucs",
+        "Bufecs"
+      ],
       "correctIndex": 0,
       "educationalTip": "Els cobais són animals molt sociables que han de viure gairebé sempre en parella del mateix sexe o esterilitzada."
     },
@@ -84,7 +124,11 @@
       "category": "SMALL_MAMMALS",
       "language": "CA",
       "statement": "Quina és la classificació científica dels conills domèstics?",
-      "options": ["Rosegadors", "Lagomorfs (ordre Lagomorpha)", "Marsupials"],
+      "options": [
+        "Rosegadors",
+        "Lagomorfs (ordre Lagomorpha)",
+        "Marsupials"
+      ],
       "correctIndex": 1,
       "educationalTip": "A diferència dels rosegadors, els lagomorfs tenen dos parells d'incisius superiors (un parell petit darrere dels davanters)."
     },
@@ -92,31 +136,47 @@
       "category": "SMALL_MAMMALS",
       "language": "CA",
       "statement": "Per què les fures han de seguir una dieta estricta basada en carn rica en proteïnes i greixos, sense fibra vegetal ni sucres?",
-      "options": ["Són carnívors estrictes amb un tracte digestiu molt curt", "Tenen al·lèrgia a l'aigua", "Les plantes els tenyeixen el pèl de verd"],
-      "correctIndex": 0,
+      "options": [
+        "Tenen al·lèrgia a l'aigua",
+        "Són carnívors estrictes de digestió curta",
+        "Les plantes els tenyeixen el pèl"
+      ],
+      "correctIndex": 1,
       "educationalTip": "No donis mai fruita, verdura, cereals ni premis ensucrats a una fura: no poden digerir carbohidrats complexos."
     },
     {
       "category": "SMALL_MAMMALS",
       "language": "CA",
       "statement": "Per què els especialistes en benestar animal desaconsellen les 'boles de plàstic' per a hàmsters?",
-      "options": ["Perquè roden massa a poc a poc", "La mala ventilació, la manca de referències sensorials, el risc d'atrapar dits i no poder parar ni beure aigua els causen estrès", "Els hàmsters prefereixen bolles quadrades"],
-      "correctIndex": 1,
+      "options": [
+        "Perquè roden massa a poc a poc",
+        "Els hàmsters prefereixen boles quadrades",
+        "Poca ventilació, estrès i risc d'atrapar dits"
+      ],
+      "correctIndex": 2,
       "educationalTip": "Prepara un parc de jocs segur amb túnels i refugis perquè pugui explorar fora de la gàbia."
     },
     {
       "category": "SMALL_MAMMALS",
       "language": "CA",
       "statement": "Quants anys pot viure un conill domèstic ben cuidat dins de casa?",
-      "options": ["D'1 a 2 anys", "De 8 a 12 anys o més", "De 3 a 4 anys"],
-      "correctIndex": 1,
+      "options": [
+        "De 8 a 12 anys o més",
+        "De 3 a 4 anys",
+        "D'1 a 2 anys"
+      ],
+      "correctIndex": 0,
       "educationalTip": "Adoptar un conill és un compromís d'una dècada: allotja'l sempre dins de casa on està segur i acompanyat."
     },
     {
       "category": "SMALL_MAMMALS",
       "language": "CA",
       "statement": "Per què esterilitzar les conilles femelles és especialment important per a la seva salut?",
-      "options": ["Els canvia la forma de les orelles", "Les conilles no esterilitzades tenen un risc molt alt (fins al 60–80%) de desenvolupar càncer d'úter cap als 4–5 anys", "Les fa nocturnes"],
+      "options": [
+        "Els canvia la forma de les orelles",
+        "Alt risc (60–80%) de càncer d'úter als 4–5 anys",
+        "Les fa nocturnes"
+      ],
       "correctIndex": 1,
       "educationalTip": "L'esterilització també redueix el marcatge territorial i facilita la convivència pacífica en parella."
     },
@@ -124,71 +184,107 @@
       "category": "SMALL_MAMMALS",
       "language": "CA",
       "statement": "Què és el 'popcorning' en els cobais?",
-      "options": ["Menjar crispetes de blat de moro", "Salts verticals sobtats i girs a l'aire quan se senten feliços i juganers", "Esternudar seguit"],
-      "correctIndex": 1,
+      "options": [
+        "Esternudar seguit",
+        "Menjar crispetes",
+        "Salts verticals i girs d'alegria a l'aire"
+      ],
+      "correctIndex": 2,
       "educationalTip": "Els cobais joves fan 'popcorning' sovint quan els poses fenc fresc o estrenen llit net."
     },
     {
       "category": "SMALL_MAMMALS",
       "language": "CA",
       "statement": "Per què els conills tenen un esquelet fràgil en comparació amb la potència muscular de les potes del darrere?",
-      "options": ["Els seus ossos són de cartílag", "Els ossos lleugers afavoreixen la fugida ràpida, de manera que agafar-los sense subjectar bé els quarts del darrere pot lesionar-los la columna", "No tenen costelles"],
-      "correctIndex": 1,
+      "options": [
+        "Ossos lleugers propensos a lesions de columna",
+        "No tenen costelles",
+        "Els seus ossos són de cartílag"
+      ],
+      "correctIndex": 0,
       "educationalTip": "A la majoria de conills no els agrada que els agafin en braços: seu a terra al seu nivell perquè s'acostin ells."
     },
     {
       "category": "SMALL_MAMMALS",
       "language": "CA",
       "statement": "Quin rosegador intel·ligent i molt sociable és conegut per crear vincles estrets amb les persones, aprendre trucs i necessitar companys del mateix sexe?",
-      "options": ["Rata domèstica", "Hàmster sirià", "Esquirol silvestre"],
-      "correctIndex": 0,
+      "options": [
+        "Esquirol silvestre",
+        "Rata domèstica",
+        "Hàmster sirià"
+      ],
+      "correctIndex": 1,
       "educationalTip": "Les rates domèstiques són netes, afectuoses i prosperen en gàbies amples amb hamaques i jocs d'enginy."
     },
     {
       "category": "SMALL_MAMMALS",
       "language": "CA",
       "statement": "Quina temperatura ambiental és perillosament alta per a xinxilles i conills, amb risc de cop de calor mortal?",
-      "options": ["Per sobre de 25–27 °C", "15 °C", "10 °C"],
-      "correctIndex": 0,
+      "options": [
+        "15 °C",
+        "Per sobre de 25–27 °C",
+        "10 °C"
+      ],
+      "correctIndex": 1,
       "educationalTip": "Les xinxilles necessiten ambients frescos (15–20 °C); les rajoles de ceràmica o marbre fredes ajuden a refrescar-los a l'estiu."
     },
     {
       "category": "SMALL_MAMMALS",
       "language": "CA",
       "statement": "Quina profunditat de substrat necessiten els hàmsters i els jerbs per poder excavar?",
-      "options": ["1 centímetre", "Com a mínim 15–25 cm perquè puguin cavar túnels i cambres naturals", "Cap substrat"],
-      "correctIndex": 1,
+      "options": [
+        "1 centímetre",
+        "Cap substrat",
+        "Almenys 15–25 cm per cavar túnels"
+      ],
+      "correctIndex": 2,
       "educationalTip": "Una capa profunda de paper i fenc manté la forma dels túnels i redueix l'estrès de mossegar barrots."
     },
     {
       "category": "SMALL_MAMMALS",
       "language": "CA",
       "statement": "Per què els conills no poden vomitar?",
-      "options": ["Perquè no tenen estómac", "Una vàlvula muscular molt estreta (esfínter càrdies) a l'entrada de l'estómac impedeix el retorn", "S'empassen el menjar sencer"],
-      "correctIndex": 1,
+      "options": [
+        "Una vàlvula estomacal molt estreta ho impedeix",
+        "Perquè no tenen estómac",
+        "S'empassen el menjar sencer"
+      ],
+      "correctIndex": 0,
       "educationalTip": "Com que no poden vomitar boles de pèl, el raspallat diari i el fenc il·limitat són vitals per evitar obstruccions."
     },
     {
       "category": "SMALL_MAMMALS",
       "language": "CA",
       "statement": "Què significa que un conill colpegi fort el terra amb la pota del darrere ('thumping')?",
-      "options": ["Que vol ballar", "Que expressa alarma, por o avisa altres conills d'un possible perill", "Que té son"],
-      "correctIndex": 1,
+      "options": [
+        "Senyal d'alarma, por o avís de perill",
+        "Que vol ballar",
+        "Que té son"
+      ],
+      "correctIndex": 0,
       "educationalTip": "Parla-li amb suavitat i elimina sorolls bruscos o olors desconegudes perquè recuperi la calma."
     },
     {
       "category": "SMALL_MAMMALS",
       "language": "CA",
       "statement": "Quin petit mamífer nocturn té el cos cobert de pues de queratina i s'enrotlla en una bola tancada quan s'espanta?",
-      "options": ["Eriçó pigmeu africà", "Degú", "Petàur del sucre"],
-      "correctIndex": 0,
+      "options": [
+        "Petaure del sucre",
+        "Degú",
+        "Eriçó pigmeu africà"
+      ],
+      "correctIndex": 2,
       "educationalTip": "Els eriçons pigmeus africans requereixen temperatures càlides (22–26 °C) per no entrar en un letarg perillós."
     },
     {
       "category": "SMALL_MAMMALS",
       "language": "CA",
       "statement": "Per què s'han d'evitar les llaminadures de iogurt ensucrat i les barretes de llavors amb mel en conills, cobais i xinxilles?",
-      "options": ["Perquè són massa dures", "L'excés de sucre i midó altera la flora intestinal i pot provocar trastorns digestius greus o diabetis", "Tenyen les dents de blau"],
+      "options": [
+        "Tenyen les dents de blau",
+        "El sucre altera la flora intestinal i causa diabetis",
+        "Perquè són massa dures"
+      ],
       "correctIndex": 1,
       "educationalTip": "Ofereix herbes seques, fulles de dent de lleó o un trosset minúscul de fruita vermella com a premi saludable."
     },
@@ -196,7 +292,11 @@
       "category": "SMALL_MAMMALS",
       "language": "CA",
       "statement": "Què és el 'bruxisme' suau (petit espetec rítmic de dents) en rates i conills?",
-      "options": ["Grinyolar les dents amb dolor agut", "Un petarrelleig suau de les dents que indica benestar, calma i relaxació", "Esmolar els incisius contra metall"],
+      "options": [
+        "Esmolar els incisius contra metall",
+        "Petarrelleig suau de dents per benestar",
+        "Grinyolar les dents de dolor"
+      ],
       "correctIndex": 1,
       "educationalTip": "Quan una rata està molt contenta, aquest petarrelleig pot fer vibrar lleugerament els seus ulls ('boggling')."
     },
@@ -204,31 +304,47 @@
       "category": "SMALL_MAMMALS",
       "language": "CA",
       "statement": "Per què les fures fan la 'dansa de guerra' (saltironejant de costat amb l'esquena arquejada i la cua eriçada)?",
-      "options": ["Perquè estan ferides", "Perquè estan entusiasmades, juganeres i conviden a interactuar", "Perquè intenten volar"],
-      "correctIndex": 1,
+      "options": [
+        "Perquè estan ferides",
+        "Perquè intenten volar",
+        "Perquè estan entusiasmades, juganeres i conviden a interactuar"
+      ],
+      "correctIndex": 2,
       "educationalTip": "Les fures necessiten com a mínim 4 hores diàries fora de la gàbia en una habitació adaptada amb seguretat."
     },
     {
       "category": "SMALL_MAMMALS",
       "language": "CA",
       "statement": "Per què convé evitar l'enciam iceberg en conills i cobais?",
-      "options": ["Perquè té massa proteïna", "Té un valor nutricional gairebé nul i molta aigua, cosa que pot provocar femtes toves", "Perquè és picant"],
-      "correctIndex": 1,
+      "options": [
+        "Gairebé no nodreix i causa femtes toves",
+        "Perquè té massa proteïna",
+        "Perquè és picant"
+      ],
+      "correctIndex": 0,
       "educationalTip": "Tria fulles verdes fosques com enciam romana, escarola, coriandre i julivert."
     },
     {
       "category": "SMALL_MAMMALS",
       "language": "CA",
       "statement": "Quin rosegador social originari de Mongòlia té una cua llarga amb plomall i li encanta excavar sistemes de túnels?",
-      "options": ["Jerb de Mongòlia", "Cobai", "Eriçó"],
-      "correctIndex": 0,
+      "options": [
+        "Cobai",
+        "Jerb de Mongòlia",
+        "Eriçó"
+      ],
+      "correctIndex": 1,
       "educationalTip": "Els jerbs han de viure en parelles estables en hàbitats profunds plens de tubs de cartró i substrat per excavar."
     },
     {
       "category": "SMALL_MAMMALS",
       "language": "CA",
       "statement": "Què és la 'pododermatitis' (sore hocks) en conills i cobais?",
-      "options": ["Una infecció d'oïda", "Inflamació i nafres doloroses a la planta de les potes causades per terres de reixeta o llit humit", "Incisius massa llargs"],
+      "options": [
+        "Incisius massa llargs",
+        "Nafres als peus per terres de reixeta o humits",
+        "Una infecció d'oïda"
+      ],
       "correctIndex": 1,
       "educationalTip": "No allotgis mai conills ni cobais en gàbies amb terra de reixeta: fes servir bases llises amb estores toves."
     },
@@ -236,23 +352,35 @@
       "category": "SMALL_MAMMALS",
       "language": "CA",
       "statement": "Per què els conills tenen un punt cec just davant del nas?",
-      "options": ["Els seus ulls estan als costats del cap per oferir una visió de gairebé 360 graus contra depredadors", "No tenen pupil·les", "Les orelles els tapen els ulls"],
-      "correctIndex": 0,
+      "options": [
+        "No tenen pupil·les",
+        "Les orelles els tapen els ulls",
+        "Els ulls laterals donen visió de gairebé 360°"
+      ],
+      "correctIndex": 2,
       "educationalTip": "Acosta la mà lleugerament pel costat del conill en lloc d'anar directament cap al seu nas."
     },
     {
       "category": "SMALL_MAMMALS",
       "language": "CA",
       "statement": "Què fa un conill quan frega la barbeta contra objectes o persones ('chinning')?",
-      "options": ["Fa exercici de coll", "Diposita olor de les seves glàndules submandibulars per marcar el que reconeix com a segur i propi", "Es grata una picor"],
-      "correctIndex": 1,
+      "options": [
+        "Marcar amb glàndules com a segur i propi",
+        "Fa exercici de coll",
+        "Es grata una picor"
+      ],
+      "correctIndex": 0,
       "educationalTip": "Si un conill et frega la barbeta a la mà o la sabata, t'està incloent dins el seu territori de confiança!"
     },
     {
       "category": "SMALL_MAMMALS",
       "language": "CA",
       "statement": "Quin rosegador xilè és diürn (actiu de dia), molt sociable i propens a la diabetis si pren aliments ensucrats?",
-      "options": ["Degú", "Hàmster sirià", "Petàur del sucre"],
+      "options": [
+        "Degú",
+        "Petaure del sucre",
+        "Hàmster sirià"
+      ],
       "correctIndex": 0,
       "educationalTip": "Els degús requereixen una dieta estricta sense sucres rica en fenc i herbes, a més de banys de sorra."
     },
@@ -260,7 +388,11 @@
       "category": "SMALL_MAMMALS",
       "language": "CA",
       "statement": "Per què els experts en benestar desaconsellen posar un conill panxa enlaire perquè quedi immòbil ('trancing')?",
-      "options": ["Perquè es mareja", "Indueix una immobilitat tònica per por ('fer-se el mort') que dispara l'estrès i el ritme cardíac", "Li embruta el pelatge"],
+      "options": [
+        "Li embruta el pelatge",
+        "Causa immobilitat per por i molt estrès",
+        "Perquè es mareja"
+      ],
       "correctIndex": 1,
       "educationalTip": "Mantén les quatre potes recolzades o subjecta el conill dret contra el pit per tallar-li les ungles."
     },
@@ -268,39 +400,59 @@
       "category": "SMALL_MAMMALS",
       "language": "CA",
       "statement": "Es poden ensenyar els conills domèstics a fer servir una safata higiènica com els gats?",
-      "options": ["No, mai", "Sí: els conills trien de manera natural un o dos racons i aprenen fàcilment a fer servir una safata amb fenc", "Només si viuen al jardí"],
-      "correctIndex": 1,
+      "options": [
+        "Només si viuen al jardí",
+        "No, mai",
+        "Sí, aprenen fàcilment amb una safata amb fenc"
+      ],
+      "correctIndex": 2,
       "educationalTip": "Col·loca fenc fresc a un extrem de la safata o en una menjadora a sobre, ja que els agrada rosegar mentre fan les seves necessitats."
     },
     {
       "category": "SMALL_MAMMALS",
       "language": "CA",
       "statement": "Per què les rates domèstiques són especialment propenses a infeccions respiratòries si viuen sobre substrat amb pols o en aquaris poc ventilats?",
-      "options": ["Perquè tenen brànquies", "La majoria són portadores de Mycoplasma pulmonis, que s'activa amb l'amoníac de l'orina i la pols", "Respiren per la cua"],
-      "correctIndex": 1,
+      "options": [
+        "Respiren per la cua",
+        "Perquè tenen brànquies",
+        "La pols i l'amoníac activen bacteris respiratoris"
+      ],
+      "correctIndex": 2,
       "educationalTip": "Allotja les rates en gàbies de barrots ben ventilades (no en peixeres de vidre) i neteja el llit sovint."
     },
     {
       "category": "SMALL_MAMMALS",
       "language": "CA",
       "statement": "Quina funció tenen les bosses extensibles de les galtes (abazons) dels hàmsters?",
-      "options": ["Emmagatzemar aigua durant setmanes", "Transportar llavors seques, grans i material per al niu fins al seu cau subterrani", "Fer xiscles més forts"],
-      "correctIndex": 1,
+      "options": [
+        "Transportar llavors i material per al niu",
+        "Emmagatzemar aigua setmanes",
+        "Fer xiscles més forts"
+      ],
+      "correctIndex": 0,
       "educationalTip": "Evita aliments enganxosos com la mantega de cacauet: es poden quedar enganxats dins les galtes i causar infecció."
     },
     {
       "category": "SMALL_MAMMALS",
       "language": "CA",
       "statement": "Per què s'han de protegir tots els cables elèctrics amb tubs protectors a les habitacions on passegen conills, fures o rosegadors?",
-      "options": ["Perquè els cables acumulen pols", "Rosegar cables amb corrent pot causar cremades greus a la boca o electrocució mortal", "Perquè hi ensopeguen"],
-      "correctIndex": 1,
+      "options": [
+        "Perquè hi ensopeguen",
+        "Perquè acumulen pols",
+        "Rosegar-los causa cremades o electrocució"
+      ],
+      "correctIndex": 2,
       "educationalTip": "Protegir cables i sòcols manté segurs els petits mamífers durant les estones de llibertat."
     },
     {
       "category": "SMALL_MAMMALS",
       "language": "CA",
       "statement": "Quants anys solen viure els cobais amb un allotjament interior adequat i aportació diària de vitamina C?",
-      "options": ["D'1 a 2 anys", "De 5 a 8 anys", "De 15 a 20 anys"],
+      "options": [
+        "D'1 a 2 anys",
+        "De 5 a 8 anys",
+        "De 15 a 20 anys"
+      ],
       "correctIndex": 1,
       "educationalTip": "Els cobais necessiten recintes plans i amplis (com mòduls C&C) en lloc de les gàbies petites de botiga."
     },
@@ -308,15 +460,23 @@
       "category": "SMALL_MAMMALS",
       "language": "CA",
       "statement": "Què s'ha de fer si els incisius o molars d'un conill o cobai creixen en excés?",
-      "options": ["Tallar-los a casa amb tallaungles humà", "Portar-lo a un veterinari d'exòtics perquè els llimi amb instrumental adequat; no els tallis mai a casa", "Donar-li només plàtan tou"],
-      "correctIndex": 1,
+      "options": [
+        "Donar-li només plàtan tou",
+        "Tallar-los a casa amb tallaungles",
+        "Portar-lo a un veterinari d'exòtics per llimar-los"
+      ],
+      "correctIndex": 2,
       "educationalTip": "Tallar les dents a casa pot esquerdar-les fins a l'arrel i provocar abscessos mandibulars molt dolorosos."
     },
     {
       "category": "SMALL_MAMMALS",
       "language": "CA",
       "statement": "Què és l''autoungiment' (self-anointing) en els eriçons pigmeus africans?",
-      "options": ["Dutxar-se", "Llepar una olor nova fins a formar saliva escumosa i estendre-la sobre les seves pues", "Mudar les espines"],
+      "options": [
+        "Mudar les espines",
+        "Estendre saliva escumosa d'olors noves sobre les pues",
+        "Dutxar-se"
+      ],
       "correctIndex": 1,
       "educationalTip": "És una conducta completament normal de l'eriçó quan descobreix aromes o sabors nous."
     },
@@ -324,31 +484,47 @@
       "category": "SMALL_MAMMALS",
       "language": "CA",
       "statement": "Per què les fures dormen tan profundament que de vegades sembla que no es desperten en agafar-les ('ferret dead sleep')?",
-      "options": ["Perquè hibernen a l'hivern", "Dormen entre 14 i 18 hores al dia i entren en fases de son molt profund on triguen uns segons a reaccionar", "Perquè estan malaltes"],
-      "correctIndex": 1,
+      "options": [
+        "Entren en fases de son REM molt profund",
+        "Perquè estan malaltes",
+        "Perquè hibernen a l'hivern"
+      ],
+      "correctIndex": 0,
       "educationalTip": "Acaricia suaument la fura i deixa-li un minut perquè es desperti a poc a poc."
     },
     {
       "category": "SMALL_MAMMALS",
       "language": "CA",
       "statement": "Per què el fenc d'alfals s'ha de donar principalment a conills i cobais joves en creixement i no als adults sans?",
-      "options": ["Perquè als adults no els agrada el gust", "L'alfals és una lleguminosa molt rica en calci i proteïna que en adults afavoreix l'obesitat i els càlculs urinaris", "Perquè té espines"],
-      "correctIndex": 1,
+      "options": [
+        "Té massa calci i proteïna per a adults",
+        "Perquè té espines",
+        "Als adults no els agrada el gust"
+      ],
+      "correctIndex": 0,
       "educationalTip": "Cap als 6–7 mesos d'edat, passa del fenc d'alfals a fencs d'herba (fleol, prat, civada)."
     },
     {
       "category": "SMALL_MAMMALS",
       "language": "CA",
       "statement": "Quin especialista veterinari és el més indicat per tractar conills, cobais, hàmsters i fures?",
-      "options": ["Un veterinari especialista en animals exòtics", "Un biòleg marí", "Un esquilador de bestiar"],
-      "correctIndex": 0,
+      "options": [
+        "Un esquilador de bestiar",
+        "Un biòleg marí",
+        "Un veterinari especialista en animals exòtics"
+      ],
+      "correctIndex": 2,
       "educationalTip": "Els petits mamífers tenen fisiologia i sensibilitats a fàrmacs molt específiques: acudeix sempre a un veterinari d'exòtics."
     },
     {
       "category": "SMALL_MAMMALS",
       "language": "CA",
       "statement": "Què indica el 'flop' d'un conill (quan es deixa caure de cop de costat amb les potes estirades)?",
-      "options": ["Que s'ha desmaiat per malaltia", "Relaxació total i confiança absoluta: se sent completament segur al seu entorn", "Que vol sortir al carrer"],
+      "options": [
+        "Que s'ha desmaiat",
+        "Relaxació total i confiança en el seu entorn",
+        "Que vol sortir al carrer"
+      ],
       "correctIndex": 1,
       "educationalTip": "El 'flop' del conill és un dels millors senyals que confia plenament en tu."
     },
@@ -356,7 +532,11 @@
       "category": "SMALL_MAMMALS",
       "language": "CA",
       "statement": "Per què no s'ha d'agafar MAI un jerb, ratolí, rata o xinxilla per la punta de la cua?",
-      "options": ["Perquè tenen la cua enganxosa", "La pell de la cua es pot desprendre ('degloving') com a mecanisme de fugida i causar una lesió greu", "Perquè els fa esternudar"],
+      "options": [
+        "Perquè els fa esternudar",
+        "La pell es pot desprendre i causar ferides greus",
+        "Perquè tenen la cua enganxosa"
+      ],
       "correctIndex": 1,
       "educationalTip": "Agafa'ls sempre recollint-los suaument amb les mans en forma de bol o deixa que entrin dins d'un tub de cartró."
     },
@@ -364,7 +544,11 @@
       "category": "SMALL_MAMMALS",
       "language": "CA",
       "statement": "Contra quines malalties víriques greus s'han de vacunar els conills domèstics a Europa?",
-      "options": ["Parvovirus caní", "Mixomatosi i Malaltia Hemorràgica Vírica del Conill (RHDV1 i RHDV2)", "Leucèmia felina"],
+      "options": [
+        "Leucèmia felina",
+        "Mixomatosi i malaltia hemorràgica (RHDV)",
+        "Parvovirus caní"
+      ],
       "correctIndex": 1,
       "educationalTip": "Fins i tot els conills que no surten de casa necessiten vacunació anual, ja que els virus entren per sabates, insectes o fenc."
     },
@@ -372,7 +556,11 @@
       "category": "SMALL_MAMMALS",
       "language": "CA",
       "statement": "Per què els cobais necessiten temps diari de passeig en un espai tancat i segur a terra?",
-      "options": ["Per caçar ratolins", "Per fer exercici, explorar túnels, prevenir l'obesitat i enfortir el cor i les articulacions", "Per aprendre a enfilar-se als arbres"],
+      "options": [
+        "Per caçar ratolins",
+        "Fer exercici, explorar i prevenir l'obesitat",
+        "Per enfilar-se als arbres"
+      ],
       "correctIndex": 1,
       "educationalTip": "Amaga fulles verdes fresques dins de tubs de cartró per fomentar la recerca natural d'aliment."
     },
@@ -380,15 +568,23 @@
       "category": "SMALL_MAMMALS",
       "language": "CA",
       "statement": "Què és la 'porfirina' quan apareixen taques vermelloses o marronoses al voltant del nas o dels ulls d'una rata?",
-      "options": ["Sempre sang d'una ferida", "Una secreció natural de la glàndula de Harder que augmenta amb l'estrès, les al·lèrgies o infeccions respiratòries", "Colorant alimentari"],
-      "correctIndex": 1,
+      "options": [
+        "Secreció natural que augmenta amb estrès o infecció",
+        "Colorant alimentari",
+        "Sempre sang d'una ferida"
+      ],
+      "correctIndex": 0,
       "educationalTip": "Petites restes puntuals són normals, però molta porfirina acompanyada d'esternuts requereix revisió veterinària."
     },
     {
       "category": "SMALL_MAMMALS",
       "language": "CA",
       "statement": "Per què es desaconsellen les mescles de menjar tipus 'muesli' amb trossos de colors per a conills i cobais?",
-      "options": ["Perquè brillen a la foscor", "Trien només els trossos dolços i grassos i deixen el pinso nutritiu, provocant problemes dentals i digestius", "Perquè es dissolen a l'aire"],
+      "options": [
+        "Perquè brillen a la foscor",
+        "Trien només els trossos dolços i deixen el pinso",
+        "Perquè es dissolen a l'aire"
+      ],
       "correctIndex": 1,
       "educationalTip": "Ofereix pinso extrusionat uniforme a base de fleol en racions mesurades juntament amb fenc il·limitat."
     },
@@ -396,15 +592,23 @@
       "category": "SMALL_MAMMALS",
       "language": "CA",
       "statement": "Quin petit marsupial nocturn d'Austràlia planeja entre els arbres gràcies a una membrana anomenada patagi?",
-      "options": ["Petàur del sucre (sugar glider)", "Xinxilla", "Hàmster sirià"],
-      "correctIndex": 0,
-      "educationalTip": "Els petàurs del sucre són animals nocturns molt sociables amb dietes complexes de nèctar i proteïna."
+      "options": [
+        "Xinxilla",
+        "Petaure del sucre (sugar glider)",
+        "Hàmster sirià"
+      ],
+      "correctIndex": 1,
+      "educationalTip": "Els petaures del sucre són animals nocturns molt sociables amb dietes complexes de nèctar i proteïna."
     },
     {
       "category": "SMALL_MAMMALS",
       "language": "CA",
       "statement": "Com regulen la temperatura corporal els conills ja que no poden suar ni panteixar eficaçment?",
-      "options": ["Dissipen l'escalfor a través de la densa xarxa de vasos sanguinis de les seves orelles grans", "Rebolcant-se a la neu", "Perdent tot el pèl cada estiu"],
+      "options": [
+        "Dissipen l'escalfor pels vasos de les orelles",
+        "Perdent tot el pèl a l'estiu",
+        "Rebolcant-se a la neu"
+      ],
       "correctIndex": 0,
       "educationalTip": "No posis mai gel directament sobre les orelles del conill: ofereix ombra fresca, ventilació i rajoles fredes."
     },
@@ -412,7 +616,11 @@
       "category": "SMALL_MAMMALS",
       "language": "CA",
       "statement": "Per què petits mamífers com els hàmsters i ratolins són actius principalment al capvespre i de nit?",
-      "options": ["Són crepusculars/nocturns per evitar depredadors diürns a la natura", "No els agraden els colors del dia", "Les seves rodes només giren de nit"],
+      "options": [
+        "Són crepusculars/nocturns per evitar depredadors",
+        "Les rodes només giren de nit",
+        "No els agraden els colors del dia"
+      ],
       "correctIndex": 0,
       "educationalTip": "Evita despertar bruscament un hàmster de dia, ja que si s'espanta pot mossegar per defensa."
     },
@@ -420,15 +628,23 @@
       "category": "SMALL_MAMMALS",
       "language": "CA",
       "statement": "Quins materials segurs ajuden a desgastar els incisius de creixement continu de rosegadors i conills?",
-      "options": ["Joguines de plàstic pintat", "Branquetes sense tractar de pomer o salze, tubs de cartró i estores de fibra natural", "Paper d'alumini"],
-      "correctIndex": 1,
+      "options": [
+        "Branquetes de pomer o salze i cartró sense tinta",
+        "Paper d'alumini",
+        "Joguines de plàstic pintat"
+      ],
+      "correctIndex": 0,
       "educationalTip": "Evita branques d'arbres de fruita amb pinyol (cirerer, presseguer, prunera), ja que la seva fusta pot ser tòxica."
     },
     {
       "category": "SMALL_MAMMALS",
       "language": "CA",
       "statement": "Per què els cobais NO han de compartir gàbia amb conills?",
-      "options": ["Els conills porten el bacteri Bordetella sense símptomes que pot causar pneumònia mortal als cobais, i les seves coces els poden ferir", "Els cobais es mengen els conills", "Parlen idiomes diferents"],
+      "options": [
+        "Risc de pneumònia per Bordetella i lesions per coces",
+        "Parlen idiomes diferents",
+        "Els cobais es mengen els conills"
+      ],
       "correctIndex": 0,
       "educationalTip": "Allotja els conills amb altres conills esterilitzats i els cobais amb altres cobais."
     },
@@ -436,39 +652,59 @@
       "category": "SMALL_MAMMALS",
       "language": "CA",
       "statement": "Què sol indicar un ronc suau i curt d'un cobai mentre l'acaricies?",
-      "options": ["Un ronc curt i greu amb el cos relaxat indica benestar (mentre que un so agut i tens indica molèstia)", "Que té gana de carn", "Que està a punt de mossegar"],
-      "correctIndex": 0,
+      "options": [
+        "Que està a punt de mossegar",
+        "Un ronc curt i relaxat indica benestar",
+        "Que té gana de carn"
+      ],
+      "correctIndex": 1,
       "educationalTip": "La majoria de cobais prefereixen carícies suaus al cap i l'esquena més que a la part posterior."
     },
     {
       "category": "SMALL_MAMMALS",
       "language": "CA",
       "statement": "Per què sovint es recomana un bol ceràmic pesant d'aigua per als conills en lloc de només un abeurador d'ampolla?",
-      "options": ["Les ampolles estan prohibides", "Els conills beuen de manera molt més natural i còmoda d'un bol obert i es mantenen més ben hidratats", "Els bols escalfen l'aigua"],
-      "correctIndex": 1,
+      "options": [
+        "Els bols escalfen l'aigua",
+        "Les ampolles estan prohibides",
+        "Beuen de forma més natural i s'hidraten millor"
+      ],
+      "correctIndex": 2,
       "educationalTip": "Un bol ceràmic pesant evita que el bolquin i permet una postura natural del coll en beure."
     },
     {
       "category": "SMALL_MAMMALS",
       "language": "CA",
       "statement": "Què és la 'cua mullada' (ileïtis proliferativa) en hàmsters joves?",
-      "options": ["Seure dins el bol d'aigua", "Una infecció intestinal bacteriana greu desencadenada per l'estrès que causa diarrea severa i requereix antibiòtics urgents", "Una neteja habitual"],
-      "correctIndex": 1,
+      "options": [
+        "Una neteja habitual",
+        "Seure dins el bol d'aigua",
+        "Infecció intestinal bacteriana greu per estrès"
+      ],
+      "correctIndex": 2,
       "educationalTip": "Deixa que un hàmster acabat d'adoptar s'adapti tranquil·lament durant uns dies sense manipular-lo en excés."
     },
     {
       "category": "SMALL_MAMMALS",
       "language": "CA",
       "statement": "Com expressen les fures alegria i curiositat mentre juguen?",
-      "options": ["Fent un cloqueig suau ('dooking') mentre saltironegen", "Udolant a la lluna", "Quedant-se completament immòbils"],
-      "correctIndex": 0,
+      "options": [
+        "Quedant-se completament immòbils",
+        "Fent un cloqueig suau ('dooking') en saltar",
+        "Udolant a la lluna"
+      ],
+      "correctIndex": 1,
       "educationalTip": "El 'dooking' és un so rialler molt característic que fan les fures quan s'ho passen bé."
     },
     {
       "category": "SMALL_MAMMALS",
       "language": "CA",
       "statement": "Per què els conills i cobais amaguen tan bé els primers signes de dolor o malaltia?",
-      "options": ["Perquè no tenen receptors del dolor", "Com a animals presa a la natura, mostrar debilitat atrau els depredadors", "Perquè es curen a l'instant"],
+      "options": [
+        "No tenen receptors del dolor",
+        "Com a animals presa, mostrar debilitat atrau depredadors",
+        "Es curen a l'instant"
+      ],
       "correctIndex": 1,
       "educationalTip": "Vigila cada dia la gana, el consum d'aigua, la postura i la mida i quantitat de les deposicions."
     },
@@ -476,23 +712,35 @@
       "category": "SMALL_MAMMALS",
       "language": "CA",
       "statement": "Quin és el millor substrat per a la safata higiènica d'un conill?",
-      "options": ["Sorra aglomerant d'argila per a gats", "Pèl·lets de paper reciclat o de fusta sense additius coberts amb una capa generosa de fenc fresc", "Cristalls de sílice perfumats"],
-      "correctIndex": 1,
+      "options": [
+        "Sorra aglomerant per a gats",
+        "Cristalls de sílice perfumats",
+        "Pèl·lets de paper reciclat o fusta sense additius"
+      ],
+      "correctIndex": 2,
       "educationalTip": "No facis servir mai sorra aglomerant de gat per a conills o rosegadors: si la ingereixen en netejar-se causa obstruccions mortals."
     },
     {
       "category": "SMALL_MAMMALS",
       "language": "CA",
       "statement": "Per què els hàmsters nans (com el Roborovski o el rus) necessiten un bany de sorra al seu hàbitat?",
-      "options": ["Per fer castells de sorra", "Rebolcar-se en sorra fina sense pols manté el seu pelatge net i els proporciona enriquiment natural", "Per menjar-se la sorra"],
-      "correctIndex": 1,
+      "options": [
+        "Neteja el pelatge i aporta enriquiment natural",
+        "Per menjar-se la sorra",
+        "Per fer castells de sorra"
+      ],
+      "correctIndex": 0,
       "educationalTip": "Fes servir sorra fina de quars sense pols en lloc de pols molt volàtil de xinxilla per protegir les seves vies respiratòries."
     },
     {
       "category": "SMALL_MAMMALS",
       "language": "CA",
       "statement": "Què és la 'inclinació de cap' (head tilt o torticoli) en conills i rosegadors?",
-      "options": ["Escoltar música", "Un símptoma neurològic o d'infecció de l'oïda interna (sovint associat a E. cuniculi) que requereix diagnòstic veterinari ràpid", "Una postura per fer fotos"],
+      "options": [
+        "Una postura per fer fotos",
+        "Símptoma d'infecció d'oïda interna o neurològic",
+        "Escoltar música"
+      ],
       "correctIndex": 1,
       "educationalTip": "Amb tractament veterinari precoç i un entorn encoixinat segur, molts conills es recuperen molt bé."
     },
@@ -500,7 +748,11 @@
       "category": "SMALL_MAMMALS",
       "language": "CA",
       "statement": "Per què les xinxilles necessiten gàbies altes de diversos nivells amb prestatges de fusta massissa?",
-      "options": ["Perquè els encanta nedar", "Als Andes són àgils saltadores de roques i necessiten espai vertical per saltar amb seguretat", "Perquè fan nius d'ocell"],
+      "options": [
+        "Perquè fan nius d'ocell",
+        "Són saltadores àgils i necessiten espai vertical",
+        "Perquè els encanta nedar"
+      ],
       "correctIndex": 1,
       "educationalTip": "Evita prestatges de plàstic a les gàbies de xinxilles, ja que rosegar i empassar plàstic causa obstruccions intestinals."
     },
@@ -508,7 +760,11 @@
       "category": "SMALL_MAMMALS",
       "language": "CA",
       "statement": "Com s'han d'introduir les verdures de fulla fresca a un conill o cobai que no n'ha menjat mai?",
-      "options": ["Donar un bol gegant de deu verdures noves de cop", "Introduir una verdura nova cada vegada en porcions petites durant uns dies vigilant les deposicions", "Bullir totes les verdures abans"],
+      "options": [
+        "Donar deu verdures noves de cop",
+        "D'una en una i en petites quantitats",
+        "Bullir totes les verdures"
+      ],
       "correctIndex": 1,
       "educationalTip": "La introducció gradual permet que la flora intestinal s'adapti sense gasos ni diarrees."
     },
@@ -516,23 +772,35 @@
       "category": "SMALL_MAMMALS",
       "language": "CA",
       "statement": "Quina opció d'allotjament interior es considera ideal per a un conill domèstic?",
-      "options": ["Una gàbia petita de 60 cm", "Viure lliure en una habitació protegida o en un parc ampli (X-pen) amb refugis i catifes", "Una peixera de vidre"],
-      "correctIndex": 1,
+      "options": [
+        "Habitació protegida o parc ampli (X-pen)",
+        "Una peixera de vidre",
+        "Una gàbia petita de 60 cm"
+      ],
+      "correctIndex": 0,
       "educationalTip": "Els parcs amplis permeten que el conill s'estiri, salti i es posi dret sobre les potes del darrere còmodament."
     },
     {
       "category": "SMALL_MAMMALS",
       "language": "CA",
       "statement": "Què significa que un conill et llepi la mà, la roba o el front?",
-      "options": ["Que pensa que estàs brut", "L'empolainament social és una mostra d'afecte profund, confiança i acceptació dins el seu grup", "Que té gana"],
-      "correctIndex": 1,
+      "options": [
+        "Mostra d'afecte, confiança i vincle social",
+        "Que té gana",
+        "Que pensa que estàs brut"
+      ],
+      "correctIndex": 0,
       "educationalTip": "Acariciar suaument el front i les galtes del conill correspon al seu gest d'afecte."
     },
     {
       "category": "SMALL_MAMMALS",
       "language": "CA",
       "statement": "Per què les fures necessiten revisions veterinàries anuals i vacunació (com contra el brom caní)?",
-      "options": ["Les fures són molt sensibles al brom caní, que és gairebé sempre mortal sense vacuna", "Per retallar-los les ales", "Per canviar el color del pelatge"],
+      "options": [
+        "Són molt vulnerables al brom caní mortal",
+        "Per retallar-los les ales",
+        "Per canviar el color del pelatge"
+      ],
       "correctIndex": 0,
       "educationalTip": "Les fures també poden encomanar-se de la grip humana: renta't les mans i evita el contacte estret si estàs refredat."
     },
@@ -540,71 +808,107 @@
       "category": "SMALL_MAMMALS",
       "language": "CA",
       "statement": "Què és un 'refugi' (caseta) i per què és indispensable en qualsevol recinte de petits mamífers?",
-      "options": ["Una decoració per a humans", "Un amagatall tancat amb dues sortides que dona seguretat als animals presa i redueix l'estrès", "Una caixa per guardar pinso"],
-      "correctIndex": 1,
+      "options": [
+        "Amagatall amb dues sortides que dona seguretat",
+        "Una caixa per guardar pinso",
+        "Una decoració per a humans"
+      ],
+      "correctIndex": 0,
       "educationalTip": "Dues sortides eviten que un company quedi bloquejat dins del refugi."
     },
     {
       "category": "SMALL_MAMMALS",
       "language": "CA",
       "statement": "Cada quant s'han de tallar les ungles d'un conill o d'un cobai?",
-      "options": ["Un cop cada cinc anys", "Cada 4 o 6 setmanes perquè no s'enrotllin ni s'enganxin als teixits", "Mai"],
-      "correctIndex": 1,
+      "options": [
+        "Cada 4 o 6 setmanes",
+        "Un cop cada cinc anys",
+        "Mai"
+      ],
+      "correctIndex": 0,
       "educationalTip": "Il·lumina les ungles fosques per sota amb una llanterna petita per veure la vena rosada abans de tallar."
     },
     {
       "category": "SMALL_MAMMALS",
       "language": "CA",
       "statement": "Per què les protectores i santuaris són excel·lents llocs per adoptar conills, cobais i rates?",
-      "options": ["Els animals ja estan revisats, sovint esterilitzats o en parella estable, i l'equip t'assessora segons la teva llar", "Són animals capturats en llibertat", "No necessiten cures"],
-      "correctIndex": 0,
+      "options": [
+        "Són animals capturats en llibertat",
+        "No necessiten cures",
+        "Estan revisats, sovint esterilitzats i assessorats"
+      ],
+      "correctIndex": 2,
       "educationalTip": "Conills i cobais pateixen molt abandonament després de compres impulsives: adoptar salva vides!"
     },
     {
       "category": "SMALL_MAMMALS",
       "language": "CA",
       "statement": "Quina herba aromàtica és un premi segur i saludable per a conills, cobais i xinxilles?",
-      "options": ["Coriandre o alfàbrega", "Fulles de ruibarbre", "Fulles de ceba"],
-      "correctIndex": 0,
+      "options": [
+        "Fulles de ceba",
+        "Fulles de ruibarbre",
+        "Coriandre o alfàbrega"
+      ],
+      "correctIndex": 2,
       "educationalTip": "No donis mai fulles de ruibarbre, ceba, all ni fulles de patata, ja que són tòxiques per als petits herbívors."
     },
     {
       "category": "SMALL_MAMMALS",
       "language": "CA",
       "statement": "Què acostuma a indicar que un hàmster, ratolí o conill mossegui els barrots de la gàbia?",
-      "options": ["Que li encanta el gust del metall", "Avorriment, un recinte massa petit o manca d'enriquiment i farratge", "Que li estan sortint les dents de llet"],
-      "correctIndex": 1,
+      "options": [
+        "Avorriment, gàbia petita o manca d'enriquiment",
+        "Li encanta el gust del metall",
+        "Li surten les dents de llet"
+      ],
+      "correctIndex": 0,
       "educationalTip": "Ampliar l'espai i escampar menjar pel substrat fomenta l'exploració natural en lloc de rosegar barrots."
     },
     {
       "category": "SMALL_MAMMALS",
       "language": "CA",
       "statement": "Per què els cobais necessiten més superfície plana a terra del que molta gent pensa (almenys 0,7–1,0 m² per parella)?",
-      "options": ["Perquè escalen parets verticals", "No escalen verticalment, així que depenen totalment de l'espai horitzontal per córrer i fer exercici", "Caven túnels de dos metres"],
-      "correctIndex": 1,
+      "options": [
+        "Perquè escalen parets verticals",
+        "Caven túnels de dos metres",
+        "No escalen i necessiten espai horitzontal per córrer"
+      ],
+      "correctIndex": 2,
       "educationalTip": "Els recintes modulars C&C són econòmics i molt fàcils d'ampliar per a cobais."
     },
     {
       "category": "SMALL_MAMMALS",
       "language": "CA",
       "statement": "Quina sol ser la causa de l''orina vermellosa o taronja' en els conills?",
-      "options": ["Sempre una hemorràgia interna greu", "Pigments vegetals inofensius (porfirines) d'aliments com la dent de lleó o la pastanaga (la sang real apareix en coàguls o amb dolor)", "Beure massa aigua"],
-      "correctIndex": 1,
+      "options": [
+        "Pigments vegetals inofensius (porfirines) de la dieta",
+        "Beure massa aigua",
+        "Sempre una hemorràgia interna"
+      ],
+      "correctIndex": 0,
       "educationalTip": "Si no hi ha esforç en orinar ni coàguls, sol ser pigment vegetal; consulta el veterinari si tens dubtes."
     },
     {
       "category": "SMALL_MAMMALS",
       "language": "CA",
       "statement": "Com demostren confiança i afecte les rates domèstiques cap a les persones?",
-      "options": ["Llepant suaument els dits, fent petarrelleig de dents i enfilant-se a les espatlles", "Udolant", "Enterrant-se durant mesos"],
-      "correctIndex": 0,
+      "options": [
+        "Udolant",
+        "Enterrant-se durant mesos",
+        "Llepant els dits, petarrellejant i pujant a l'espatlla"
+      ],
+      "correctIndex": 2,
       "educationalTip": "La interacció diària i amable converteix les rates domèstiques en companyes extraordinàriament afectuoses."
     },
     {
       "category": "SMALL_MAMMALS",
       "language": "CA",
       "statement": "Per què els petits mamífers NO s'han d'allotjar mai a l'exterior exposats al clima i als depredadors?",
-      "options": ["Perquè l'aire exterior no té oxigen", "La calor extrema, el fred intens, la humitat, les mosques i l'estrès per depredadors posen en greu risc la seva vida", "Perquè es tornen nocturns"],
+      "options": [
+        "Perquè es tornen nocturns",
+        "Risc greu per clima extrem, mosques i depredadors",
+        "L'aire exterior no té oxigen"
+      ],
       "correctIndex": 1,
       "educationalTip": "Viure dins de casa protegeix els petits mamífers de cops de calor, paràsits com la miasi i depredadors."
     },
@@ -612,31 +916,47 @@
       "category": "SMALL_MAMMALS",
       "language": "CA",
       "statement": "Què és la 'miasi' (flystrike) en conills i cobais bruts o a l'exterior?",
-      "options": ["Jugar amb mosques de joguina", "Una urgència mortal en què les mosques ponen ous sobre el pèl humit i les larves lesionen la pell ràpidament", "Una muda normal"],
-      "correctIndex": 1,
+      "options": [
+        "Una muda normal",
+        "Jugar amb mosques de joguina",
+        "Urgència mortal per larves de mosca al pèl humit"
+      ],
+      "correctIndex": 2,
       "educationalTip": "Mantenir la safata impecable, allotjar-los dins de casa i revisar la zona posterior cada dia prevé la miasi."
     },
     {
       "category": "SMALL_MAMMALS",
       "language": "CA",
       "statement": "Quin petit mamífer té bosses a les galtes, cua curta i li encanta córrer diversos quilòmetres cada nit en una roda?",
-      "options": ["Hàmster", "Cobai", "Conill"],
-      "correctIndex": 0,
+      "options": [
+        "Conill",
+        "Hàmster",
+        "Cobai"
+      ],
+      "correctIndex": 1,
       "educationalTip": "Una roda silenciosa de superfície llisa permet al hàmster satisfer el seu instint natural de córrer de nit."
     },
     {
       "category": "SMALL_MAMMALS",
       "language": "CA",
       "statement": "Per què la paciència és clau quan adoptes un conill, un cobai o un hàmster?",
-      "options": ["Perquè no reconeixen mai els humans", "Com a animals presa petits, necessiten rutines tranquil·les i presència suau arran de terra per guanyar confiança al seu ritme", "Perquè dormen un any sencer"],
-      "correctIndex": 1,
+      "options": [
+        "Com a animals presa, guanyen confiança a poc a poc",
+        "Perquè dormen un any sencer",
+        "No reconeixen mai els humans"
+      ],
+      "correctIndex": 0,
       "educationalTip": "Seu tranquil·lament a prop i ofereix petites herbes de la mà: deixar que s'acostin sols crea una confiança duradora."
     },
     {
       "category": "SMALL_MAMMALS",
       "language": "CA",
       "statement": "Quina és la regla d'or abans d'adoptar qualsevol petit mamífer?",
-      "options": ["Comprar la gàbia més petita de la botiga", "Informar-se abans sobre l'esperança de vida, la mida del recinte, les necessitats socials i el veterinari d'exòtics", "Assumir que són 'mascotes fàcils' sense cures"],
+      "options": [
+        "Assumir que són 'mascotes fàcils' sense cures",
+        "Informar-se d'hàbitat, vida, companyia i veterinari",
+        "Comprar la gàbia més petita"
+      ],
       "correctIndex": 1,
       "educationalTip": "Els petits mamífers tenen grans personalitats i mereixen la mateixa atenció responsable que un gos o un gat!"
     },
@@ -644,15 +964,23 @@
       "category": "SMALL_MAMMALS",
       "language": "CA",
       "statement": "Per què les pastanagues i les pomes s'han de donar als conills només en rodanxes petites i no senceres cada dia?",
-      "options": ["Perquè les pastanagues són tòxiques", "Les arrels i fruites tenen molts sucres naturals que poden causar sobrepès i desequilibri intestinal", "Perquè no poden mossegar aliments cruixents"],
-      "correctIndex": 1,
+      "options": [
+        "No poden mossegar aliments cruixents",
+        "Les pastanagues són tòxiques",
+        "Tenen massa sucre natural per a ús diari"
+      ],
+      "correctIndex": 2,
       "educationalTip": "Malgrat els dibuixos animats, el fenc i les fulles verdes —i no les pastanagues— són la base real de la seva dieta."
     },
     {
       "category": "SMALL_MAMMALS",
       "language": "CA",
       "statement": "Què és l'alimentació per dispersió ('scatter feeding') en petits mamífers?",
-      "options": ["Llençar menjar fora de la gàbia", "Escampar el pinso i les herbes seques pel fenc o el substrat perquè busquin l'aliment de manera natural", "Donar menjar només un cop per setmana"],
+      "options": [
+        "Donar menjar un cop per setmana",
+        "Escampar menjar pel fenc per fomentar el farratge",
+        "Llençar menjar fora de la gàbia"
+      ],
       "correctIndex": 1,
       "educationalTip": "Escampar l'aliment converteix l'hora de menjar en un joc d'exploració estimulant."
     },
@@ -660,47 +988,71 @@
       "category": "SMALL_MAMMALS",
       "language": "CA",
       "statement": "Quins petits mamífers són famosos per dormir arrupits dins d'hamaques penjants i sacs de tela?",
-      "options": ["Fures i rates domèstiques", "Conills", "Eriçons"],
-      "correctIndex": 0,
+      "options": [
+        "Conills",
+        "Fures i rates domèstiques",
+        "Eriçons"
+      ],
+      "correctIndex": 1,
       "educationalTip": "Renta regularment les hamaques amb detergent sense perfum per cuidar les seves vies respiratòries."
     },
     {
       "category": "SMALL_MAMMALS",
       "language": "CA",
       "statement": "Per què els conills mouen el nas ràpidament quan estan desperts i atents?",
-      "options": ["Perquè estan refredats", "El moviment ràpid fa circular l'aire pels receptors olfactius per analitzar l'entorn; quan s'alenteix indica relaxació profunda", "Perquè estan esternudant"],
-      "correctIndex": 1,
+      "options": [
+        "Perquè estan esternudant",
+        "Perquè estan refredats",
+        "Analitzen olors de l'entorn; lent indica relaxació"
+      ],
+      "correctIndex": 2,
       "educationalTip": "Quan un conill dorm profundament, el moviment del nas gairebé s'atura del tot."
     },
     {
       "category": "SMALL_MAMMALS",
       "language": "CA",
       "statement": "Què passa amb els incisius d'un conill o d'un rosegador durant tota la seva vida?",
-      "options": ["Cauen als dos anys", "Creixen contínuament (dents elodontes) i depenen del fenc fibrós i de mossegadors segurs per desgastar-se", "Deixen de créixer a les 4 setmanes"],
-      "correctIndex": 1,
+      "options": [
+        "Creixen contínuament i es desgasten amb fenc",
+        "Deixen de créixer a les 4 setmanes",
+        "Cauen als dos anys"
+      ],
+      "correctIndex": 0,
       "educationalTip": "Els incisius d'un conill creixen uns 2–3 mm per setmana: el fenc és la seva llima natural."
     },
     {
       "category": "SMALL_MAMMALS",
       "language": "CA",
       "statement": "Per què s'ha d'evitar la música molt alta, lladrucs o crits sobtats prop dels recintes de petits mamífers?",
-      "options": ["Perquè són sords", "La seva oïda fina i l'instint de presa fan que els sorolls forts provoquin estrès crònic i por", "Perquè prefereixen heavy metal"],
-      "correctIndex": 1,
+      "options": [
+        "Perquè són sords",
+        "Prefereixen heavy metal",
+        "La seva oïda fina pateix estrès crònic i por"
+      ],
+      "correctIndex": 2,
       "educationalTip": "Situa el seu recinte en una sala tranquil·la, sense corrents d'aire i allunyada d'altres depredadors."
     },
     {
       "category": "SMALL_MAMMALS",
       "language": "CA",
       "statement": "Com es pot reduir la irritació per pols del fenc en petits mamífers sensibles?",
-      "options": ["Donant antihistamínics cada dia", "Sacsejant el fenc a l'exterior abans de posar-lo a la menjadora i triant fenc de fleol o de prat baix en pols", "Deixant de donar fenc"],
-      "correctIndex": 1,
+      "options": [
+        "Deixant de donar fenc",
+        "Donant antihistamínics cada dia",
+        "Sacsejant el fenc fora i triant varietats sense pols"
+      ],
+      "correctIndex": 2,
       "educationalTip": "No deixis mai de donar fenc: simplement sacseja'l per treure'n la pols fina o prova fenc de prat."
     },
     {
       "category": "SMALL_MAMMALS",
       "language": "CA",
       "statement": "Per què els conills poden girar cada orella de manera independent fins a 270 graus?",
-      "options": ["Per ventar-se com ales", "Per captar sons febles des de diferents direccions alhora i detectar depredadors", "Per mantenir l'equilibri nedant"],
+      "options": [
+        "Per mantenir l'equilibri nedant",
+        "Per captar sons en dues direccions i detectar perills",
+        "Per ventar-se com ales"
+      ],
       "correctIndex": 1,
       "educationalTip": "Els conills belier (d'orelles caigudes) poden acumular més cerumen, així que revisa'ls les orelles suaument cada setmana."
     },
@@ -708,15 +1060,23 @@
       "category": "SMALL_MAMMALS",
       "language": "CA",
       "statement": "Quina és la manera més segura de transportar un petit mamífer al veterinari d'exòtics?",
-      "options": ["En una caixa de sabates sense forats", "En un transportí rígid segur i ben ventilat, amb una tovallola antilliscant i fenc amb la seva olor familiar", "Solt al tablier del cotxe"],
-      "correctIndex": 1,
+      "options": [
+        "Transportí rígid ventilat amb tovallola i fenc",
+        "Caixa de sabates sense forats",
+        "Solt al tablier del cotxe"
+      ],
+      "correctIndex": 0,
       "educationalTip": "En parelles unides (conills, cobais, rates), portar junts els dos companys al transportí redueix l'estrès del viatge."
     },
     {
       "category": "SMALL_MAMMALS",
       "language": "CA",
       "statement": "Per què adoptar una parella ja unida de conills o cobais sol ser més senzill que ajuntar dos desconeguts més tard?",
-      "options": ["Perquè les parelles unides no mengen", "Ja s'estimen i es netegen mútuament, aportant companyia immediata i evitant la solitud", "Comparteixen un bol minúscul"],
+      "options": [
+        "Les parelles unides no mengen",
+        "Ja s'estimen i eviten la solitud des del primer dia",
+        "Comparteixen un bol minúscul"
+      ],
       "correctIndex": 1,
       "educationalTip": "Les protectores solen tenir parelles ja vinculades que busquen adoptar-se juntes!"
     },
@@ -724,15 +1084,23 @@
       "category": "SMALL_MAMMALS",
       "language": "CA",
       "statement": "Quina funció té marcar amb glàndules odoríferes (com fregar la barbeta) per als petits mamífers?",
-      "options": ["Neteja el pelatge", "Les marques d'olor familiar fan que l'entorn resulti predictible, segur i reconfortant", "Esmola les ungles"],
-      "correctIndex": 1,
+      "options": [
+        "Neteja el pelatge",
+        "Esmola les ungles",
+        "Fa que el territori sigui predictible i segur"
+      ],
+      "correctIndex": 2,
       "educationalTip": "Quan netegis el recinte, deixa una joguina o un trosset de llit net amb la seva olor perquè reconegui casa seva."
     },
     {
       "category": "SMALL_MAMMALS",
       "language": "CA",
       "statement": "Quines plantes habituals de jardí i d'interior són tòxiques per a conills i cobais?",
-      "options": ["Dent de lleó i plantatge", "Lliris, heura, didalera i plantes d'interior com potus o filodendre", "Herba de fleol"],
+      "options": [
+        "Herba de fleol",
+        "Lliris, heura, didalera, potus i filodendre",
+        "Dent de lleó i plantatge"
+      ],
       "correctIndex": 1,
       "educationalTip": "Mantén totes les plantes ornamentals fora del seu abast durant el temps de passeig lliure."
     },
@@ -740,7 +1108,11 @@
       "category": "SMALL_MAMMALS",
       "language": "CA",
       "statement": "Per què les xinxilles tenen entre 50 i 80 pèls per cada fol·licle pilós (enfront d'1 en els humans)?",
-      "options": ["Per suportar el fred extrem dels Andes, i aquesta densitat també impedeix que hi visquin puces", "Per surar a l'aigua", "Per canviar de color cada dia"],
+      "options": [
+        "Aïlla del fred extrem i impedeix que hi visquin puces",
+        "Per surar a l'aigua",
+        "Per canviar de color cada dia"
+      ],
       "correctIndex": 0,
       "educationalTip": "Per aquesta densitat de pèl, les xinxilles pateixen cops de calor fàcilment i necessiten ambients frescos i secs."
     },
@@ -748,56 +1120,84 @@
       "category": "SMALL_MAMMALS",
       "language": "CA",
       "statement": "Quin és el millor premi per generar confiança durant l'ensinistrament en positiu d'un conill, una rata o un cobai?",
-      "options": ["Renyar-los", "Trossets minúsculs d'herbes aromàtiques preferides, civada o pinso acompanyats d'una veu suau", "Aplaudir fort"],
-      "correctIndex": 1,
+      "options": [
+        "Trossets d'herbes o civada amb veu suau",
+        "Aplaudir fort",
+        "Renyar-los"
+      ],
+      "correctIndex": 0,
       "educationalTip": "Conills, rates i cobais poden aprendre a tocar un punter, girar i venir quan els crides amb reforç positiu!"
     },
     {
       "category": "SMALL_MAMMALS",
       "language": "CA",
       "statement": "Per què els conills i cobais han de tenir sempre accés il·limitat a aigua fresca i neta?",
-      "options": ["La deshidratació alenteix ràpidament el trànsit intestinal i pot provocar estasi digestiva o càlculs urinaris", "Només beuen un cop al mes", "L'aigua dissol les dents"],
-      "correctIndex": 0,
+      "options": [
+        "Només beuen un cop al mes",
+        "La deshidratació causa estasi digestiva i càlculs",
+        "L'aigua dissol les dents"
+      ],
+      "correctIndex": 1,
       "educationalTip": "Revisa els bols i els broquets dels abeuradors dues vegades al dia per assegurar-te que surt aigua."
     },
     {
       "category": "SMALL_MAMMALS",
       "language": "CA",
       "statement": "Què és el 'barbering' en cobais, ratolins o conills?",
-      "options": ["Anar a la perruqueria", "Mossegar en excés el pèl propi o d'un company per estrès, avorriment, manca d'espai o falta de fibra de fenc", "Muda d'hivern"],
-      "correctIndex": 1,
+      "options": [
+        "Mossegar el pèl per estrès, avorriment o poca fibra",
+        "Muda d'hivern",
+        "Anar a la perruqueria"
+      ],
+      "correctIndex": 0,
       "educationalTip": "Augmentar el fenc, l'espai i els refugis ajuda a resoldre aquesta conducta relacionada amb l'estrès."
     },
     {
       "category": "SMALL_MAMMALS",
       "language": "CA",
       "statement": "Com comunica un conill que està enfadat o incòmode si poses la mà de cop dins del seu espai?",
-      "options": ["Roncant fort", "Fent un grunyit suau, llançant-se endavant o colpejant amb les potes davanteres per demanar espai", "Movent les orelles com una cua"],
-      "correctIndex": 1,
+      "options": [
+        "Roncant fort",
+        "Movent les orelles com una cua",
+        "Grunyint suau o empenyent amb les potes davanteres"
+      ],
+      "correctIndex": 2,
       "educationalTip": "Respectar el 'no' d'un conill aturant-se i deixant que s'acosti ell evita mossegades defensives."
     },
     {
       "category": "SMALL_MAMMALS",
       "language": "CA",
       "statement": "Per què el folre polar (fleece) sobre capa absorbent és tan popular entre els cuidadors de cobais?",
-      "options": ["Perquè els cobais se'l mengen", "Drena la humitat cap avall mantenint la superfície seca, protegeix les potes delicades i és reutilitzable", "No cal rentar-lo mai"],
-      "correctIndex": 1,
+      "options": [
+        "No cal rentar-lo mai",
+        "Perquè els cobais se'l mengen",
+        "Drena la humitat, protegeix les potes i és reutilitzable"
+      ],
+      "correctIndex": 2,
       "educationalTip": "Escombra les deposicions cada dia i renta les mantes polars amb detergent sense perfum."
     },
     {
       "category": "SMALL_MAMMALS",
       "language": "CA",
       "statement": "Quina és la part més gratificant de compartir la llar amb un petit mamífer adoptat?",
-      "options": ["Que no cal netejar mai", "Veure com un animal presa tímid floreix en un company curiós i afectuós que salta d'alegria", "Que viu en caixes minúscules"],
-      "correctIndex": 1,
+      "options": [
+        "Veure un animal tímid florir i saltar d'alegria",
+        "Que no cal netejar mai",
+        "Que viu en caixes minúscules"
+      ],
+      "correctIndex": 0,
       "educationalTip": "Cada petita vida compta: les cures responsables converteixen els petits mamífers en membres inoblidables de la família!"
     },
     {
       "category": "SMALL_MAMMALS",
       "language": "CA",
       "statement": "Per què convé revisar sempre la planta de les potes del teu petit mamífer durant el control setmanal de salut?",
-      "options": ["Per comptar-li els dits", "Per detectar a temps enrogiment o pèrdua de pèl als talons abans que es desenvolupi una pododermatitis dolorosa", "Per prendre-li el pols"],
-      "correctIndex": 1,
+      "options": [
+        "Per prendre-li el pols",
+        "Per comptar-li els dits",
+        "Detectar enrogiment abans que surti pododermatitis"
+      ],
+      "correctIndex": 2,
       "educationalTip": "Un terra tou, la higiene diària i un pes saludable mantenen les seves potes sense dolor."
     }
   ]

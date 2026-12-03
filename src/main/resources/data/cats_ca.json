@@ -4,8 +4,8 @@
       "category": "CATS",
       "language": "CA",
       "statement": "Quin sabor no poden detectar els gats a causa d'una mutació genètica als seus receptors gustatius?",
-      "options": ["Amarg", "Dolç", "Salat"],
-      "correctIndex": 1,
+      "options": ["Dolç", "Amarg", "Salat"],
+      "correctIndex": 0,
       "educationalTip": "Els gats són carnívors estrictes i no tenen cap necessitat nutricional d'aliments ensucrats."
     },
     {
@@ -52,48 +52,48 @@
       "category": "CATS",
       "language": "CA",
       "statement": "Quin és el propòsit principal del parpelleig lent d'un gat dirigit a una persona o a un altre gat?",
-      "options": ["Netejar pols de la còrnia", "Comunicar confiança, afecte i absència d'agressivitat", "Ajustar la pupil·la a la llum intensa"],
-      "correctIndex": 1,
+      "options": ["Comunicar confiança, afecte i absència d'agressivitat", "Netejar pols de la còrnia", "Ajustar la pupil·la a la llum intensa"],
+      "correctIndex": 0,
       "educationalTip": "Torna-li el parpelleig lent al teu gat: és una de les millors maneres de transmetre-li seguretat."
     },
     {
       "category": "CATS",
       "language": "CA",
       "statement": "Quin percentatge aproximat de la seva vida passen dormint els gats domèstics?",
-      "options": ["Al voltant del 40%", "Al voltant del 50%", "Al voltant del 70%"],
-      "correctIndex": 2,
+      "options": ["Al voltant del 40%", "Al voltant del 70%", "Al voltant del 50%"],
+      "correctIndex": 1,
       "educationalTip": "Els gats dormen entre 12 i 16 hores al dia; ofereix-los llocs alts i còmodes i estones de joc diari."
     },
     {
       "category": "CATS",
       "language": "CA",
       "statement": "Com es deia la primera gata llançada a l'espai per França l'any 1963?",
-      "options": ["Félicette", "Belka", "Minette"],
-      "correctIndex": 0,
+      "options": ["Belka", "Minette", "Félicette"],
+      "correctIndex": 2,
       "educationalTip": "Félicette era una gata de carrer de París; els gats de refugi tenen una personalitat i resiliència admirables."
     },
     {
       "category": "CATS",
       "language": "CA",
       "statement": "Com s'anomenen les petites espines orientades cap enrere de la llengua del gat que l'ajuden a empolainar-se?",
-      "options": ["Vellositats", "Papil·les filiformes", "Cilis"],
-      "correctIndex": 1,
+      "options": ["Papil·les filiformes", "Vellositats", "Cilis"],
+      "correctIndex": 0,
       "educationalTip": "Raspallar el teu gat sovint redueix les boles de pèl que s'empassa quan es neteja."
     },
     {
       "category": "CATS",
       "language": "CA",
       "statement": "Quina flor domèstica habitual és mortalment tòxica per als gats, fins i tot en quantitats mínimes de pol·len o aigua del gerro?",
-      "options": ["Roses", "Orquídies", "Lliris (Lilium)"],
-      "correctIndex": 2,
+      "options": ["Roses", "Lliris (Lilium)", "Orquídies"],
+      "correctIndex": 1,
       "educationalTip": "No tinguis mai lliris a casa si convius amb gats: fins i tot llepar una mica de pol·len pot provocar fallada renal."
     },
     {
       "category": "CATS",
       "language": "CA",
       "statement": "Quina és la freqüència cardíaca normal en repòs d'un gat en batecs per minut?",
-      "options": ["De 60 a 90 bpm", "De 140 a 220 bpm", "De 250 a 300 bpm"],
-      "correctIndex": 1,
+      "options": ["De 60 a 90 bpm", "De 250 a 300 bpm", "De 140 a 220 bpm"],
+      "correctIndex": 2,
       "educationalTip": "L'estrès al veterinari pot accelerar-li el pols; acostumar-lo al transportí a casa fa les visites molt més tranquil·les."
     },
     {
@@ -108,40 +108,40 @@
       "category": "CATS",
       "language": "CA",
       "statement": "Quina espècie de felí silvestre és l'avantpassat directe del gat domèstic modern?",
-      "options": ["El linx eurasiàtic", "L'ocelot", "El gat salvatge africà (Felis lybica)"],
-      "correctIndex": 2,
+      "options": ["El linx eurasiàtic", "El gat salvatge africà (Felis lybica)", "L'ocelot"],
+      "correctIndex": 1,
       "educationalTip": "Els gats d'interior conserven l'instint caçador: fes servir canyes amb plomes per estimular-los."
     },
     {
       "category": "CATS",
       "language": "CA",
       "statement": "Com s'anomena el reflex que permet a un gat que cau girar el cos a l'aire i aterrar de peus?",
-      "options": ["Reflex de redreçament", "Reflex de Moro", "Reflex vestíbul-ocular"],
-      "correctIndex": 0,
+      "options": ["Reflex de Moro", "Reflex vestíbul-ocular", "Reflex de redreçament"],
+      "correctIndex": 2,
       "educationalTip": "Tot i aquest reflex, les caigudes des de finestres altes causen lesions greus; posa sempre mosquiteres o xarxes."
     },
     {
       "category": "CATS",
       "language": "CA",
       "statement": "Quina civilització antiga venerava els gats com a animals sagrats i els associava a la deessa Bastet?",
-      "options": ["L'antiga Roma", "L'antic Egipte", "Mesopotàmia"],
-      "correctIndex": 1,
+      "options": ["L'antic Egipte", "L'antiga Roma", "Mesopotàmia"],
+      "correctIndex": 0,
       "educationalTip": "Tractar els gats amb paciència i respecte al seu espai et farà guanyar la seva confiança per sempre."
     },
     {
       "category": "CATS",
       "language": "CA",
       "statement": "Quin és el rang de freqüència (en Hertz) del ronc d'un gat domèstic, que es creu que afavoreix la regeneració de teixits?",
-      "options": ["De 5 a 15 Hz", "De 200 a 400 Hz", "De 25 a 150 Hz"],
-      "correctIndex": 2,
+      "options": ["De 5 a 15 Hz", "De 25 a 150 Hz", "De 200 a 400 Hz"],
+      "correctIndex": 1,
       "educationalTip": "Els gats ronquen sobretot quan estan feliços, però també ho fan per calmar-se si tenen dolor o estrès."
     },
     {
       "category": "CATS",
       "language": "CA",
       "statement": "Quina raça de gat és coneguda per tenir les orelles plegades cap endavant per un gen dominant que afecta el cartílag?",
-      "options": ["Scottish Fold", "Maine Coon", "Ragdoll"],
-      "correctIndex": 0,
+      "options": ["Maine Coon", "Ragdoll", "Scottish Fold"],
+      "correctIndex": 2,
       "educationalTip": "Prioritza sempre la salut animal i l'adopció ètica per sobre dels trets físics extrems."
     },
     {
@@ -156,48 +156,48 @@
       "category": "CATS",
       "language": "CA",
       "statement": "Quina raça de gat ostenta el rècord Guinness com la raça de gat domèstic més llarga?",
-      "options": ["Siamès", "Sphynx", "Maine Coon"],
-      "correctIndex": 2,
+      "options": ["Siamès", "Maine Coon", "Sphynx"],
+      "correctIndex": 1,
       "educationalTip": "Els gats grans necessiten rascadors alts i estables per poder estirar completament l'esquena."
     },
     {
       "category": "CATS",
       "language": "CA",
       "statement": "Quin aminoàcid essencial han d'obtenir els gats directament de la proteïna animal per evitar problemes cardíacs i ceguesa?",
-      "options": ["Taurina", "Glicina", "Alanina"],
-      "correctIndex": 0,
+      "options": ["Glicina", "Alanina", "Taurina"],
+      "correctIndex": 2,
       "educationalTip": "No donis mai pinso de gos a un gat, ja que no conté prou taurina ni vitamina A per a la salut felina."
     },
     {
       "category": "CATS",
       "language": "CA",
       "statement": "Per què els gats 'pasten' mantes toves o la falda del seu humà amb les potes davanteres?",
-      "options": ["Per esmolar les ungles del darrere", "És un instint reconfortant heretat de quan eren cadells i estimulaven el flux de llet", "Per comprovar la temperatura de la superfície"],
-      "correctIndex": 1,
+      "options": ["És un instint reconfortant heretat de quan eren cadells i estimulaven el flux de llet", "Per esmolar les ungles del darrere", "Per comprovar la temperatura de la superfície"],
+      "correctIndex": 0,
       "educationalTip": "Pastar també diposita feromones de les glàndules dels coixinets, marcant-te com a família segura."
     },
     {
       "category": "CATS",
       "language": "CA",
       "statement": "Què és un gat polidàctil?",
-      "options": ["Un gat que neix amb dits addicionals a una o més potes", "Un gat amb un ull de cada color", "Un gat amb pelatge arrissat"],
-      "correctIndex": 0,
+      "options": ["Un gat amb un ull de cada color", "Un gat que neix amb dits addicionals a una o més potes", "Un gat amb pelatge arrissat"],
+      "correctIndex": 1,
       "educationalTip": "Revisa els dits extra quan tallis les ungles, ja que aquestes ungles es poden corbar més de pressa."
     },
     {
       "category": "CATS",
       "language": "CA",
       "statement": "Què és la resposta de Flehmen en els gats (quan obren lleugerament la boca amb una ganyota després d'ensumar alguna cosa)?",
-      "options": ["Un signe de nàusees", "Dirigir les partícules oloroses cap a l'òrgan vomeronasal del paladar per analitzar feromones", "Preparar-se per bufar"],
-      "correctIndex": 1,
+      "options": ["Un signe de nàusees", "Preparar-se per bufar", "Dirigir les partícules oloroses cap a l'òrgan vomeronasal del paladar per analitzar feromones"],
+      "correctIndex": 2,
       "educationalTip": "La ganyota de Flehmen és totalment normal i ajuda els gats a processar senyals químics socials."
     },
     {
       "category": "CATS",
       "language": "CA",
       "statement": "Per què molts gats adults pateixen molèsties digestives si prenen llet de vaca?",
-      "options": ["Perquè la llet de vaca és massa freda", "La majoria són intolerants a la lactosa perquè perden l'enzim lactasa després del deslletament", "Perquè provoca boles de pèl"],
-      "correctIndex": 1,
+      "options": ["La majoria són intolerants a la lactosa perquè perden l'enzim lactasa després del deslletament", "Perquè la llet de vaca és massa freda", "Perquè provoca boles de pèl"],
+      "correctIndex": 0,
       "educationalTip": "Ofereix sempre aigua fresca —preferiblement en un bol ample o font— en lloc de llet de vaca."
     },
     {
@@ -212,64 +212,64 @@
       "category": "CATS",
       "language": "CA",
       "statement": "Quin patró d'activitat descriu millor els gats domèstics?",
-      "options": ["Estrictament diürns", "Crepusculars (més actius a l'alba i al capvespre)", "Hivernants a l'hivern"],
-      "correctIndex": 1,
+      "options": ["Estrictament diürns", "Hivernants a l'hivern", "Crepusculars (més actius a l'alba i al capvespre)"],
+      "correctIndex": 2,
       "educationalTip": "Juga activament amb el teu gat abans d'anar a dormir i dona-li el sopar després per imitar el cicle caçar-menjar-dormir."
     },
     {
       "category": "CATS",
       "language": "CA",
       "statement": "Què comunica la cua eriçada i inflada d'un gat (com una escombreta)?",
-      "options": ["Relaxació profunda", "Por, ensurt o agitació defensiva per semblar més gran davant una amenaça", "Gana"],
-      "correctIndex": 1,
+      "options": ["Por, ensurt o agitació defensiva per semblar més gran davant una amenaça", "Relaxació profunda", "Gana"],
+      "correctIndex": 0,
       "educationalTip": "Dona espai a un gat espantat perquè es calmi tranquil·lament en lloc d'intentar agafar-lo de sobte."
     },
     {
       "category": "CATS",
       "language": "CA",
       "statement": "Quina raça de gat sense pèl es va originar al Canadà als anys 60 per una mutació recessiva natural?",
-      "options": ["Sphynx", "Chartreux", "Blau rus"],
-      "correctIndex": 0,
+      "options": ["Chartreux", "Sphynx", "Blau rus"],
+      "correctIndex": 1,
       "educationalTip": "Els gats sense pèl necessiten banys suaus o tovalloletes setmanals per retirar el sèu natural de la pell."
     },
     {
       "category": "CATS",
       "language": "CA",
       "statement": "Per què els gats freguen les galtes i el front contra els mobles i les cames de les persones?",
-      "options": ["Perquè els pica la cara", "Per dipositar feromones facials que marquen el territori i les persones com a familiars i segurs", "Per netejar-se els bigotis"],
-      "correctIndex": 1,
+      "options": ["Perquè els pica la cara", "Per netejar-se els bigotis", "Per dipositar feromones facials que marquen el territori i les persones com a familiars i segurs"],
+      "correctIndex": 2,
       "educationalTip": "El marcatge facial és un senyal d'afecte i cohesió social."
     },
     {
       "category": "CATS",
       "language": "CA",
       "statement": "Quina funció tenen els bigotis (vibrisses) d'un gat?",
-      "options": ["Només decorativa", "Són òrgans tàctils molt sensibles que mesuren l'amplada dels espais i detecten corrents d'aire", "Regular la calor corporal"],
-      "correctIndex": 1,
+      "options": ["Són òrgans tàctils molt sensibles que mesuren l'amplada dels espais i detecten corrents d'aire", "Només decorativa", "Regular la calor corporal"],
+      "correctIndex": 0,
       "educationalTip": "Fes servir plats amples i poc profunds per evitar la 'fatiga de bigotis' quan el gat menja."
     },
     {
       "category": "CATS",
       "language": "CA",
       "statement": "Quin analgèsic humà habitual és mortalment tòxic per als gats fins i tot en una sola dosi?",
-      "options": ["Paracetamol i ibuprofèn", "Sèrum fisiològic ocular", "Aigua destil·lada"],
-      "correctIndex": 0,
+      "options": ["Sèrum fisiològic ocular", "Paracetamol i ibuprofèn", "Aigua destil·lada"],
+      "correctIndex": 1,
       "educationalTip": "No administris mai medicaments humans a un gat sense prescripció veterinària expressa."
     },
     {
       "category": "CATS",
       "language": "CA",
       "statement": "Què significa que un gat ensenyi la panxa tombat cap per amunt?",
-      "options": ["Que sempre vol que li rasquis la panxa amb força", "Que se sent relaxat i confiat, tot i que tocar-li la panxa pot activar un reflex defensiu", "Que té mal de panxa"],
-      "correctIndex": 1,
+      "options": ["Que sempre vol que li rasquis la panxa amb força", "Que té mal de panxa", "Que se sent relaxat i confiat, tot i que tocar-li la panxa pot activar un reflex defensiu"],
+      "correctIndex": 2,
       "educationalTip": "La majoria de gats prefereixen carícies suaus a la barbeta, les galtes o darrere les orelles abans que a la panxa."
     },
     {
       "category": "CATS",
       "language": "CA",
       "statement": "Per què els gats esgarrapen superfícies verticals com rascadors o escorça d'arbres?",
-      "options": ["Per molestar els humans", "Per renovar la funda externa de les ungles, estirar l'esquena i deixar marques visuals i olfactives", "Per deixar les ungles totalment romes"],
-      "correctIndex": 1,
+      "options": ["Per renovar la funda externa de les ungles, estirar l'esquena i deixar marques visuals i olfactives", "Per molestar els humans", "Per deixar les ungles totalment romes"],
+      "correctIndex": 0,
       "educationalTip": "Col·loca rascadors de sisal alts i estables prop de les zones de descans i dels mobles preferits."
     },
     {
@@ -284,16 +284,16 @@
       "category": "CATS",
       "language": "CA",
       "statement": "Quina raça de gat gran i semillarg és famosa per relaxar-se completament quan l'agafen en braços?",
-      "options": ["Ragdoll", "Bengalí", "Oriental de pèl curt"],
-      "correctIndex": 0,
+      "options": ["Bengalí", "Oriental de pèl curt", "Ragdoll"],
+      "correctIndex": 2,
       "educationalTip": "Subjecta sempre tant el pit com els quarts posteriors en aixecar un gat perquè se senti segur."
     },
     {
       "category": "CATS",
       "language": "CA",
       "statement": "Per què el menjar humit (llaunes o sobres) és especialment beneficiós per als gats domèstics?",
-      "options": ["Perquè conté sucre per donar energia", "Els gats tenen poc impuls de set i el menjar humit aporta aigua vital per als ronyons i vies urinàries", "Neteja les dents millor que el raspall"],
-      "correctIndex": 1,
+      "options": ["Els gats tenen poc impuls de set i el menjar humit aporta aigua vital per als ronyons i vies urinàries", "Perquè conté sucre per donar energia", "Neteja les dents millor que el raspall"],
+      "correctIndex": 0,
       "educationalTip": "Incloure aliment humit cada dia ajuda a prevenir cristalls urinaris i deshidratació."
     },
     {
@@ -308,8 +308,8 @@
       "category": "CATS",
       "language": "CA",
       "statement": "Què indica la cua d'un gat alçada verticalment amb una lleugera corba a la punta (forma d'interrogant)?",
-      "options": ["Agressivitat", "Una salutació feliç, confiada i amistosa", "Por extrema"],
-      "correctIndex": 1,
+      "options": ["Agressivitat", "Por extrema", "Una salutació feliç, confiada i amistosa"],
+      "correctIndex": 2,
       "educationalTip": "La cua vertical és l'equivalent felí d'un 'hola!' càlid i content."
     },
     {
@@ -332,8 +332,8 @@
       "category": "CATS",
       "language": "CA",
       "statement": "Què indica que un gat colpegi o mogui ràpidament la cua d'un costat a l'altre?",
-      "options": ["Felicitat absoluta", "Irritació, sobreestimulació o agitació: un avís per aturar les carícies", "Son"],
-      "correctIndex": 1,
+      "options": ["Felicitat absoluta", "Son", "Irritació, sobreestimulació o agitació: un avís per aturar les carícies"],
+      "correctIndex": 2,
       "educationalTip": "Atura les carícies tot just la cua comenci a moure's bruscament per respectar el seu límit."
     },
     {
@@ -356,8 +356,8 @@
       "category": "CATS",
       "language": "CA",
       "statement": "Per què NO s'han de deixar mai fils, llana, cintes ni gomes dels cabells a l'abast dels gats sense supervisió?",
-      "options": ["Perquè als gats no els agrada la textura", "Si se'ls empassen, els objectes lineals poden plegar l'intestí i causar una obstrucció mortal", "Perquè taquen el pèl"],
-      "correctIndex": 1,
+      "options": ["Perquè als gats no els agrada la textura", "Perquè taquen el pèl", "Si se'ls empassen, els objectes lineals poden plegar l'intestí i causar una obstrucció mortal"],
+      "correctIndex": 2,
       "educationalTip": "Desa les canyes de joc i cintes dins d'un calaix tancat quan acabi la sessió de joc supervisada."
     },
     {
@@ -372,24 +372,24 @@
       "category": "CATS",
       "language": "CA",
       "statement": "Quina empremta única del cos de cada gat és tan irrepetible com la empremta dactilar humana?",
-      "options": ["El relleu de solcs i protuberàncies de la seva trufa (nas)", "La forma de les ungles", "Les ratlles de la panxa"],
-      "correctIndex": 0,
+      "options": ["La forma de les ungles", "El relleu de solcs i protuberàncies de la seva trufa (nas)", "Les ratlles de la panxa"],
+      "correctIndex": 1,
       "educationalTip": "El microxip i un collar de seguretat amb tancament d'obertura ràpida són essencials per identificar-lo."
     },
     {
       "category": "CATS",
       "language": "CA",
       "statement": "Per què es recomana un collar 'breakaway' (d'obertura fàcil) en lloc d'un collar de sivella fixa per als gats?",
-      "options": ["Perquè brilla a la foscor", "El tancament s'obre sol sota pressió si s'enganxa en una branca o moble, evitant l'asfíxia", "Perquè dura més"],
-      "correctIndex": 1,
+      "options": ["Perquè brilla a la foscor", "Perquè dura més", "El tancament s'obre sol sota pressió si s'enganxa en una branca o moble, evitant l'asfíxia"],
+      "correctIndex": 2,
       "educationalTip": "Comprova que hi càpiguen dos dits còmodament entre el collar i el coll del gat."
     },
     {
       "category": "CATS",
       "language": "CA",
       "statement": "Què significa el 'copet de cap' (head bunting) quan un gat pressiona el front suaument contra tu?",
-      "options": ["Que intenta apartar-te", "Un gest afectuós de vinculació per compartir olor i marcar-te com a part del seu grup familiar", "Un signe de mal de cap"],
-      "correctIndex": 1,
+      "options": ["Un gest afectuós de vinculació per compartir olor i marcar-te com a part del seu grup familiar", "Que intenta apartar-te", "Un signe de mal de cap"],
+      "correctIndex": 0,
       "educationalTip": "Els gats només fan aquest gest amb persones i animals en qui confien plenament."
     },
     {
@@ -404,16 +404,16 @@
       "category": "CATS",
       "language": "CA",
       "statement": "Quin efecte poden tenir els olis essencials concentrats (com arbre del te, eucaliptus o menta) en els gats?",
-      "options": ["Cap, tots són segurs", "Poden causar toxicitat hepàtica i neurològica perquè els gats no tenen certs enzims al fetge per metabolitzar-los", "Només l'oli d'oliva és perillós"],
-      "correctIndex": 1,
+      "options": ["Cap, tots són segurs", "Només l'oli d'oliva és perillós", "Poden causar toxicitat hepàtica i neurològica perquè els gats no tenen certs enzims al fetge per metabolitzar-los"],
+      "correctIndex": 2,
       "educationalTip": "Evita difusors d'olis essencials o aplicar olis sobre el pelatge en llars amb gats."
     },
     {
       "category": "CATS",
       "language": "CA",
       "statement": "Quina és la temperatura corporal normal d'un gat adult sa?",
-      "options": ["De 36,5 °C a 37,0 °C", "De 38,1 °C a 39,2 °C", "De 40,5 °C a 41,5 °C"],
-      "correctIndex": 1,
+      "options": ["De 38,1 °C a 39,2 °C", "De 36,5 °C a 37,0 °C", "De 40,5 °C a 41,5 °C"],
+      "correctIndex": 0,
       "educationalTip": "Com que els gats amaguen el malestar per instint, canvis subtils en la gana o l'ús del sorral justifiquen una visita al veterinari."
     },
     {
@@ -428,16 +428,16 @@
       "category": "CATS",
       "language": "CA",
       "statement": "Quina raça és famosa pel patró 'pointed' (orelles, cara, potes i cua més fosques) causat per un enzim sensible a la temperatura?",
-      "options": ["Siamès", "Bombai", "Korat"],
-      "correctIndex": 0,
+      "options": ["Bombay", "Korat", "Siamès"],
+      "correctIndex": 2,
       "educationalTip": "Els cadells siamesos neixen completament blancs i desenvolupen les zones fosques a les parts més fredes del cos."
     },
     {
       "category": "CATS",
       "language": "CA",
       "statement": "Què significa la 'sobreestimulació' durant les carícies en un gat?",
-      "options": ["Que el gat odia totes les persones", "Les carícies repetides generen sobrecàrrega sensorial fins que el gat dona un petit mos o cop de pota per demanar que paris", "Que vol més menjar"],
-      "correctIndex": 1,
+      "options": ["Les carícies repetides generen sobrecàrrega sensorial fins que el gat dona un petit mos o cop de pota per demanar que paris", "Que el gat odia totes les persones", "Que vol més menjar"],
+      "correctIndex": 0,
       "educationalTip": "Fes sessions de carícies curtes i observa senyals previs com ondulacions a la pell del llom o moviment de cua."
     },
     {
@@ -452,8 +452,8 @@
       "category": "CATS",
       "language": "CA",
       "statement": "Per què els gats dediquen entre un 30% i un 50% del temps que estan desperts a empolainar-se?",
-      "options": ["Per vanitat", "Per regular la temperatura, retirar pèl mort i paràsits, estimular la circulació i eliminar olors", "Perquè no els agrada la seva olor"],
-      "correctIndex": 1,
+      "options": ["Per vanitat", "Perquè no els agrada la seva olor", "Per regular la temperatura, retirar pèl mort i paràsits, estimular la circulació i eliminar olors"],
+      "correctIndex": 2,
       "educationalTip": "Si un gat deixa de netejar-se de sobte o fa nusos al pèl, pot tenir dolor articular o bucal."
     },
     {
@@ -476,8 +476,8 @@
       "category": "CATS",
       "language": "CA",
       "statement": "Com aconsegueixen els gats aterrar tan silenciosament quan salten des d'un moble?",
-      "options": ["Els seus ossos són de goma", "Els coixinets tous, la columna flexible i la musculatura absorbeixen l'impacte sense soroll", "Planegen amb la pell"],
-      "correctIndex": 1,
+      "options": ["Els seus ossos són de goma", "Planegen amb la pell", "Els coixinets tous, la columna flexible i la musculatura absorbeixen l'impacte sense soroll"],
+      "correctIndex": 2,
       "educationalTip": "Col·loca petites escales o rampes per a gats sèniors perquè no forcin les articulacions en baixar."
     },
     {
@@ -500,8 +500,8 @@
       "category": "CATS",
       "language": "CA",
       "statement": "Què pot significar que un gat deixi de fer servir el sorral de sobte?",
-      "options": ["Que ho fa per venjança", "Que pot tenir una infecció urinària dolorosa, estrès o rebuig per la neteja o ubicació del sorral", "Que prefereix les catifes"],
-      "correctIndex": 1,
+      "options": ["Que ho fa per venjança", "Que prefereix les catifes", "Que pot tenir una infecció urinària dolorosa, estrès o rebuig per la neteja o ubicació del sorral"],
+      "correctIndex": 2,
       "educationalTip": "No castiguis mai un gat per orinar fora del sorral: descarta primer una cistitis al veterinari."
     },
     {
@@ -516,24 +516,24 @@
       "category": "CATS",
       "language": "CA",
       "statement": "Com es compara la visió nocturna d'un gat amb la humana?",
-      "options": ["Els gats necessiten només una sisena part de la llum que necessitem els humans per veure-hi bé", "Hi veuen en foscor absoluta sense cap fotó de llum", "Hi veuen pitjor de nit que els humans"],
-      "correctIndex": 0,
+      "options": ["Hi veuen en foscor absoluta sense cap fotó de llum", "Els gats necessiten només una sisena part de la llum que necessitem els humans per veure-hi bé", "Hi veuen pitjor de nit que els humans"],
+      "correctIndex": 1,
       "educationalTip": "Una còrnia gran, pupil·les verticals i el tapetum lucidum maximitzen la seva visió en penombra."
     },
     {
       "category": "CATS",
       "language": "CA",
       "statement": "Què és l''al·loempolainament' (allogrooming) entre dos gats que conviuen junts?",
-      "options": ["Barallar-se pel territori", "Llepar-se mútuament el cap i el coll per crear una olor de grup compartida i reforçar l'amistat", "Competir pel menjar"],
-      "correctIndex": 1,
+      "options": ["Barallar-se pel territori", "Competir pel menjar", "Llepar-se mútuament el cap i el coll per crear una olor de grup compartida i reforçar l'amistat"],
+      "correctIndex": 2,
       "educationalTip": "Dos gats que es netegen mútuament i dormen junts comparteixen un autèntic vincle social."
     },
     {
       "category": "CATS",
       "language": "CA",
       "statement": "Per què als gats els agraden tant les caixes de cartró?",
-      "options": ["Perquè els agrada menjar cartró", "Els espais tancats redueixen les hormones d'estrès, conserven l'escalfor i ofereixen un amagatall segur", "El cartró esmola les dents"],
-      "correctIndex": 1,
+      "options": ["Els espais tancats redueixen les hormones d'estrès, conserven l'escalfor i ofereixen un amagatall segur", "Perquè els agrada menjar cartró", "El cartró esmola les dents"],
+      "correctIndex": 0,
       "educationalTip": "Posar una caixa de cartró a una habitació nova ajuda un gat tímid o acabat d'adoptar a sentir-se segur."
     },
     {
@@ -548,16 +548,16 @@
       "category": "CATS",
       "language": "CA",
       "statement": "Quina raça de gat és coneguda com el 'gat nedador turc' per la seva curiosa afició a l'aigua?",
-      "options": ["Van Turc", "Exòtic de pèl curt", "Singapura"],
-      "correctIndex": 0,
+      "options": ["Exòtic de pèl curt", "Singapura", "Van Turc"],
+      "correctIndex": 2,
       "educationalTip": "El pelatge semblant al caixmir del Van Turc és naturalment resistent a l'aigua."
     },
     {
       "category": "CATS",
       "language": "CA",
       "statement": "Què has de fer si un gat s'amaga sota el llit el seu primer dia en una llar nova?",
-      "options": ["Treure'l a la força per abraçar-lo", "Deixar-li menjar, aigua i sorral a prop en aquella habitació tranquil·la i deixar que surti al seu ritme", "Posar música forta per distreure'l"],
-      "correctIndex": 1,
+      "options": ["Deixar-li menjar, aigua i sorral a prop en aquella habitació tranquil·la i deixar que surti al seu ritme", "Treure'l a la força per abraçar-lo", "Posar música forta per distreure'l"],
+      "correctIndex": 0,
       "educationalTip": "Permetre que el gat controli el ritme d'exploració construeix una confiança profunda i duradora."
     },
     {
@@ -572,8 +572,8 @@
       "category": "CATS",
       "language": "CA",
       "statement": "Quina funció tenen les glàndules odoríferes situades als coixinets de les potes d'un gat?",
-      "options": ["Refredar el cos en córrer", "Deixar marques olfactives territorials tant en esgarrapar com en pastar", "Lubricar les ungles"],
-      "correctIndex": 1,
+      "options": ["Refredar el cos en córrer", "Lubricar les ungles", "Deixar marques olfactives territorials tant en esgarrapar com en pastar"],
+      "correctIndex": 2,
       "educationalTip": "Els rascadors funcionen molt millor si es col·loquen en zones socials visibles que amagats en un racó."
     },
     {
@@ -596,8 +596,8 @@
       "category": "CATS",
       "language": "CA",
       "statement": "Què és un gat 'tabby' (atigrat)?",
-      "options": ["Una raça pura específica", "Un patró de pelatge (ratllat, clàssic, clapejat o jaspiat) que inclou una 'M' al front", "Un gat sense cua"],
-      "correctIndex": 1,
+      "options": ["Una raça pura específica", "Un gat sense cua", "Un patró de pelatge (ratllat, clàssic, clapejat o jaspiat) que inclou una 'M' al front"],
+      "correctIndex": 2,
       "educationalTip": "El patró atigrat és el camuflatge ancestral dels gats salvatges."
     },
     {
@@ -620,16 +620,16 @@
       "category": "CATS",
       "language": "CA",
       "statement": "Quina petita raça de pelatge ondulat i orelles grans rep el sobrenom de 'gat follet' o 'gat caniche'?",
-      "options": ["Devon Rex", "Gat dels boscos de Noruega", "British Shorthair"],
-      "correctIndex": 0,
+      "options": ["Gat dels boscos de Noruega", "British Shorthair", "Devon Rex"],
+      "correctIndex": 2,
       "educationalTip": "Els Devon Rex són molt sociables i els encanta enfilar-se a les espatlles dels seus humans."
     },
     {
       "category": "CATS",
       "language": "CA",
       "statement": "Què significa el bufec (hiss) o grunyit baix d'un gat?",
-      "options": ["Una salutació amistosa", "Un avís defensiu clar demanant que tu o un altre animal us aparteu", "Ganes de jugar"],
-      "correctIndex": 1,
+      "options": ["Un avís defensiu clar demanant que tu o un altre animal us aparteu", "Una salutació amistosa", "Ganes de jugar"],
+      "correctIndex": 0,
       "educationalTip": "Bufar no és 'mala conducta': és un avís educat que ajuda a evitar una baralla física."
     },
     {
@@ -644,64 +644,64 @@
       "category": "CATS",
       "language": "CA",
       "statement": "Què és un programa CER (Captura, Esterilització i Retorn) per a colònies felines?",
-      "options": ["Traslladar tots els gats a gàbies", "Capturar humanitàriament gats comunitaris, esterilitzar-los i vacunar-los, i retornar-los al seu territori", "Ensenyar trucs als gats de carrer"],
-      "correctIndex": 1,
+      "options": ["Traslladar tots els gats a gàbies", "Ensenyar trucs als gats de carrer", "Capturar humanitàriament gats comunitaris, esterilitzar-los i vacunar-los, i retornar-los al seu territori"],
+      "correctIndex": 2,
       "educationalTip": "El mètode CER és la gestió més ètica i eficaç; una petita marca a la punta de l'orella identifica els gats esterilitzats."
     },
     {
       "category": "CATS",
       "language": "CA",
       "statement": "Quantes hores al dia pot arribar a dormir un gatet acabat de néixer?",
-      "options": ["8 hores", "Fins a 20–22 hores", "12 hores"],
-      "correctIndex": 1,
+      "options": ["Fins a 20–22 hores", "8 hores", "12 hores"],
+      "correctIndex": 0,
       "educationalTip": "Durant el son profund s'allibera l'hormona del creixement, essencial per al desenvolupament del cadell."
     },
     {
       "category": "CATS",
       "language": "CA",
       "statement": "Com detecten els gats vibracions subtils al terra quan s'acosten passes?",
-      "options": ["A través de mecanoreceptors als coixinets de les potes i als bigotis", "Amb la punta de la cua", "Amb les dents"],
-      "correctIndex": 0,
+      "options": ["Amb la punta de la cua", "A través de mecanoreceptors als coixinets de les potes i als bigotis", "Amb les dents"],
+      "correctIndex": 1,
       "educationalTip": "Aquesta sensibilitat explica per què els gats sovint saben que arribes a casa abans que obris la porta."
     },
     {
       "category": "CATS",
       "language": "CA",
       "statement": "Què és la 'pica' en els gats?",
-      "options": ["Perseguir punters làser", "La conducta compulsiva de mastegar o empassar materials no comestibles com llana, plàstic o cartró", "Dormir al sol"],
-      "correctIndex": 1,
+      "options": ["Perseguir punters làser", "Dormir al sol", "La conducta compulsiva de mastegar o empassar materials no comestibles com llana, plàstic o cartró"],
+      "correctIndex": 2,
       "educationalTip": "Consulta el veterinari si el teu gat menja materials no comestibles, ja que pot deure's a estrès o avorriment."
     },
     {
       "category": "CATS",
       "language": "CA",
       "statement": "Per què s'ha d'acabar sempre una sessió de joc amb punter làser llançant una joguina física o premi?",
-      "options": ["Perquè s'acaba la bateria", "Perquè el gat senti la satisfacció d'atrapar físicament una 'presa' i no quedi frustrat", "Per netejar el terra"],
-      "correctIndex": 1,
+      "options": ["Perquè el gat senti la satisfacció d'atrapar físicament una 'presa' i no quedi frustrat", "Perquè s'acaba la bateria", "Per netejar el terra"],
+      "correctIndex": 0,
       "educationalTip": "Atrapar una joguina tangible completa la seqüència depredadora i fa que el joc sigui gratificant."
     },
     {
       "category": "CATS",
       "language": "CA",
       "statement": "Quina raça originària de Noruega té un doble mantell impermeable espès i flocs de pèl a les orelles adaptats al fred?",
-      "options": ["Gat dels boscos de Noruega", "Balinès", "Havana Brown"],
-      "correctIndex": 0,
+      "options": ["Balinès", "Gat dels boscos de Noruega", "Havana Brown"],
+      "correctIndex": 1,
       "educationalTip": "Els gats de pèl llarg agraeixen un pentinat suau diari per evitar nusos sota les potes i darrere les orelles."
     },
     {
       "category": "CATS",
       "language": "CA",
       "statement": "Quin és el mètode més fiable per identificar un gat d'interior que s'escapi accidentalment al carrer?",
-      "options": ["Un microxip registrat amb les dades de contacte actualitzades", "Cridar el seu nom un cop", "Confiar que recordi l'adreça"],
-      "correctIndex": 0,
+      "options": ["Cridar el seu nom un cop", "Confiar que recordi l'adreça", "Un microxip registrat amb les dades de contacte actualitzades"],
+      "correctIndex": 2,
       "educationalTip": "Fins i tot els gats estrictament d'interior han de portar microxip per si mai queda oberta una porta o finestra."
     },
     {
       "category": "CATS",
       "language": "CA",
       "statement": "Què revela la mida de les pupil·les d'un gat més enllà de la quantitat de llum?",
-      "options": ["Res en absolut", "Pupil·les molt dilatades fins i tot amb llum indiquen alta activació: por, entusiasme o concentració de caça", "La seva edat exacta"],
-      "correctIndex": 1,
+      "options": ["Pupil·les molt dilatades fins i tot amb llum indiquen alta activació: por, entusiasme o concentració de caça", "Res en absolut", "La seva edat exacta"],
+      "correctIndex": 0,
       "educationalTip": "Pupil·les dilatades juntament amb cos ajupit indiquen que està a punt de saltar sobre una joguina o que s'ha espantat."
     },
     {
@@ -716,8 +716,8 @@
       "category": "CATS",
       "language": "CA",
       "statement": "Quina és la part més gratificant de guanyar-se l'afecte d'un gat?",
-      "options": ["Obeeixen ordres com soldats", "Com que els gats trien lliurement els seus vincles, els seus roncs i parpelleigs lents són signes autèntics de confiança", "No requereixen cap cura"],
-      "correctIndex": 1,
+      "options": ["Obeeixen ordres com soldats", "No requereixen cap cura", "Com que els gats trien lliurement els seus vincles, els seus roncs i parpelleigs lents són signes autèntics de confiança"],
+      "correctIndex": 2,
       "educationalTip": "Respectar els límits i els temps d'un gat et converteix en la seva persona preferida del món!"
     },
     {
@@ -732,16 +732,16 @@
       "category": "CATS",
       "language": "CA",
       "statement": "Quina raça britànica robusta és famosa per la seva cara rodona, mantell dens blau grisós i caràcter tranquil?",
-      "options": ["British Shorthair", "Cornish Rex", "Siamès"],
-      "correctIndex": 0,
+      "options": ["Cornish Rex", "British Shorthair", "Siamès"],
+      "correctIndex": 1,
       "educationalTip": "Fins i tot les races més tranquil·les necessiten joc interactiu diari per mantenir-se àgils i en el seu pes ideal."
     },
     {
       "category": "CATS",
       "language": "CA",
       "statement": "Per què alguns gats beuen aigua mullant-hi una pota i llepant-se-la després?",
-      "options": ["Perquè s'han oblidat de fer servir la llengua", "Per evitar que els bigotis toquin les vores d'un bol estret o per calcular el nivell de l'aigua", "Per rentar-se les ungles"],
-      "correctIndex": 1,
+      "options": ["Perquè s'han oblidat de fer servir la llengua", "Per rentar-se les ungles", "Per evitar que els bigotis toquin les vores d'un bol estret o per calcular el nivell de l'aigua"],
+      "correctIndex": 2,
       "educationalTip": "Canviar a un bol ceràmic ample i poc profund o a una font d'aigua sol resoldre aquest hàbit."
     },
     {
@@ -756,24 +756,24 @@
       "category": "CATS",
       "language": "CA",
       "statement": "Per què els gats enterren els excrements al sorral, mentre que els gats dominants al carrer sovint els deixen descoberts?",
-      "options": ["Enterrar-los amaga la seva olor dels depredadors i d'altres gats dominants", "Perquè no els agrada l'olor de la sorra", "Per exercitar les potes davanteres"],
-      "correctIndex": 0,
+      "options": ["Perquè no els agrada l'olor de la sorra", "Enterrar-los amaga la seva olor dels depredadors i d'altres gats dominants", "Per exercitar les potes davanteres"],
+      "correctIndex": 1,
       "educationalTip": "Tria sorra aglomerant fina i sense perfums, ja que les olors artificials fortes poden fer que rebutgin el sorral."
     },
     {
       "category": "CATS",
       "language": "CA",
       "statement": "Quina raça de gat té el pelatge curt, suau i arrissat en ones i unes orelles grans?",
-      "options": ["Cornish Rex", "Ragdoll", "Himalaia"],
-      "correctIndex": 0,
+      "options": ["Ragdoll", "Himalaia", "Cornish Rex"],
+      "correctIndex": 2,
       "educationalTip": "Els gats Rex tenen un pelatge molt fi sense subpèl, per la qual cosa els encanten les mantes i els llits calentons."
     },
     {
       "category": "CATS",
       "language": "CA",
       "statement": "Què és l''agressivitat redirigida' en els gats?",
-      "options": ["Atacar un ratolí de joguina", "Quan un gat s'altera per un estímul extern (com un gat desconegut darrere la finestra) i descarrega la tensió contra algú proper", "Roncar fort a l'hora de sopar"],
-      "correctIndex": 1,
+      "options": ["Quan un gat s'altera per un estímul extern (com un gat desconegut darrere la finestra) i descarrega la tensió contra algú proper", "Atacar un ratolí de joguina", "Roncar fort a l'hora de sopar"],
+      "correctIndex": 0,
       "educationalTip": "No intentis agafar un gat alterat de seguida: deixa'l tranquil en una habitació amb poca llum perquè es calmi."
     },
     {
@@ -788,16 +788,16 @@
       "category": "CATS",
       "language": "CA",
       "statement": "Per què la pèrdua sobtada de pes o l'augment de la set en un gat gran és motiu important per anar al veterinari?",
-      "options": ["Només vol dir que fa més exercici", "Són signes primerencs habituals de malalties tractables com hipertiroïdisme, diabetis o malaltia renal", "Els gats deixen de beure aigua de manera natural amb l'edat"],
-      "correctIndex": 1,
+      "options": ["Només vol dir que fa més exercici", "Els gats deixen de beure aigua de manera natural amb l'edat", "Són signes primerencs habituals de malalties tractables com hipertiroïdisme, diabetis o malaltia renal"],
+      "correctIndex": 2,
       "educationalTip": "Els gats sèniors (a partir dels 10 anys) es beneficien de revisions i analítiques cada sis mesos."
     },
     {
       "category": "CATS",
       "language": "CA",
       "statement": "Quina és la manera més segura de presentar dos gats adults desconeguts a la mateixa llar?",
-      "options": ["Posar-los cara a cara a la mateixa habitació des del primer minut", "Començar amb intercanvi d'olors en habitacions separades, després contacte visual amb barrera i finalment trobades curtes supervisades", "Tancar-los junts en un transportí"],
-      "correctIndex": 1,
+      "options": ["Començar amb intercanvi d'olors en habitacions separades, després contacte visual amb barrera i finalment trobades curtes supervisades", "Posar-los cara a cara a la mateixa habitació des del primer minut", "Tancar-los junts en un transportí"],
+      "correctIndex": 0,
       "educationalTip": "Una presentació lenta i positiva durant 1 a 3 setmanes evita la por territorial i afavoreix una convivència pacífica."
     }
   ]

@@ -4,200 +4,200 @@
       "category": "BIRDS",
       "language": "EN",
       "statement": "Which common fruit contains a compound called persin that is highly toxic to pet birds?",
-      "options": ["Banana", "Avocado", "Blueberry"],
-      "correctIndex": 1,
+      "options": ["Avocado", "Banana", "Blueberry"],
+      "correctIndex": 0,
       "educationalTip": "Never feed avocado, chocolate, caffeine, or onion to pet birds—even small bites can be fatal."
     },
     {
       "category": "BIRDS",
       "language": "EN",
       "statement": "What is the name of the vocal organ located at the base of a bird's trachea that allows parrots to mimic human speech?",
-      "options": ["The larynx", "The pharynx", "The syrinx"],
-      "correctIndex": 2,
+      "options": ["The larynx", "The syrinx", "The pharynx"],
+      "correctIndex": 1,
       "educationalTip": "Talking to your bird gently every day provides social enrichment, whether or not they choose to mimic words."
     },
     {
       "category": "BIRDS",
       "language": "EN",
       "statement": "Which small Australian parrot is the most popular pet bird species in the world?",
-      "options": ["The budgerigar (budgie)", "The cockatiel", "The lovebird"],
-      "correctIndex": 0,
+      "options": ["The cockatiel", "The lovebird", "The budgerigar (budgie)"],
+      "correctIndex": 2,
       "educationalTip": "Budgies are highly social flock birds that thrive best with a companion and plenty of out-of-cage flight time."
     },
     {
       "category": "BIRDS",
       "language": "EN",
       "statement": "Why are non-stick cookware fumes (like overheated Teflon) fatal to pet birds?",
-      "options": ["The fumes instantly paralyze their digestive tract", "Birds have an extremely efficient respiratory system that rapidly absorbs toxic gases", "The particles coat their feathers and cause hypothermia"],
-      "correctIndex": 1,
+      "options": ["Birds have an extremely efficient respiratory system that rapidly absorbs toxic gases", "The fumes instantly paralyze their digestive tract", "The particles coat their feathers and cause hypothermia"],
+      "correctIndex": 0,
       "educationalTip": "Avoid PTFE/PFOA non-stick pans, aerosols, and scented candles near birds; use stainless steel or cast iron instead."
     },
     {
       "category": "BIRDS",
       "language": "EN",
       "statement": "How are a parrot's toes arranged to help them climb and grasp objects?",
-      "options": ["Three toes pointing forward and one pointing backward", "All four toes pointing forward", "Two toes pointing forward and two pointing backward (zygodactyl)"],
-      "correctIndex": 2,
+      "options": ["Three toes pointing forward and one pointing backward", "Two toes pointing forward and two pointing backward (zygodactyl)", "All four toes pointing forward"],
+      "correctIndex": 1,
       "educationalTip": "Provide natural wooden perches of varying diameters to exercise your bird's zygodactyl feet and prevent arthritis."
     },
     {
       "category": "BIRDS",
       "language": "EN",
       "statement": "What is the fleshy, waxy structure located above the beak of budgerigars and parrots that often indicates sex in budgies?",
-      "options": ["The cere", "The wattle", "The comb"],
-      "correctIndex": 0,
+      "options": ["The wattle", "The comb", "The cere"],
+      "correctIndex": 2,
       "educationalTip": "Changes in cere color or texture in adult birds can sometimes indicate hormonal shifts or health issues."
     },
     {
       "category": "BIRDS",
       "language": "EN",
       "statement": "Which African parrot species is famous for having the cognitive ability of a human toddler and a vocabulary of hundreds of words?",
-      "options": ["Senegal Parrot", "African Grey Parrot", "Meyer's Parrot"],
-      "correctIndex": 1,
+      "options": ["African Grey Parrot", "Senegal Parrot", "Meyer's Parrot"],
+      "correctIndex": 0,
       "educationalTip": "Highly intelligent parrots need daily foraging puzzles and social interaction to prevent feather plucking."
     },
     {
       "category": "BIRDS",
       "language": "EN",
       "statement": "What is the primary function of a cuttlebone placed inside a pet bird's cage?",
-      "options": ["Acting as a sponge to absorb excess moisture in the cage", "Serving as nesting material for female birds", "Providing a rich source of calcium and helping keep the beak trimmed"],
-      "correctIndex": 2,
+      "options": ["Acting as a sponge to absorb excess moisture in the cage", "Providing a rich source of calcium and helping keep the beak trimmed", "Serving as nesting material for female birds"],
+      "correctIndex": 1,
       "educationalTip": "Always offer a cuttlebone or mineral block so your bird can self-regulate its calcium intake."
     },
     {
       "category": "BIRDS",
       "language": "EN",
       "statement": "What are newly growing feathers encased in a protective keratin sheath called?",
-      "options": ["Pin feathers (or blood feathers)", "Down feathers", "Contour feathers"],
-      "correctIndex": 0,
+      "options": ["Down feathers", "Contour feathers", "Pin feathers (or blood feathers)"],
+      "correctIndex": 2,
       "educationalTip": "Pin feathers are sensitive because they contain a blood supply; handle molting birds with extra gentleness."
     },
     {
       "category": "BIRDS",
       "language": "EN",
       "statement": "What does it generally mean when a pet parrot grinds its beak softly before going to sleep?",
-      "options": ["It is experiencing severe dental pain", "It feels safe, relaxed, and content", "It is preparing to regurgitate food out of stress"],
-      "correctIndex": 1,
+      "options": ["It feels safe, relaxed, and content", "It is experiencing severe dental pain", "It is preparing to regurgitate food out of stress"],
+      "correctIndex": 0,
       "educationalTip": "Soft beak grinding at bedtime is a classic sign that your bird feels secure in its environment."
     },
     {
       "category": "BIRDS",
       "language": "EN",
       "statement": "Which small crested parrot native to Australia is known for whistling tunes and having bright orange cheek patches?",
-      "options": ["Sun Conure", "Eclectus Parrot", "Cockatiel"],
-      "correctIndex": 2,
+      "options": ["Sun Conure", "Cockatiel", "Eclectus Parrot"],
+      "correctIndex": 1,
       "educationalTip": "Cockatiels can live 15–25 years; adopting a bird is a long-term commitment to daily care and companionship."
     },
     {
       "category": "BIRDS",
       "language": "EN",
       "statement": "What is the name of the muscular pouch near a bird's throat used to temporarily store and soften food before digestion?",
-      "options": ["The crop", "The gizzard", "The cloaca"],
-      "correctIndex": 0,
+      "options": ["The gizzard", "The cloaca", "The crop"],
+      "correctIndex": 2,
       "educationalTip": "Fresh water should be changed at least once or twice daily to prevent bacterial growth in the crop."
     },
     {
       "category": "BIRDS",
       "language": "EN",
       "statement": "Why should mirrors generally be avoided as toys for solitary pet birds like budgies or cockatiels?",
-      "options": ["Birds cannot see their own reflection due to ultraviolet vision", "The bird may become obsessed with its reflection, leading to stress and behavioral issues", "The glass reflects light at a frequency that damages their retinas"],
-      "correctIndex": 1,
+      "options": ["The bird may become obsessed with its reflection, leading to stress and behavioral issues", "Birds cannot see their own reflection due to ultraviolet vision", "The glass reflects light at a frequency that damages their retinas"],
+      "correctIndex": 0,
       "educationalTip": "Replace mirrors with shreddable paper, wood, and foraging toys that stimulate natural behaviors."
     },
     {
       "category": "BIRDS",
       "language": "EN",
       "statement": "Which parrot species exhibits extreme sexual dimorphism, where males are bright green and females are vibrant red and blue?",
-      "options": ["Scarlet Macaw", "Blue-and-gold Macaw", "Eclectus Parrot"],
-      "correctIndex": 2,
+      "options": ["Scarlet Macaw", "Eclectus Parrot", "Blue-and-gold Macaw"],
+      "correctIndex": 1,
       "educationalTip": "Eclectus parrots have an unusually long digestive tract and require plenty of fresh fruits and vegetables."
     },
     {
       "category": "BIRDS",
       "language": "EN",
       "statement": "What gland located near the base of a bird's tail produces oil used during preening to waterproof feathers?",
-      "options": ["The uropygial gland (preen gland)", "The sebaceous gland", "The adrenal gland"],
-      "correctIndex": 0,
+      "options": ["The sebaceous gland", "The adrenal gland", "The uropygial gland (preen gland)"],
+      "correctIndex": 2,
       "educationalTip": "Offer shallow bathing dishes or gentle misting with lukewarm water to support healthy feather preening."
     },
     {
       "category": "BIRDS",
       "language": "EN",
       "statement": "How long can large pet parrots like Macaws and Cockatoos live in captivity with proper care?",
-      "options": ["15 to 20 years", "50 to 80 years or more", "25 to 30 years"],
-      "correctIndex": 1,
+      "options": ["50 to 80 years or more", "15 to 20 years", "25 to 30 years"],
+      "correctIndex": 0,
       "educationalTip": "Because large parrots live for decades, responsible owners plan ahead for their lifelong care."
     },
     {
       "category": "BIRDS",
       "language": "EN",
       "statement": "Which small songbird, originally native to the Macaronesian islands, has been bred in captivity for centuries for its singing ability?",
-      "options": ["Zebra Finch", "Java Sparrow", "Domestic Canary"],
-      "correctIndex": 2,
+      "options": ["Zebra Finch", "Domestic Canary", "Java Sparrow"],
+      "correctIndex": 1,
       "educationalTip": "Canaries need wide horizontal flight cages rather than tall narrow ones so they can fly between perches."
     },
     {
       "category": "BIRDS",
       "language": "EN",
       "statement": "What behavior in pet parrots involves rapid pupil dilation and contraction to express excitement, curiosity, or aggression?",
-      "options": ["Eye pinning", "Head bobbing", "Beak clicking"],
-      "correctIndex": 0,
+      "options": ["Head bobbing", "Beak clicking", "Eye pinning"],
+      "correctIndex": 2,
       "educationalTip": "Observing body language like eye pinning and flared tail feathers helps you respect a parrot's boundaries."
     },
     {
       "category": "BIRDS",
       "language": "EN",
       "statement": "Why is an all-seed diet considered unhealthy as the sole nutrition for most pet parrots?",
-      "options": ["Seeds contain natural toxins that accumulate in the liver over time", "It is excessively high in fat and deficient in essential vitamins like Vitamin A and calcium", "Parrots lack the digestive enzymes needed to break down seed hulls"],
-      "correctIndex": 1,
+      "options": ["It is excessively high in fat and deficient in essential vitamins like Vitamin A and calcium", "Seeds contain natural toxins that accumulate in the liver over time", "Parrots lack the digestive enzymes needed to break down seed hulls"],
+      "correctIndex": 0,
       "educationalTip": "Base your parrot's diet on formulated pellets and fresh vegetables, reserving seeds as training treats."
     },
     {
       "category": "BIRDS",
       "language": "EN",
       "statement": "Which small, stocky African parrot species is famous for forming strong, affectionate pair bonds?",
-      "options": ["Lovebird (Agapornis)", "Quaker Parrot", "Lorikeet"],
-      "correctIndex": 0,
+      "options": ["Quaker Parrot", "Lovebird (Agapornis)", "Lorikeet"],
+      "correctIndex": 1,
       "educationalTip": "Lovebirds are active and curious; provide plenty of safe chewable toys and supervised time outside the cage."
     },
     {
       "category": "BIRDS",
       "language": "EN",
       "statement": "What is the muscular stomach in birds that grinds up hard food like seeds, often with the help of ingested grit?",
-      "options": ["The crop", "The gizzard (ventriculus)", "The esophagus"],
-      "correctIndex": 1,
+      "options": ["The crop", "The esophagus", "The gizzard (ventriculus)"],
+      "correctIndex": 2,
       "educationalTip": "Parrots hull their seeds before swallowing, so they generally do not need insoluble grit like doves or pigeons do."
     },
     {
       "category": "BIRDS",
       "language": "EN",
       "statement": "Why do birds often hide signs of illness until a disease is quite advanced?",
-      "options": ["They do not feel pain", "As prey animals in the wild, showing weakness makes them a target for predators", "Their immune systems cure everything overnight"],
-      "correctIndex": 1,
+      "options": ["As prey animals in the wild, showing weakness makes them a target for predators", "They do not feel pain", "Their immune systems cure everything overnight"],
+      "correctIndex": 0,
       "educationalTip": "Weighing your bird weekly on a digital gram scale is one of the best ways to detect early illness."
     },
     {
       "category": "BIRDS",
       "language": "EN",
       "statement": "Which featherless, scaly skin rings surround the eyes of many parrot species and can flush pink when excited?",
-      "options": ["Periophthalmic rings (eye rings)", "Lore patches", "Ear coverts"],
-      "correctIndex": 0,
+      "options": ["Lore patches", "Periophthalmic rings (eye rings)", "Ear coverts"],
+      "correctIndex": 1,
       "educationalTip": "Macaws famously blush on their bare facial skin when happy, excited, or stimulated."
     },
     {
       "category": "BIRDS",
       "language": "EN",
       "statement": "Why are round cages generally discouraged for pet birds?",
-      "options": ["They rust faster", "Lack of corners can make birds feel insecure, and narrowing bars near the top can trap toes or beaks", "Birds get dizzy flying in circles"],
-      "correctIndex": 1,
+      "options": ["They rust faster", "Birds get dizzy flying in circles", "Lack of corners can make birds feel insecure, and narrowing bars near the top can trap toes or beaks"],
+      "correctIndex": 2,
       "educationalTip": "Choose a spacious rectangular cage with safe bar spacing appropriate for your bird's species."
     },
     {
       "category": "BIRDS",
       "language": "EN",
       "statement": "Which type of light is essential for pet birds to synthesize Vitamin D3 and absorb calcium properly?",
-      "options": ["Red heat lamps", "Full-spectrum UVB light (or safe outdoor sunlight)", "Blue nightlights"],
-      "correctIndex": 1,
+      "options": ["Full-spectrum UVB light (or safe outdoor sunlight)", "Red heat lamps", "Blue nightlights"],
+      "correctIndex": 0,
       "educationalTip": "Standard window glass filters out UVB rays, so indoor birds benefit from avian UVB lighting or supervised outdoor aviaries."
     },
     {
@@ -212,16 +212,16 @@
       "category": "BIRDS",
       "language": "EN",
       "statement": "Which Australian cockatoo is instantly recognizable by its white plumage and bright yellow crest?",
-      "options": ["Sulfur-crested Cockatoo", "Galah (Rose-breasted Cockatoo)", "Moluccan Cockatoo"],
-      "correctIndex": 0,
+      "options": ["Galah (Rose-breasted Cockatoo)", "Moluccan Cockatoo", "Sulfur-crested Cockatoo"],
+      "correctIndex": 2,
       "educationalTip": "Cockatoos are affectionate 'velcro birds' that produce fine feather dust ('powder down') and need daily mental enrichment."
     },
     {
       "category": "BIRDS",
       "language": "EN",
       "statement": "What is 'powder down' produced by cockatoos, cockatiels, and African grey parrots?",
-      "options": ["A fungal infection", "Specialized feathers that crumble into a fine white powder to waterproof and condition plumage", "Dandruff from dry air"],
-      "correctIndex": 1,
+      "options": ["Specialized feathers that crumble into a fine white powder to waterproof and condition plumage", "A fungal infection", "Dandruff from dry air"],
+      "correctIndex": 0,
       "educationalTip": "HEPA air purifiers and frequent baths help manage powder down in homes with dusty parrot species."
     },
     {
@@ -236,8 +236,8 @@
       "category": "BIRDS",
       "language": "EN",
       "statement": "Why should you NEVER pet a parrot down its back, under its wings, or near its tail?",
-      "options": ["It damages their flight feathers", "Those areas are hormonal triggers that signal mating behavior and can cause frustration or aggression", "Birds are ticklish there"],
-      "correctIndex": 1,
+      "options": ["It damages their flight feathers", "Birds are ticklish there", "Those areas are hormonal triggers that signal mating behavior and can cause frustration or aggression"],
+      "correctIndex": 2,
       "educationalTip": "Limit gentle scratches strictly to your parrot's head, cheeks, and neck."
     },
     {
@@ -260,16 +260,16 @@
       "category": "BIRDS",
       "language": "EN",
       "statement": "Which brightly colored nectar-eating parrots from Australasia have brush-tipped tongues?",
-      "options": ["Lorikeets and Lories", "Budgerigars", "Caiques"],
-      "correctIndex": 0,
+      "options": ["Budgerigars", "Caiques", "Lorikeets and Lories"],
+      "correctIndex": 2,
       "educationalTip": "Lorikeets require specialized nectar and fresh fruit diets rather than standard dry seed mixes."
     },
     {
       "category": "BIRDS",
       "language": "EN",
       "statement": "Why should sandpaper perch covers be avoided in bird cages?",
-      "options": ["Birds eat the paper", "The rough grit abrades and injures the delicate skin on the soles of a bird's feet, causing bumblefoot", "They stain feathers"],
-      "correctIndex": 1,
+      "options": ["The rough grit abrades and injures the delicate skin on the soles of a bird's feet, causing bumblefoot", "Birds eat the paper", "They stain feathers"],
+      "correctIndex": 0,
       "educationalTip": "Use safe, non-toxic natural branches (like apple, willow, or manzanita) instead of sandpaper perches."
     },
     {
@@ -284,8 +284,8 @@
       "category": "BIRDS",
       "language": "EN",
       "statement": "How does a bird's respiratory system differ from a mammal's?",
-      "options": ["Birds breathe through their skin", "Birds have rigid lungs connected to multiple air sacs that allow continuous unidirectional airflow", "Birds have only one lung"],
-      "correctIndex": 1,
+      "options": ["Birds breathe through their skin", "Birds have only one lung", "Birds have rigid lungs connected to multiple air sacs that allow continuous unidirectional airflow"],
+      "correctIndex": 2,
       "educationalTip": "Because air passes through both lungs and air sacs, birds are extraordinarily sensitive to airborne chemicals and smoke."
     },
     {
@@ -308,16 +308,16 @@
       "category": "BIRDS",
       "language": "EN",
       "statement": "Which heavy metals found in old paint, cheap jewelry, or galvanized wire can poison pet birds that chew on bars?",
-      "options": ["Lead and zinc", "Calcium and magnesium", "Iron and potassium"],
-      "correctIndex": 0,
+      "options": ["Calcium and magnesium", "Iron and potassium", "Lead and zinc"],
+      "correctIndex": 2,
       "educationalTip": "Always choose bird cages made of stainless steel or safe, lead- and zinc-free powder-coated metal."
     },
     {
       "category": "BIRDS",
       "language": "EN",
       "statement": "Why do pet birds need safe items to chew and shred every day?",
-      "options": ["To sharpen their teeth (birds don't have teeth)", "Chewing keeps their constantly growing keratin beaks conditioned and prevents boredom", "To build underground tunnels"],
-      "correctIndex": 1,
+      "options": ["Chewing keeps their constantly growing keratin beaks conditioned and prevents boredom", "To sharpen their teeth (birds don't have teeth)", "To build underground tunnels"],
+      "correctIndex": 0,
       "educationalTip": "Offer untreated pine wood, balsa, palm leaves, cardboard, and vine balls as safe destructible toys."
     },
     {
@@ -332,80 +332,80 @@
       "category": "BIRDS",
       "language": "EN",
       "statement": "Which color spectrum can birds see that humans cannot?",
-      "options": ["Infrared only", "Ultraviolet (UV) light", "X-rays"],
-      "correctIndex": 1,
+      "options": ["Infrared only", "X-rays", "Ultraviolet (UV) light"],
+      "correctIndex": 2,
       "educationalTip": "Tetrachromatic UV vision helps birds spot ripe fruit and subtle plumage differences invisible to human eyes."
     },
     {
       "category": "BIRDS",
       "language": "EN",
       "statement": "What is the 'step-up' cue in companion bird training?",
-      "options": ["Teaching a bird to climb stairs", "Asking the bird to step calmly onto your hand or a handheld perch using positive reinforcement", "Turning up the radio"],
-      "correctIndex": 1,
+      "options": ["Asking the bird to step calmly onto your hand or a handheld perch using positive reinforcement", "Teaching a bird to climb stairs", "Turning up the radio"],
+      "correctIndex": 0,
       "educationalTip": "Target training and 'step-up' build trust and make safe handling easy without ever grabbing the bird."
     },
     {
       "category": "BIRDS",
       "language": "EN",
       "statement": "Which neotropical parrots are famous for their vibrant green plumage, musical singing, and expressive personalities?",
-      "options": ["Amazon Parrots", "Gouldian Finches", "Diamond Doves"],
-      "correctIndex": 0,
+      "options": ["Gouldian Finches", "Amazon Parrots", "Diamond Doves"],
+      "correctIndex": 1,
       "educationalTip": "Amazons are prone to weight gain on high-fat seed diets, so fresh vegetables and flight exercise are key."
     },
     {
       "category": "BIRDS",
       "language": "EN",
       "statement": "Why should ceiling fans ALWAYS be turned off before letting a pet bird out of its cage?",
-      "options": ["The breeze dries out their eyes", "Spinning blades pose a severe, life-threatening collision hazard to flying birds", "Fans make too much noise"],
-      "correctIndex": 1,
+      "options": ["The breeze dries out their eyes", "Fans make too much noise", "Spinning blades pose a severe, life-threatening collision hazard to flying birds"],
+      "correctIndex": 2,
       "educationalTip": "Also close windows, cover large mirrors initially, and keep toilet lids down during out-of-cage flight time."
     },
     {
       "category": "BIRDS",
       "language": "EN",
       "statement": "What is 'foraging' for a captive pet bird?",
-      "options": ["Flying outdoors unsupervised", "Searching, unwrapping, or working to extract hidden food—mimicking how wild birds spend most of their day", "Sleeping on the cage floor"],
-      "correctIndex": 1,
+      "options": ["Searching, unwrapping, or working to extract hidden food—mimicking how wild birds spend most of their day", "Flying outdoors unsupervised", "Sleeping on the cage floor"],
+      "correctIndex": 0,
       "educationalTip": "Wrapping treats in paper cups or hiding pellets in foraging wheels keeps birds mentally sharp and happy."
     },
     {
       "category": "BIRDS",
       "language": "EN",
       "statement": "Which small, colorful Australian finch is famous for its black, red, or yellow head and jewel-like plumage?",
-      "options": ["Gouldian Finch", "Canary", "House Sparrow"],
-      "correctIndex": 0,
+      "options": ["Canary", "Gouldian Finch", "House Sparrow"],
+      "correctIndex": 1,
       "educationalTip": "Finches are 'hands-off' observational pets that thrive in peaceful, spacious flight aviaries with other finches."
     },
     {
       "category": "BIRDS",
       "language": "EN",
       "statement": "What is 'regurgitation' when a pet parrot bobs its head and brings up food for its favorite person or toy?",
-      "options": ["Always a sign of food poisoning", "A bonding/courtship gesture of affection (whereas violent head-shaking vomiting is a sign of illness)", "A way to clean its beak"],
-      "correctIndex": 1,
+      "options": ["Always a sign of food poisoning", "A way to clean its beak", "A bonding/courtship gesture of affection (whereas violent head-shaking vomiting is a sign of illness)"],
+      "correctIndex": 2,
       "educationalTip": "If your bird regurgitates toward you, calmly redirect it to a toy rather than encouraging hormonal pair-bonding."
     },
     {
       "category": "BIRDS",
       "language": "EN",
       "statement": "How do birds keep their feathers clean and properly aligned?",
-      "options": ["By rolling in mud", "By preening—zipping feather barbules back together with their beak and bathing regularly", "By shedding all feathers every week"],
-      "correctIndex": 1,
+      "options": ["By preening—zipping feather barbules back together with their beak and bathing regularly", "By rolling in mud", "By shedding all feathers every week"],
+      "correctIndex": 0,
       "educationalTip": "Most parrots love misting with a spray bottle, bathing in a shallow dish, or splashing under wet leafy greens."
     },
     {
       "category": "BIRDS",
       "language": "EN",
       "statement": "What is the largest flying parrot species in the world, famous for its cobalt-blue feathers and yellow eye rings?",
-      "options": ["Hyacinth Macaw", "Budgerigar", "Cockatiel"],
-      "correctIndex": 0,
+      "options": ["Budgerigar", "Hyacinth Macaw", "Cockatiel"],
+      "correctIndex": 1,
       "educationalTip": "Wild Hyacinth Macaws are vulnerable due to habitat loss and illegal trapping—always support ethical captive rescue and adoption."
     },
     {
       "category": "BIRDS",
       "language": "EN",
       "statement": "Why are hollow bones (pneumatic bones) advantageous for flying birds?",
-      "options": ["They store extra water", "Internal struts make them remarkably strong while keeping the skeleton lightweight for flight", "They help birds swim underwater"],
-      "correctIndex": 1,
+      "options": ["They store extra water", "They help birds swim underwater", "Internal struts make them remarkably strong while keeping the skeleton lightweight for flight"],
+      "correctIndex": 2,
       "educationalTip": "Handle small birds gently without ever squeezing their chest, as birds lack a diaphragm and need chest movement to breathe."
     },
     {
@@ -428,16 +428,16 @@
       "category": "BIRDS",
       "language": "EN",
       "statement": "Which vitamin deficiency is most common in birds fed seed-only diets, leading to respiratory infections and dull feathers?",
-      "options": ["Vitamin A deficiency", "Vitamin C deficiency", "Vitamin K deficiency"],
-      "correctIndex": 0,
+      "options": ["Vitamin C deficiency", "Vitamin K deficiency", "Vitamin A deficiency"],
+      "correctIndex": 2,
       "educationalTip": "Beta-carotene-rich foods like carrots, sweet potatoes, bell peppers, and dark leafy greens boost Vitamin A safely."
     },
     {
       "category": "BIRDS",
       "language": "EN",
       "statement": "How can you tell the difference between a parrot's tail wag and a dog's tail wag?",
-      "options": ["They mean the exact same thing", "In parrots, a quick lateral tail wag often signals happiness, excitement, or resetting feathers after preening", "Parrots cannot move their tails"],
-      "correctIndex": 1,
+      "options": ["In parrots, a quick lateral tail wag often signals happiness, excitement, or resetting feathers after preening", "They mean the exact same thing", "Parrots cannot move their tails"],
+      "correctIndex": 0,
       "educationalTip": "A happy parrot often does a quick little tail shake right after greeting you or enjoying a treat."
     },
     {
@@ -452,16 +452,16 @@
       "category": "BIRDS",
       "language": "EN",
       "statement": "Which small Asian parakeet is famous for males developing a black-and-rose neck ring around 18–36 months of age?",
-      "options": ["Indian Ringneck Parakeet", "Budgerigar", "Lovebird"],
-      "correctIndex": 0,
+      "options": ["Budgerigar", "Lovebird", "Indian Ringneck Parakeet"],
+      "correctIndex": 2,
       "educationalTip": "Indian Ringnecks are clever vocal mimics that benefit from daily positive-reinforcement training."
     },
     {
       "category": "BIRDS",
       "language": "EN",
       "statement": "What is 'wing clipping' and why do many avian veterinarians now recommend keeping pet birds flighted when safe?",
-      "options": ["Painting wings bright colors", "Trimming primary flight feathers; keeping birds flighted supports cardiovascular health, muscle tone, and confidence", "Removing wing bones"],
-      "correctIndex": 1,
+      "options": ["Trimming primary flight feathers; keeping birds flighted supports cardiovascular health, muscle tone, and confidence", "Painting wings bright colors", "Removing wing bones"],
+      "correctIndex": 0,
       "educationalTip": "Flight is natural exercise for birds—bird-proofing a room allows safe indoor flying."
     },
     {
@@ -476,40 +476,40 @@
       "category": "BIRDS",
       "language": "EN",
       "statement": "Which part of a bird's anatomy serves as the single posterior opening for the digestive, urinary, and reproductive tracts?",
-      "options": ["The crop", "The cloaca (vent)", "The syrinx"],
-      "correctIndex": 1,
+      "options": ["The crop", "The syrinx", "The cloaca (vent)"],
+      "correctIndex": 2,
       "educationalTip": "Checking daily droppings (which contain feces, white urates, and clear urine) is an essential health habit for bird owners."
     },
     {
       "category": "BIRDS",
       "language": "EN",
       "statement": "Why are cotton rope perches and happy huts sometimes hazardous if a bird chews them?",
-      "options": ["The colors fade", "Loose fibers can tangle around toes or be ingested, causing dangerous crop impactions", "Birds hate soft textures"],
-      "correctIndex": 1,
+      "options": ["Loose fibers can tangle around toes or be ingested, causing dangerous crop impactions", "The colors fade", "Birds hate soft textures"],
+      "correctIndex": 0,
       "educationalTip": "Inspect rope toys regularly and trim frayed threads, or switch to natural wood, seagrass, and leather toys."
     },
     {
       "category": "BIRDS",
       "language": "EN",
       "statement": "Which South American conure is renowned for its brilliant yellow-orange plumage and loud, enthusiastic flock calls?",
-      "options": ["Sun Conure", "Green-cheeked Conure", "Budgerigar"],
-      "correctIndex": 0,
+      "options": ["Green-cheeked Conure", "Sun Conure", "Budgerigar"],
+      "correctIndex": 1,
       "educationalTip": "Always research a bird's natural vocal volume before adopting, especially if you live in an apartment."
     },
     {
       "category": "BIRDS",
       "language": "EN",
       "statement": "How do parent birds feed newly hatched altricial chicks like parrots and finches?",
-      "options": ["By giving them whole hard seeds", "By regurgitating softened, nutrient-rich food from their crop directly into the chick's beak", "Chicks eat solid pellets immediately"],
-      "correctIndex": 1,
+      "options": ["By giving them whole hard seeds", "Chicks eat solid pellets immediately", "By regurgitating softened, nutrient-rich food from their crop directly into the chick's beak"],
+      "correctIndex": 2,
       "educationalTip": "Hand-feeding baby birds requires specialized training to prevent crop burns or aspiration."
     },
     {
       "category": "BIRDS",
       "language": "EN",
       "statement": "What does it mean when a cockatoo or cockatiel raises its crest feathers straight up?",
-      "options": ["It is asleep", "It is alert, surprised, curious, or excited", "It has an ear infection"],
-      "correctIndex": 1,
+      "options": ["It is alert, surprised, curious, or excited", "It is asleep", "It has an ear infection"],
+      "correctIndex": 0,
       "educationalTip": "A relaxed, slightly swept-back crest indicates a calm and comfortable cockatiel or cockatoo."
     },
     {
@@ -524,40 +524,40 @@
       "category": "BIRDS",
       "language": "EN",
       "statement": "Which sense is generally LESS developed in most parrots compared to mammals?",
-      "options": ["Color vision", "Sense of smell (olfaction)", "Hearing"],
-      "correctIndex": 1,
+      "options": ["Color vision", "Hearing", "Sense of smell (olfaction)"],
+      "correctIndex": 2,
       "educationalTip": "Birds rely primarily on sharp vision and hearing rather than scent."
     },
     {
       "category": "BIRDS",
       "language": "EN",
       "statement": "What is 'feather-destructive behavior' (feather plucking) in captive parrots?",
-      "options": ["Normal seasonal molting", "Over-preening or pulling out feathers due to stress, boredom, medical issues, or lack of foraging enrichment", "Preparing a nest"],
-      "correctIndex": 1,
+      "options": ["Over-preening or pulling out feathers due to stress, boredom, medical issues, or lack of foraging enrichment", "Normal seasonal molting", "Preparing a nest"],
+      "correctIndex": 0,
       "educationalTip": "First rule out skin infections, parasites, or nutritional deficiencies with an avian vet, then enrich the bird's environment."
     },
     {
       "category": "BIRDS",
       "language": "EN",
       "statement": "Which quiet, gentle African parrot is known for its charcoal-gray head, bright yellow belly, and calm demeanor?",
-      "options": ["Senegal Parrot", "Macaw", "Sulfur-crested Cockatoo"],
-      "correctIndex": 0,
+      "options": ["Macaw", "Senegal Parrot", "Sulfur-crested Cockatoo"],
+      "correctIndex": 1,
       "educationalTip": "Poicephalus parrots like Senegals and Meyer's parrots are popular apartment companions due to their quieter voices."
     },
     {
       "category": "BIRDS",
       "language": "EN",
       "statement": "Why do birds bob their heads up and down?",
-      "options": ["They have hiccups", "To judge distance (parallax depth perception), express excitement, or beg for social attention", "To stretch their wings"],
-      "correctIndex": 1,
+      "options": ["They have hiccups", "To stretch their wings", "To judge distance (parallax depth perception), express excitement, or beg for social attention"],
+      "correctIndex": 2,
       "educationalTip": "Because birds' eyes sit on the sides of their heads, bobbing helps them gauge depth before jumping or flying."
     },
     {
       "category": "BIRDS",
       "language": "EN",
       "statement": "What type of veterinarian is best qualified to treat pet birds?",
-      "options": ["Any livestock farmer", "An avian veterinarian (or exotic animal vet with specialized avian training)", "A human dentist"],
-      "correctIndex": 1,
+      "options": ["An avian veterinarian (or exotic animal vet with specialized avian training)", "Any livestock farmer", "A human dentist"],
+      "correctIndex": 0,
       "educationalTip": "Locate an avian vet near you before an emergency happens and schedule annual wellness exams."
     },
     {
@@ -572,8 +572,8 @@
       "category": "BIRDS",
       "language": "EN",
       "statement": "How do birds keep their beaks from overgrowing naturally?",
-      "options": ["By chewing hard wood, nuts, cuttlebones, and rubbing their beaks on rough perches", "Beaks never grow", "By soaking their beaks in water"],
-      "correctIndex": 0,
+      "options": ["Beaks never grow", "By soaking their beaks in water", "By chewing hard wood, nuts, cuttlebones, and rubbing their beaks on rough perches"],
+      "correctIndex": 2,
       "educationalTip": "An overgrown beak can sometimes signal liver disease or malnutrition and should be evaluated by an avian vet."
     },
     {
@@ -588,16 +588,16 @@
       "category": "BIRDS",
       "language": "EN",
       "statement": "What is 'target training' in positive-reinforcement bird training?",
-      "options": ["Teaching a bird to gently touch the tip of a chopstick or target stick to earn a treat", "Throwing toys at a target", "Clipping flight feathers"],
-      "correctIndex": 0,
+      "options": ["Throwing toys at a target", "Teaching a bird to gently touch the tip of a chopstick or target stick to earn a treat", "Clipping flight feathers"],
+      "correctIndex": 1,
       "educationalTip": "Target training allows you to guide a shy or rescued bird onto perches, scales, or into travel carriers stress-free."
     },
     {
       "category": "BIRDS",
       "language": "EN",
       "statement": "Why are cats and dogs a major safety concern around pet birds even if they seem friendly?",
-      "options": ["Birds are allergic to fur", "Mammal saliva carries Pasteurella bacteria that is fatal to birds even from a tiny scratch, plus predator instincts can trigger suddenly", "Birds frighten dogs"],
-      "correctIndex": 1,
+      "options": ["Birds are allergic to fur", "Birds frighten dogs", "Mammal saliva carries Pasteurella bacteria that is fatal to birds even from a tiny scratch, plus predator instincts can trigger suddenly"],
+      "correctIndex": 2,
       "educationalTip": "Always keep pet birds in a separate, secure room when cats or dogs are present."
     },
     {
@@ -620,16 +620,16 @@
       "category": "BIRDS",
       "language": "EN",
       "statement": "How do birds communicate contentment through their feathers?",
-      "options": ["By plucking them out", "By giving a full-body feather 'ruffle-shake' and settling into softly fluffed plumage", "By holding wings rigidly open"],
-      "correctIndex": 1,
+      "options": ["By plucking them out", "By holding wings rigidly open", "By giving a full-body feather 'ruffle-shake' and settling into softly fluffed plumage"],
+      "correctIndex": 2,
       "educationalTip": "A gentle feather shake followed by beak grinding means your bird feels completely at ease."
     },
     {
       "category": "BIRDS",
       "language": "EN",
       "statement": "Why is adopting an adult parrot from a bird rescue often a wonderful choice?",
-      "options": ["Adult parrots never live long", "Their adult personality is already established, many are already tame, and rescues help match you with a compatible bird", "They don't need cages"],
-      "correctIndex": 1,
+      "options": ["Their adult personality is already established, many are already tame, and rescues help match you with a compatible bird", "Adult parrots never live long", "They don't need cages"],
+      "correctIndex": 0,
       "educationalTip": "Thousands of loving parrots live in rescues waiting for patient, committed forever homes."
     },
     {
@@ -644,16 +644,16 @@
       "category": "BIRDS",
       "language": "EN",
       "statement": "Which small, affectionate South American conure is known for its relatively quiet voice compared to other conures and its maroon tail?",
-      "options": ["Green-cheeked Conure", "Patagonian Conure", "Blue-crowned Conure"],
-      "correctIndex": 0,
+      "options": ["Patagonian Conure", "Blue-crowned Conure", "Green-cheeked Conure"],
+      "correctIndex": 2,
       "educationalTip": "Green-cheeked conures are playful and cuddly, making them popular companions for apartment dwellers."
     },
     {
       "category": "BIRDS",
       "language": "EN",
       "statement": "Why should fruit seeds and pits (such as apple seeds, cherry pits, and peach pits) be removed before offering fruit to birds?",
-      "options": ["They are too sour", "They contain trace cyanogenic compounds that release toxic cyanide when digested", "They stain feathers"],
-      "correctIndex": 1,
+      "options": ["They contain trace cyanogenic compounds that release toxic cyanide when digested", "They are too sour", "They stain feathers"],
+      "correctIndex": 0,
       "educationalTip": "Apple slices are a healthy crunchy treat once all seeds and the core are carefully removed."
     },
     {
@@ -668,8 +668,8 @@
       "category": "BIRDS",
       "language": "EN",
       "statement": "Why is it dangerous to sleep in the same bed or couch with a small pet bird out of its cage?",
-      "options": ["Birds snore loudly", "A sleeping human can accidentally roll over and suffocate or crush the bird", "Birds steal blankets"],
-      "correctIndex": 1,
+      "options": ["Birds snore loudly", "Birds steal blankets", "A sleeping human can accidentally roll over and suffocate or crush the bird"],
+      "correctIndex": 2,
       "educationalTip": "Always return your bird safely to its cage before taking a nap or going to bed."
     },
     {
@@ -692,16 +692,16 @@
       "category": "BIRDS",
       "language": "EN",
       "statement": "Why do parrots sometimes hang upside down from the top bars of their cage flapping their wings vigorously?",
-      "options": ["They are stuck", "It is a joyful burst of exercise, playfulness, and territory display", "They are trying to escape gravity"],
-      "correctIndex": 1,
+      "options": ["They are stuck", "They are trying to escape gravity", "It is a joyful burst of exercise, playfulness, and territory display"],
+      "correctIndex": 2,
       "educationalTip": "Wing-flapping exercises chest muscles and helps indoor birds burn off pent-up energy."
     },
     {
       "category": "BIRDS",
       "language": "EN",
       "statement": "Which common household cleaning products should NEVER be used near pet birds?",
-      "options": ["Plain warm water and diluted white vinegar", "Bleach, ammonia, oven cleaners, and aerosol disinfectants", "Unscented castile soap"],
-      "correctIndex": 1,
+      "options": ["Bleach, ammonia, oven cleaners, and aerosol disinfectants", "Plain warm water and diluted white vinegar", "Unscented castile soap"],
+      "correctIndex": 0,
       "educationalTip": "Strong chemical fumes can fatally damage a bird's air sacs within minutes."
     },
     {
@@ -716,9 +716,89 @@
       "category": "BIRDS",
       "language": "EN",
       "statement": "Why do birds have a much faster metabolism and higher body temperature (around 40–42 °C) than humans?",
-      "options": ["Because they have thick fur", "Flight requires immense energy output, fueling a rapid heart rate, respiration, and digestion", "Because they never sleep"],
-      "correctIndex": 1,
+      "options": ["Because they have thick fur", "Because they never sleep", "Flight requires immense energy output, fueling a rapid heart rate, respiration, and digestion"],
+      "correctIndex": 2,
       "educationalTip": "Because of their fast metabolism, birds must never be fasted unnecessarily and need fresh food available throughout the day."
+    },
+    {
+      "category": "BIRDS",
+      "language": "EN",
+      "statement": "Why are chocolate and cocoa highly toxic to pet birds?",
+      "options": ["They contain theobromine and caffeine, which can trigger heart arrhythmias, seizures, and death", "They stain the beak brown", "They contain too much dietary fiber"],
+      "correctIndex": 0,
+      "educationalTip": "Always keep chocolate, coffee, and sweets securely out of reach of pet birds."
+    },
+    {
+      "category": "BIRDS",
+      "language": "EN",
+      "statement": "What should you do if a molting bird breaks a growing pin feather (blood feather) and it bleeds continuously?",
+      "options": ["Place the bird in direct sunlight so it dries", "Apply gentle pressure with cornstarch or flour and seek an avian veterinarian immediately", "Pluck out all surrounding feathers"],
+      "correctIndex": 1,
+      "educationalTip": "Blood feathers act like an open tube; keeping cornstarch in your avian first-aid kit helps clot minor bleeding."
+    },
+    {
+      "category": "BIRDS",
+      "language": "EN",
+      "statement": "What is the safe bar spacing for a budgerigar or cockatiel cage?",
+      "options": ["4 to 5 cm", "3 to 3.5 cm", "1 to 1.5 cm (3/8 to 5/8 inch) so the bird's head or wings cannot get trapped"],
+      "correctIndex": 2,
+      "educationalTip": "Excessive bar spacing is one of the leading causes of preventable household injuries in small birds."
+    },
+    {
+      "category": "BIRDS",
+      "language": "EN",
+      "statement": "What is the role of 'urates' (the creamy white portion) in a healthy bird's droppings?",
+      "options": ["They allow birds to excrete nitrogenous waste while conserving body water", "They are undigested eggshells", "They always indicate a parasitic infection"],
+      "correctIndex": 0,
+      "educationalTip": "A normal dropping has three components: solid green/brown feces, white urates, and a small ring of clear urine."
+    },
+    {
+      "category": "BIRDS",
+      "language": "EN",
+      "statement": "Why should food and water bowls NOT be placed directly underneath a high perch?",
+      "options": ["Birds cannot climb down to eat", "To prevent droppings from contaminating food and water throughout the day", "It damages plastic bowls"],
+      "correctIndex": 1,
+      "educationalTip": "Positioning bowls away from overhead perches and changing water daily helps prevent bacterial infections."
+    },
+    {
+      "category": "BIRDS",
+      "language": "EN",
+      "statement": "What behavior in a pet parrot often signals hormonal frustration from having a dark, enclosed space like a box or fabric tent?",
+      "options": ["Singing cheerful melodies", "Preening calmly on the top perch", "Territorial aggression and fiercely defending that corner as a nesting site"],
+      "correctIndex": 2,
+      "educationalTip": "Removing boxes, dark huts, and artificial nests greatly reduces territorial biting and chronic egg-laying."
+    },
+    {
+      "category": "BIRDS",
+      "language": "EN",
+      "statement": "Why is chronic egg-laying dangerous for solitary female pet birds like cockatiels or budgies?",
+      "options": ["It depletes calcium reserves and can lead to life-threatening egg binding (dystocia) or bone fractures", "It makes their crest grow too long", "It changes their eye color"],
+      "correctIndex": 0,
+      "educationalTip": "Providing 12 hours of uninterrupted darkness, proper calcium, and removing nest triggers helps curb chronic egg-laying."
+    },
+    {
+      "category": "BIRDS",
+      "language": "EN",
+      "statement": "What simple safety measure prevents a flighted pet bird from colliding with glass windows during out-of-cage time?",
+      "options": ["Leaving windows wide open", "Closing sheer curtains or placing visible decals on the glass so the bird recognizes it as a solid barrier", "Turning off all house lights"],
+      "correctIndex": 1,
+      "educationalTip": "Birds cannot see clear glass as an obstacle until they learn where windows are located."
+    },
+    {
+      "category": "BIRDS",
+      "language": "EN",
+      "statement": "Which leafy greens and vegetables are safe and nutritious to offer parrots daily?",
+      "options": ["Garlic, onion, and avocado", "Excessive raw rhubarb leaves", "Broccoli, red bell pepper, carrot, zucchini, and dandelion greens"],
+      "correctIndex": 2,
+      "educationalTip": "Always wash fresh produce thoroughly and chop it into sizes suited to your bird's beak."
+    },
+    {
+      "category": "BIRDS",
+      "language": "EN",
+      "statement": "Why is it helpful to weigh a pet bird in grams once a week?",
+      "options": ["Because a weight loss of more than 5–10% is often the earliest visible sign of hidden illness", "To measure how much water it drank", "To calculate its wingspan"],
+      "correctIndex": 0,
+      "educationalTip": "Recording weekly morning weights (before breakfast) gives your avian vet an invaluable health baseline."
     }
   ]
 }
