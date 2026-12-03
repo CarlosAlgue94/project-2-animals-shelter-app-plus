@@ -26,21 +26,21 @@
     -fx-font-family: "Patrick Hand", "Lato", sans-serif;
     -fx-font-size: 28px;
     -fx-font-weight: bold;
-    -fx-text-fill: #25211E;
+    -fx-text-fill: #F7F4EF;
 }
 
 .subtitle-label {
     -fx-font-family: "Lato", sans-serif;
     -fx-font-size: 14px;
-    -fx-text-fill: #25211E;
-    -fx-opacity: 0.88;
+    -fx-text-fill: #F7F4EF;
+    -fx-opacity: 0.92;
 }
 
 .section-label {
     -fx-font-family: "Lato", sans-serif;
     -fx-font-size: 13px;
     -fx-font-weight: bold;
-    -fx-text-fill: #25211E;
+    -fx-text-fill: #F7F4EF;
 }
 
 .error-label {
@@ -660,6 +660,13 @@
     -fx-alignment: CENTER_LEFT;
     -fx-padding: 0 12px;
     -fx-border-color: transparent;
+}
+
+.history-table .placeholder .label {
+    -fx-text-fill: #25211E;
+    -fx-font-family: "Lato", sans-serif;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
 }
 
 .history-avatar {

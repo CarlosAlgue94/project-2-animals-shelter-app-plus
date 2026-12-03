@@ -13,6 +13,7 @@ import javafx.scene.image.Image;
 import javafx.scene.image.ImageView;
 import javafx.scene.layout.*;
 import javafx.scene.shape.Rectangle;
+import javafx.util.StringConverter;
 import org.nouscolls.MainApp;
 import org.nouscolls.service.I18nManager;
 import org.nouscolls.service.QuizService;
@@ -21,8 +22,14 @@ import java.io.InputStream;
 import java.util.LinkedHashMap;
 import java.util.List;
 import java.util.Map;
+import java.util.MissingResourceException;
 
 public class WelcomeView {
+    private static final int MIN_QUESTIONS = 5;
+    private static final int MAX_QUESTIONS = 20;
+    private static final int DEFAULT_QUESTIONS = 10;
+    private static final int MAX_USERNAME_LENGTH = 20;
+
     private final MainApp app;
     private final QuizService quizService;
     private final BorderPane root;
@@ -85,14 +92,56 @@ public class WelcomeView {
         subtitle.setWrapText(true);
         subtitle.setMinHeight(Region.USE_PREF_SIZE);
 
-        // Player name input
+        Label errorLabel = new Label();
+        errorLabel.getStyleClass().add("error-label");
+        errorLabel.setVisible(false);
+        errorLabel.setManaged(false);
+
+        // Player name input + inline limit notice next to Nickname label
         Label nameLabel = new Label(I18nManager.get("welcome.username.label"));
         nameLabel.getStyleClass().add("section-label");
 
+        Label inlineLimitLabel = new Label();
+        inlineLimitLabel.setStyle(
+                "-fx-background-color: #FDF0ED;" +
+                        "-fx-border-color: #C0392B;" +
+                        "-fx-border-width: 1px;" +
+                        "-fx-border-radius: 6px;" +
+                        "-fx-background-radius: 6px;" +
+                        "-fx-text-fill: #922B21;" +
+                        "-fx-font-size: 11.5px;" +
+                        "-fx-font-weight: bold;" +
+                        "-fx-padding: 2px 8px;"
+        );
+        inlineLimitLabel.setWrapText(true);
+        inlineLimitLabel.setVisible(false);
+        inlineLimitLabel.setManaged(false);
+
+        HBox nameHeaderRow = new HBox(10, nameLabel, inlineLimitLabel);
+        nameHeaderRow.setAlignment(Pos.CENTER_LEFT);
+
         TextField nameField = new TextField();
         nameField.setPromptText(I18nManager.get("welcome.username.prompt"));
+        nameField.setTextFormatter(new TextFormatter<String>(change -> {
+            String newText = change.getControlNewText();
+            if (newText != null && newText.length() > MAX_USERNAME_LENGTH) {
+                showError(inlineLimitLabel, getMaxUsernameLengthMessage());
+                return null;
+            }
+            if (inlineLimitLabel.isVisible()) {
+                hideError(inlineLimitLabel);
+            }
+            if (errorLabel.isVisible()) {
+                hideError(errorLabel);
+            }
+            return change;
+        }));
         if (quizService.getCurrentUsername() != null && !quizService.getCurrentUsername().isBlank()) {
-            nameField.setText(quizService.getCurrentUsername());
+            String initialName = quizService.getCurrentUsername().trim();
+            if (initialName.length() > MAX_USERNAME_LENGTH) {
+                initialName = initialName.substring(0, MAX_USERNAME_LENGTH);
+            }
+            nameField.setText(initialName);
         }
 
         // Accordion Category Selector with Visual Cards
@@ -106,14 +155,53 @@ public class WelcomeView {
         Label countLabel = new Label(I18nManager.get("welcome.amount.label"));
         countLabel.getStyleClass().add("section-label");
 
-        Spinner<Integer> countSpinner = new Spinner<>(5, 15, 10);
+        SpinnerValueFactory<Integer> valueFactory =
+                new SpinnerValueFactory.IntegerSpinnerValueFactory(MIN_QUESTIONS, MAX_QUESTIONS, DEFAULT_QUESTIONS) {
+                    @Override
+                    public void increment(int steps) {
+                        int next = Math.min(MAX_QUESTIONS, getValue() + steps);
+                        setValue(Math.max(MIN_QUESTIONS, next));
+                    }
+
+                    @Override
+                    public void decrement(int steps) {
+                        int next = Math.max(MIN_QUESTIONS, getValue() - steps);
+                        setValue(Math.min(MAX_QUESTIONS, next));
+                    }
+                };
+
+        valueFactory.setConverter(new StringConverter<>() {
+            @Override
+            public String toString(Integer value) {
+                return value == null ? String.valueOf(DEFAULT_QUESTIONS) : value.toString();
+            }
+
+            @Override
+            public Integer fromString(String text) {
+                Integer fallback = valueFactory.getValue() != null ? valueFactory.getValue() : DEFAULT_QUESTIONS;
+                if (text == null || text.isBlank()) {
+                    return fallback;
+                }
+                try {
+                    int parsed = Integer.parseInt(text.trim());
+                    return Math.min(MAX_QUESTIONS, Math.max(MIN_QUESTIONS, parsed));
+                } catch (NumberFormatException e) {
+                    return fallback;
+                }
+            }
+        });
+
+        Spinner<Integer> countSpinner = new Spinner<>(valueFactory);
         countSpinner.setEditable(true);
         countSpinner.setPrefWidth(130);
-
-        Label errorLabel = new Label();
-        errorLabel.getStyleClass().add("error-label");
-        errorLabel.setVisible(false);
-        errorLabel.setManaged(false);
+        countSpinner.getEditor().focusedProperty().addListener((obs, wasFocused, isNowFocused) -> {
+            if (!isNowFocused) {
+                String currentText = countSpinner.getEditor().getText();
+                Integer normalized = valueFactory.getConverter().fromString(currentText);
+                countSpinner.getValueFactory().setValue(normalized);
+                countSpinner.getEditor().setText(valueFactory.getConverter().toString(normalized));
+            }
+        });
 
         // Action buttons
         Button startBtn = new Button(I18nManager.get("welcome.start"));
@@ -127,7 +215,7 @@ public class WelcomeView {
 
         startBtn.setOnAction(e -> {
             String rawName = nameField.getText() == null ? "" : nameField.getText().trim();
-            if (rawName.isEmpty() || rawName.length() > 20) {
+            if (rawName.isEmpty() || rawName.length() > MAX_USERNAME_LENGTH) {
                 showError(errorLabel, I18nManager.get("error.username"));
                 return;
             }
@@ -149,7 +237,7 @@ public class WelcomeView {
 
         formContent.getChildren().addAll(
                 title, subtitle, new Separator(),
-                nameLabel, nameField,
+                nameHeaderRow, nameField,
                 categoryLabel, categoryAccordion,
                 countLabel, countSpinner,
                 errorLabel, startBtn, historyBtn
@@ -174,6 +262,18 @@ public class WelcomeView {
 
         // --- SUBTLE FOOTER ---
         root.setBottom(buildFooterBar());
+    }
+
+    private String getMaxUsernameLengthMessage() {
+        try {
+            return I18nManager.get("error.username.max_length");
+        } catch (MissingResourceException ex) {
+            return switch (I18nManager.getCurrentLanguageCode()) {
+                case "CA" -> "El límit màxim és de " + MAX_USERNAME_LENGTH + " caràcters.";
+                case "ES" -> "El límite máximo es de " + MAX_USERNAME_LENGTH + " caracteres.";
+                default -> "Maximum limit is " + MAX_USERNAME_LENGTH + " characters.";
+            };
+        }
     }
 
     private HBox buildFooterBar() {
@@ -431,6 +531,12 @@ public class WelcomeView {
         label.setText(message);
         label.setVisible(true);
         label.setManaged(true);
+    }
+
+    private void hideError(Label label) {
+        label.setText("");
+        label.setVisible(false);
+        label.setManaged(false);
     }
 
     public Parent getView() {
