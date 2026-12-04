@@ -52,7 +52,6 @@ public class BrandHeaderBar extends HBox {
             logoView.setPreserveRatio(true);
             logoView.setSmooth(true);
 
-            // Escala automáticamente el logo entre 72px y 118px según el tamaño de la ventana
             sceneProperty().addListener((obs, oldScene, newScene) -> {
                 if (newScene != null) {
                     bindResponsiveLogoHeight(logoView, newScene);
@@ -65,7 +64,6 @@ public class BrandHeaderBar extends HBox {
             return logoView;
         }
 
-        // Fallback si no se encuentra la imagen
         Label pawIcon = new Label("🐾");
         pawIcon.setStyle("-fx-font-size: 20px; -fx-text-fill: #8A9A86;");
         Label brandTitle = new Label("Nous Colls");

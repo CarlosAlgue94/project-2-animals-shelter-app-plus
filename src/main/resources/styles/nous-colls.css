@@ -5,7 +5,6 @@
     -fx-text-fill: #25211E;
 }
 
-/* --- CARDS & CONTAINERS (30% Sage Green) --- */
 .card {
     -fx-background-color: #8A9A86;
     -fx-background-radius: 16px;
@@ -21,7 +20,6 @@
     -fx-border-width: 0.75px;
 }
 
-/* --- TYPOGRAPHY --- */
 .title-label {
     -fx-font-family: "Patrick Hand", "Lato", sans-serif;
     -fx-font-size: 28px;
@@ -55,7 +53,6 @@
     -fx-padding: 8px 12px;
 }
 
-/* --- FORM CONTROLS (Sorra #F7F4EF) --- */
 .text-field {
     -fx-background-color: #F7F4EF;
     -fx-border-color: #6E5D4F;
@@ -100,7 +97,6 @@
     -fx-background-color: #F4A261;
 }
 
-/* --- BUTTONS (10% Peach Orange Primary CTA) --- */
 .btn-primary {
     -fx-background-color: #F4A261;
     -fx-border-color: #6E5D4F;
@@ -142,7 +138,6 @@
     -fx-background-color: #EFEAE1;
 }
 
-/* --- LANGUAGE SWITCHER BAR --- */
 .lang-btn {
     -fx-background-color: #F7F4EF;
     -fx-border-color: #6E5D4F;
@@ -173,7 +168,6 @@
     -fx-cursor: hand;
 }
 
-/* --- ACCORDION CATEGORY SELECTOR (WelcomeView) --- */
 .category-accordion {
     -fx-background-color: transparent;
 }
@@ -207,7 +201,6 @@
     -fx-padding: 12px;
 }
 
-/* Visual Category Card inside Accordion */
 .cat-card {
     -fx-background-color: #8A9A86;
     -fx-border-color: #6E5D4F;
@@ -236,10 +229,6 @@
     -fx-font-weight: bold;
     -fx-alignment: center;
 }
-
-/* ==========================================================================
-   QUIZ VIEW — PALETA CORPORATIVA "CALIDESA NATURAL" (60/30/10)
-   ========================================================================== */
 
 .quiz-progress {
     -fx-pref-height: 7px;
@@ -284,7 +273,6 @@
     -fx-text-alignment: center;
 }
 
-/* Pill-Shaped Option Buttons */
 .quiz-option-pill {
     -fx-background-color: #F7F4EF;
     -fx-border-color: #6E5D4F;
@@ -329,7 +317,6 @@
     -fx-text-fill: #25211E;
 }
 
-/* Answered Option States */
 .quiz-option-correct {
     -fx-background-color: #DCE8D9;
     -fx-border-color: #5A7D56;
@@ -358,7 +345,6 @@
     -fx-text-fill: #F7F4EF;
 }
 
-/* Educational Tip & Feedback Card */
 .quiz-tip-card {
     -fx-background-color: #EFECE6;
     -fx-border-color: #6E5D4F;
@@ -370,7 +356,6 @@
     -fx-text-fill: #25211E;
 }
 
-/* Next Question CTA (10% Peach Orange + Terra Marró border) */
 .quiz-next-btn {
     -fx-background-color: #F4A261;
     -fx-border-color: #6E5D4F;
@@ -413,10 +398,6 @@
     -fx-background-color: #EFEAE1;
     -fx-border-color: #6E5D4F;
 }
-
-/* ==========================================================================
-   SUMMARY VIEW — PALETA CORPORATIVA "CALIDESA NATURAL" (60/30/10)
-   ========================================================================== */
 
 .summary-card {
     -fx-background-color: #8A9A86;
@@ -537,10 +518,6 @@
     -fx-padding: 10px 14px;
 }
 
-/* ==========================================================================
-   HISTORY VIEW — PALETA CORPORATIVA "CALIDESA NATURAL" (60/30/10)
-   ========================================================================== */
-
 .history-kicker {
     -fx-font-family: "Lato", sans-serif;
     -fx-font-size: 11px;
@@ -594,7 +571,6 @@
     -fx-text-fill: #25211E;
 }
 
-/* TableView styled after Figma + Calidesa Natural */
 .history-table-wrapper {
     -fx-background-color: #F7F4EF;
     -fx-border-color: #6E5D4F;
@@ -605,7 +581,6 @@
     -fx-effect: dropshadow(three-pass-box, rgba(37, 33, 30, 0.12), 14, 0, 0, 4);
 }
 
-/* TableView styled after Figma + Calidesa Natural */
 .history-table {
     -fx-background-color: transparent;
     -fx-background-insets: 0;
@@ -723,7 +698,6 @@
     -fx-text-alignment: center;
 }
 
-/* --- SCROLLPANE CLEANUP --- */
 .scroll-pane,
 .scroll-pane > .viewport {
     -fx-background-color: transparent;
@@ -756,7 +730,6 @@
     -fx-opacity: 0;
 }
 
-/* --- RESPONSIVE COMPACT BREAKPOINT --- */
 .compact .card {
     -fx-padding: 18px 22px;
 }

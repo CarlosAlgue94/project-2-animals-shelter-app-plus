@@ -36,7 +36,6 @@ public class QuizView {
     private void renderCurrentQuestion() {
         root.setPadding(new Insets(16, 40, 18, 40));
 
-        // Responsive column width matching Figma proportions
         DoubleBinding contentWidthBinding = Bindings.createDoubleBinding(
                 () -> Math.min(Math.max(root.getWidth() - 120, 480), 760),
                 root.widthProperty()
@@ -51,7 +50,6 @@ public class QuizView {
             }
         });
 
-        // --- TOP BRAND HEADER ---
         root.setTop(new BrandHeaderBar(() -> {
             quizService.switchSessionLanguage(I18nManager.getCurrentLanguageCode());
             renderCurrentQuestion();
@@ -61,7 +59,6 @@ public class QuizView {
         int currentNum = quizService.getCurrentQuestionNumber();
         int total = quizService.getTotalQuestions();
 
-        // --- PROGRESS BAR + COUNTER ROW ---
         double progressValue = selectedOptionInCurrent != null
                 ? (double) currentNum / total
                 : (double) (currentNum - 1) / total;
@@ -83,7 +80,6 @@ public class QuizView {
         HBox progressRow = new HBox(14, progressBar, counterLabel, scoreBadge);
         progressRow.setAlignment(Pos.CENTER);
 
-        // --- SAGE GREEN QUESTION CARD ---
         VBox questionCard = new VBox(12);
         questionCard.getStyleClass().add("quiz-question-card");
         questionCard.setAlignment(Pos.CENTER);
@@ -99,7 +95,6 @@ public class QuizView {
 
         questionCard.getChildren().addAll(kickerLabel, statementLabel);
 
-        // --- PILL-SHAPED OPTION BUTTONS (A, B, C) ---
         VBox optionsBox = new VBox(12);
         List<Button> optionButtons = new ArrayList<>();
         char[] prefixes = {'A', 'B', 'C'};
@@ -141,7 +136,6 @@ public class QuizView {
             optionsBox.getChildren().add(optBtn);
         }
 
-        // Restore state if user switched language mid-question
         if (selectedOptionInCurrent != null) {
             boolean wasCorrect = (selectedOptionInCurrent == q.getCorrectIndex());
             applyAnsweredVisualState(q, selectedOptionInCurrent, wasCorrect, optionButtons, feedbackLabel, tipLabel, nextBtn);
@@ -157,7 +151,6 @@ public class QuizView {
             }
         });
 
-        // Keyboard shortcuts: A/B/C to answer, Enter/Space to continue
         root.setOnKeyPressed((KeyEvent event) -> {
             KeyCode code = event.getCode();
             String text = event.getText() != null ? event.getText().toUpperCase() : "";
@@ -177,7 +170,6 @@ public class QuizView {
             }
         });
 
-        // --- BOTTOM ACTION BAR (Centered Next CTA + Ghost Back Button) ---
         Button quitBtn = new Button("←   " + I18nManager.get("quiz.quit"));
         quitBtn.getStyleClass().add("quiz-quit-btn");
         quitBtn.setOnAction(e -> confirmQuit());
@@ -198,7 +190,6 @@ public class QuizView {
         centerWrapper.setAlignment(Pos.CENTER);
         root.setCenter(centerWrapper);
 
-        // --- SUBTLE FOOTER ---
         root.setBottom(buildFooterBar());
 
         Platform.runLater(root::requestFocus);

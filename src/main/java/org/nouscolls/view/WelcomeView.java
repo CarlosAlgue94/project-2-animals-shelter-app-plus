@@ -46,10 +46,8 @@ public class WelcomeView {
     private void buildUI() {
         root.setPadding(new Insets(16, 40, 18, 40));
 
-        // --- TOP BRAND HEADER ---
         root.setTop(new BrandHeaderBar(app::showWelcomeView));
 
-        // --- RESPONSIVE BREAKPOINTS ---
         DoubleBinding containerWidth = Bindings.createDoubleBinding(
                 () -> Math.min(Math.max(root.getWidth() - 80, 680), 1240),
                 root.widthProperty()
@@ -65,10 +63,8 @@ public class WelcomeView {
         root.widthProperty().addListener((obs, oldV, newV) -> updateBreakpointClass());
         root.heightProperty().addListener((obs, oldV, newV) -> updateBreakpointClass());
 
-        // --- LEFT COLUMN: Responsive Hero Image Card ---
         StackPane heroPane = buildHeroImagePane(heroWidthBinding, cardHeightBinding);
 
-        // --- RIGHT COLUMN: Outer .card container keeps rounded corners & shadow intact ---
         VBox outerCard = new VBox();
         outerCard.getStyleClass().add("card");
         outerCard.prefWidthProperty().bind(formWidthBinding);
@@ -97,7 +93,6 @@ public class WelcomeView {
         errorLabel.setVisible(false);
         errorLabel.setManaged(false);
 
-        // Player name input + inline limit notice next to Nickname label
         Label nameLabel = new Label(I18nManager.get("welcome.username.label"));
         nameLabel.getStyleClass().add("section-label");
 
@@ -144,14 +139,12 @@ public class WelcomeView {
             nameField.setText(initialName);
         }
 
-        // Accordion Category Selector with Visual Cards
         Label categoryLabel = new Label(I18nManager.get("welcome.category.label"));
         categoryLabel.getStyleClass().add("section-label");
 
         ObjectProperty<CategoryItem> selectedCategory = new SimpleObjectProperty<>();
         TitledPane categoryAccordion = buildCategoryAccordion(selectedCategory);
 
-        // Number of questions spinner
         Label countLabel = new Label(I18nManager.get("welcome.amount.label"));
         countLabel.getStyleClass().add("section-label");
 
@@ -203,7 +196,6 @@ public class WelcomeView {
             }
         });
 
-        // Action buttons
         Button startBtn = new Button(I18nManager.get("welcome.start"));
         startBtn.getStyleClass().add("btn-primary");
         startBtn.setMaxWidth(Double.MAX_VALUE);
@@ -243,7 +235,6 @@ public class WelcomeView {
                 errorLabel, startBtn, historyBtn
         );
 
-        // Inner ScrollPane stays inside outerCard padding so rounded corners never break
         ScrollPane innerScroll = new ScrollPane(formContent);
         innerScroll.setFitToWidth(true);
         innerScroll.setHbarPolicy(ScrollPane.ScrollBarPolicy.NEVER);
@@ -260,7 +251,6 @@ public class WelcomeView {
         centerWrapper.setAlignment(Pos.CENTER);
         root.setCenter(centerWrapper);
 
-        // --- SUBTLE FOOTER ---
         root.setBottom(buildFooterBar());
     }
 

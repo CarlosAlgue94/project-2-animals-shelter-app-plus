@@ -56,7 +56,6 @@ public class SummaryView {
             }
         });
 
-        // --- TOP BRAND HEADER ---
         root.setTop(new BrandHeaderBar(() -> {
             quizService.switchSessionLanguage(I18nManager.getCurrentLanguageCode());
             app.showSummaryView();
@@ -65,7 +64,6 @@ public class SummaryView {
         List<FailedQuestionAttempt> failed = quizService.getFailedAttempts();
         boolean hasFailures = !failed.isEmpty();
 
-        // --- OUTER SUMMARY CARD ---
         VBox summaryCard = new VBox();
         summaryCard.getStyleClass().add("summary-card");
         summaryCard.prefWidthProperty().bind(cardWidthBinding);
@@ -78,7 +76,6 @@ public class SummaryView {
             summaryCard.setMaxHeight(Region.USE_PREF_SIZE);
         }
 
-        // --- INNER CONTENT ---
         VBox cardContent = new VBox(15);
         cardContent.setAlignment(Pos.CENTER);
         cardContent.setPadding(new Insets(2, hasFailures ? 8 : 2, 2, 2));
@@ -113,11 +110,9 @@ public class SummaryView {
         VBox headerTexts = new VBox(6, kickerLabel, tierTitle, playerInfo);
         headerTexts.setAlignment(Pos.CENTER);
 
-        // --- CIRCULAR SCORE RING ---
         StackPane scoreRing = buildScoreRing(percentage, roundedPct);
         VBox.setMargin(scoreRing, new Insets(4, 0, 4, 0));
 
-        // --- CORRECT / INCORRECT PILLS ---
         Label correctPill = new Label("✓   " + I18nManager.format("summary.pill.corrects", quizService.getCorrectCount()));
         correctPill.getStyleClass().add("summary-pill-correct");
 
@@ -127,7 +122,6 @@ public class SummaryView {
         HBox pillsRow = new HBox(14, correctPill, incorrectPill);
         pillsRow.setAlignment(Pos.CENTER);
 
-        // --- ACTION BUTTONS ---
         Button playAgainBtn = new Button(I18nManager.get("summary.play_again") + "    →");
         playAgainBtn.getStyleClass().add("summary-primary-btn");
         playAgainBtn.setOnAction(e -> app.showWelcomeView());
@@ -142,7 +136,6 @@ public class SummaryView {
 
         cardContent.getChildren().addAll(headerTexts, scoreRing, pillsRow, buttonsRow);
 
-        // --- MISSED QUESTIONS REVIEW ---
         if (hasFailures) {
             Separator sep = new Separator();
             VBox.setMargin(sep, new Insets(4, 0, 0, 0));
@@ -201,7 +194,6 @@ public class SummaryView {
 
         root.setCenter(centerWrapper);
 
-        // --- SUBTLE FOOTER ---
         root.setBottom(buildFooterBar());
     }
 

@@ -10,6 +10,7 @@ dist/
 *.iml
 *.iws
 dependency-reduced-pom.xml
+embedded_db/
 
 # Eclipse / VS Code
 .classpath

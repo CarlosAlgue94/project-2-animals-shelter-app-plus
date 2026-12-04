@@ -53,10 +53,8 @@ public class HistoryView {
             }
         });
 
-        // --- TOP BRAND HEADER ---
         root.setTop(new BrandHeaderBar(app::showHistoryView));
 
-        // --- HERO TITLE SECTION ---
         Label kickerLabel = new Label(I18nManager.get("history.kicker"));
         kickerLabel.getStyleClass().add("history-kicker");
 
@@ -69,7 +67,6 @@ public class HistoryView {
         VBox heroHeader = new VBox(4, kickerLabel, titleLabel, subtitleLabel);
         heroHeader.setAlignment(Pos.CENTER);
 
-        // --- FILTER BAR (Player Search + Category Filter) ---
         TextField searchField = new TextField();
         searchField.setPromptText("🔍  " + I18nManager.get("history.filter.search"));
         HBox.setHgrow(searchField, Priority.ALWAYS);
@@ -98,7 +95,6 @@ public class HistoryView {
         HBox filterBar = new HBox(12, searchField, categoryFilter);
         filterBar.setAlignment(Pos.CENTER);
 
-        // --- RECORDS TABLE ---
         List<GameRecord> allRecords = quizService.getAllStatistics();
         GameRecord justPlayedRecord = quizService.getLastSavedRecord();
 
@@ -119,7 +115,6 @@ public class HistoryView {
         StackPane tableWrapper = new StackPane(table);
         tableWrapper.getStyleClass().add("history-table-wrapper");
 
-        // 1. Player Column with Initial Avatar + "JUST PLAYED" badge on latest session entry
         TableColumn<GameRecord, String> playerCol = new TableColumn<>(I18nManager.get("history.col.player"));
         playerCol.setMinWidth(265);
         playerCol.setPrefWidth(285);
@@ -162,26 +157,22 @@ public class HistoryView {
             }
         });
 
-        // 2. Category Column
         TableColumn<GameRecord, String> catCol = new TableColumn<>(I18nManager.get("history.col.category"));
         catCol.setMinWidth(155);
         catCol.setCellValueFactory(c -> new SimpleStringProperty(
                 I18nManager.getCategoryName(c.getValue().getCategory())
         ));
 
-        // 3. Corrects Column (Centered)
         TableColumn<GameRecord, Number> correctCol = new TableColumn<>(I18nManager.get("history.col.correct"));
         correctCol.setMinWidth(80);
         correctCol.setStyle("-fx-alignment: CENTER;");
         correctCol.setCellValueFactory(c -> new SimpleIntegerProperty(c.getValue().getCorrectCount()));
 
-        // 4. Incorrects Column (Centered)
         TableColumn<GameRecord, Number> incorrectCol = new TableColumn<>(I18nManager.get("history.col.incorrect"));
         incorrectCol.setMinWidth(80);
         incorrectCol.setStyle("-fx-alignment: CENTER;");
         incorrectCol.setCellValueFactory(c -> new SimpleIntegerProperty(c.getValue().getIncorrectCount()));
 
-        // 5. % Score Column with Rounded Pill
         TableColumn<GameRecord, String> scoreCol = new TableColumn<>(I18nManager.get("history.col.score"));
         scoreCol.setMinWidth(95);
         scoreCol.setStyle("-fx-alignment: CENTER;");
@@ -205,7 +196,6 @@ public class HistoryView {
             }
         });
 
-        // 6. Date Column
         TableColumn<GameRecord, String> dateCol = new TableColumn<>(I18nManager.get("history.col.date"));
         dateCol.setMinWidth(140);
         dateCol.setCellValueFactory(c -> new SimpleStringProperty(c.getValue().getPlayedAt()));
@@ -241,7 +231,6 @@ public class HistoryView {
         VBox tableBlock = new VBox(8, filterBar, tableWrapper, tableSubNote);
         tableBlock.setAlignment(Pos.CENTER);
 
-        // --- WARM CLOSING SECTION + CTA ---
         Label closingTitle = new Label(I18nManager.get("history.closing.title"));
         closingTitle.getStyleClass().add("history-closing-title");
 
@@ -278,7 +267,6 @@ public class HistoryView {
 
         root.setCenter(outerScroll);
 
-        // --- SUBTLE FOOTER ---
         root.setBottom(buildFooterBar());
     }
 
